@@ -212,8 +212,8 @@ async function page() {
             <h1 className='brand-audit-hero-section-head'>The DN Playbook: SuperYou</h1>
             <p className='brand-audit-hero-section-para'>Protein Didn’t Need A Lecture. It Needed A Personality.</p>
             <div className='hero-section-img-div'>
-                <img src="https://dndesigns.co.in/uploads/pages/desktopewirkSuperYou_combined_banner.jpeg" className='hero-section-img hero-section-img-desktop img-fluid'></img>
-                <img src="https://dndesigns.co.in/uploads/pages/stpsuperyouimageSUPERYON-Protein-Bar-Trio.jpeg" className='hero-section-img hero-section-img-mobile img-fluid'></img>
+                <img src="https://dndesigns.co.in/uploads/pages/desktopewirkSuperYou_combined_banner.jpeg" className='hero-section-img hero-section-img-desktop img-fluid' alt="SuperYou brand audit hero image"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/stpsuperyouimageSUPERYON-Protein-Bar-Trio.jpeg" className='hero-section-img hero-section-img-mobile img-fluid' alt="SuperYou protein bar brand audit image"></img>
             </div>
         </div>
       </section>
@@ -269,7 +269,7 @@ async function page() {
 
                         </div>
                         <div className="col-12 col-sm-12 col-md-12 col-lg-4 brand-at-glance-img-div-phool">
-                            <img src="https://dndesigns.co.in/uploads/pages/brandataglancesuperyouimage.jpeg" className='img-fluid brand-at-glance-img-phool'></img>
+                            <img src="https://dndesigns.co.in/uploads/pages/brandataglancesuperyouimage.jpeg" className='img-fluid brand-at-glance-img-phool' alt="SuperYou brand overview and protein snacking business profile"></img>
                             {/* <div className='brand-at-glance-text-div-phool brand-at-glance-text-div-phool-img-col'>
                                 <p className="brand-at-glance-text-div-para-phool">Core Audience</p>
                                 <h3 className="brand-at-glance-text-div-head-phool">Urban, sustainability-conscious Indian millennials and Gen Z buying wellness and home fragrance online, plus a growing NRI/global gifting audience.</h3>
@@ -456,7 +456,7 @@ async function page() {
 
                 {/* gali labs image */}
                 <section className='gali-labs-section'>
-                    <img src="https://dndesigns.co.in/uploads/pages/imagesuperbrandauditsuper-u-lap.jpeg" className='img-fluid gali-labs-image'></img>
+                    <img src="https://dndesigns.co.in/uploads/pages/imagesuperbrandauditsuper-u-lap.jpeg" className='img-fluid gali-labs-image' alt="SuperYou brand elements and visual identity analysis"></img>
                 </section>
 
                 {/* [ Let’s Talk ] */}
@@ -713,7 +713,7 @@ async function page() {
                 <section className='product-mix-section' id='product-mix'>
                     <h2 className='product-mix-section-head'>Product Mix</h2>
                     <div className='product-mix-section-img-div'>
-                        <img src="https://dndesigns.co.in/uploads/pages/productmixsuperyouimageGemini_Generated_Image_nf0wb2nf0wb2nf0w.jpeg" className='img-fluid product-mix-section-img'></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/productmixsuperyouimageGemini_Generated_Image_nf0wb2nf0wb2nf0w.jpeg" className='img-fluid product-mix-section-img' alt="SuperYou protein snack product mix and product range"></img>
                     </div>
                     <div className='product-mix-list-div'>
                         <ul className='product-mix-list'>
@@ -997,7 +997,7 @@ async function page() {
 
                 {/* gali shoes image */}
                 <section className='gali-shoes-img-section'>
-                    <img src="https://dndesigns.co.in/uploads/pages/lastsuperyouimageSuperYou-Pro-Fitness-Supplement-Ad.jpeg" className='img-fluid gali-shoes-img'></img>
+                    <img src="https://dndesigns.co.in/uploads/pages/lastsuperyouimageSuperYou-Pro-Fitness-Supplement-Ad.jpeg" alt="SuperYou protein and fitness supplement brand advertisement" className='img-fluid gali-shoes-img'></img>
                 </section>
 
 

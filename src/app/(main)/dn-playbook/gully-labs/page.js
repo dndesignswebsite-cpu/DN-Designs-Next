@@ -210,8 +210,8 @@ async function page() {
             <h1 className='brand-audit-hero-section-head'>The DN Playbook: Gully Labs</h1>
             <p className='brand-audit-hero-section-para'>Not The Indian Alternative To Nike. A Category Of Its Own.</p>
             <div className='hero-section-img-div'>
-                <img src="https://dndesigns.co.in/uploads/pages/brand-audit-gully-labs-desktop.jpeg" className='hero-section-img hero-section-img-desktop img-fluid'></img>
-                <img src="https://dndesigns.co.in/uploads/pages/brand-audit-gully-labs-mobile.jpeg" className='hero-section-img hero-section-img-mobile img-fluid'></img>
+                <img src="https://dndesigns.co.in/uploads/pages/brand-audit-gully-labs-desktop.jpeg" className='hero-section-img hero-section-img-desktop img-fluid' alt="Gully Labs brand analysis and sneaker brand audit by DN Designs"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/brand-audit-gully-labs-mobile.jpeg" className='hero-section-img hero-section-img-mobile img-fluid' alt="Gully Labs brand analysis and sneaker brand audit by DN Designs"></img>
             </div>
         </div>
       </section>
@@ -265,7 +265,7 @@ async function page() {
                             </div>
                         </div>
                         <div className="col-12 col-sm-12 col-md-12 col-lg-4 brand-at-glance-img-div">
-                            <img src="https://dndesigns.co.in/uploads/pages/BRAND-at-glanceewhbd.jpeg" className='img-fluid brand-at-glance-img'></img>
+                            <img src="https://dndesigns.co.in/uploads/pages/BRAND-at-glanceewhbd.jpeg" className='img-fluid brand-at-glance-img' alt="Gully Labs brand overview and handcrafted sneaker business profile"></img>
                         </div>
                         <div className='col-12 col-sm-12 col-md-12 col-lg-4 brand-at-glance-col-1'>
                             
@@ -410,7 +410,7 @@ async function page() {
 
                 {/* gali labs image */}
                 <section className='gali-labs-section'>
-                    <img src="https://dndesigns.co.in/uploads/pages/brand-elements-brand-auditwend.jpeg" className='img-fluid gali-labs-image'></img>
+                    <img src="https://dndesigns.co.in/uploads/pages/brand-elements-brand-auditwend.jpeg" className='img-fluid gali-labs-image' alt="Gully Labs brand elements and visual identity analysis"></img>
                 </section>
 
                 {/* [ Let’s Talk ] */}
@@ -465,7 +465,7 @@ async function page() {
                 <section className='stp-section' id='stp'>
                     <div className='row stp-section-row'>
                          <div className='col-12 col-sm-12 col-md-12 col-lg-5 order-2 order-lg-1 stp-img-col'>
-                            <img src="https://dndesigns.co.in/uploads/pages/stp-brand-audit-image-section.jpeg" className='img-fluid'></img>
+                            <img src="https://dndesigns.co.in/uploads/pages/stp-brand-audit-image-section.jpeg" className='img-fluid' alt="Gully Labs segmentation targeting and positioning analysis"></img>
                         </div>
 
                         <div className="col-12 col-sm-12 col-md-12 col-lg-7 stp-section-col order-1 order-lg-2">
@@ -511,7 +511,7 @@ async function page() {
                 <section className='product-mix-section' id='product-mix'>
                     <h2 className='product-mix-section-head'>Product Mix</h2>
                     <div className='product-mix-section-img-div'>
-                        <img src="https://dndesigns.co.in/uploads/pages/product-mix-image-section.jpeg" className='img-fluid product-mix-section-img'></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/product-mix-image-section.jpeg" className='img-fluid product-mix-section-img' alt="Gully Labs sneaker product mix and product range analysis"></img>
                     </div>
                     <div className='product-mix-list-div'>
                         <ul className='product-mix-list'>
@@ -715,7 +715,7 @@ async function page() {
 
                 {/* gali shoes image */}
                 <section className='gali-shoes-img-section'>
-                    <img src="https://dndesigns.co.in/uploads/pages/elemnets-of-brand-equaity.jpeg" className='img-fluid gali-shoes-img'></img>
+                    <img src="https://dndesigns.co.in/uploads/pages/elemnets-of-brand-equaity.jpeg" className='img-fluid gali-shoes-img' alt="	Gully Labs brand equity and sneaker brand identity analysis"></img>
                 </section>
 
 

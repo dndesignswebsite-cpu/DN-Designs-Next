@@ -389,7 +389,7 @@ async function page() {
 
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                      <img src="https://dndesigns.co.in/uploads/pages/nwjkebhdn.webp" className="img-fluid" />
+                      <img src="https://dndesigns.co.in/uploads/pages/nwjkebhdn.webp" className="img-fluid" alt="Wlue's Makhana brand identity and packaging design"/>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -464,7 +464,7 @@ async function page() {
 
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                      <img src="https://dndesigns.co.in/uploads/pages/Untitled-sunny-singh.webp" className="img-fluid" />
+                      <img src="https://dndesigns.co.in/uploads/pages/Untitled-sunny-singh.webp" className="img-fluid" alt="Food and beverage brand identity and packaging design by DN Designs"/>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -518,7 +518,7 @@ async function page() {
                  <div className="row port-row">
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                        <img src="https://dndesigns.co.in/uploads/pages/newupdatednbrendKozu.jpg.jpeg" className="img-fluid"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/newupdatednbrendKozu.jpg.jpeg" className="img-fluid" alt="	Kozu caffeinated water brand identity and packaging design"></img>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -540,7 +540,7 @@ async function page() {
               
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                      <img src="https://dndesigns.co.in/uploads/pages/rekwhrfdjbrrat_03.jpg.jpeg" className="img-fluid" />
+                      <img src="https://dndesigns.co.in/uploads/pages/rekwhrfdjbrrat_03.jpg.jpeg" className="img-fluid" alt="Brrat energy drink brand identity and can packaging design"/>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -894,6 +894,7 @@ async function page() {
                         <img
                           src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedidentity.jpg"
                           className="img-fluid everything-a-food-section-col-img"
+                          alt="Startup brand identity design and visual identity system"
                         ></img>
                       </div>
                     </Link>
@@ -916,6 +917,7 @@ async function page() {
                         <img
                           src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedpackaging-design.jpg"
                           className="img-fluid everything-a-food-section-col-img"
+                          alt="	Startup packaging design for consumer products"
                         ></img>
                       </div>
                     </Link>
@@ -938,6 +940,7 @@ async function page() {
                         <img
                           src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedwebsite-design.jpg"
                           className="img-fluid everything-a-food-section-col-img"
+                          alt="Startup website design and digital brand experience"
                         ></img>
                       </div>
                     </Link>
@@ -962,6 +965,7 @@ async function page() {
                         <img
                           src="https://dndesigns.co.in/uploads/pages/startupbrandingdigal-marketing.jpg.jpeg"
                           className="img-fluid everything-a-food-section-col-img"
+                          alt="Digital marketing and brand growth services for startups"
                         ></img>
                       </div>
                     </Link>
@@ -984,6 +988,7 @@ async function page() {
                         <img
                           src="https://dndesigns.co.in/uploads/pages/fmcg-pagevisual-assets.jpg"
                           className="img-fluid everything-a-food-section-col-img"
+                          alt="Startup product photography and visual brand assetsf"
                         ></img>
                       </div>
                     </Link>
@@ -1006,6 +1011,7 @@ async function page() {
                         <img
                           src="https://dndesigns.co.in/uploads/pages/startupbarndigewvhsdanimation.jpg.jpeg"
                           className="img-fluid everything-a-food-section-col-img"
+                          alt="Startup brand animation and motion design"
                         ></img>
                       </div>
                     </Link>

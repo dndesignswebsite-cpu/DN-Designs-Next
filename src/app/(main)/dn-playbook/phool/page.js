@@ -181,8 +181,8 @@ async function page() {
             <h1 className='brand-audit-hero-section-head'>The DN Playbook: PHOOL</h1>
             <p className='brand-audit-hero-section-para'>A Brand Grown From Temple Flower Waste</p>
             <div className='hero-section-img-div'>
-                <img src="https://dndesigns.co.in/uploads/pages/Phooll-hero-lapehrj.jpeg" className='hero-section-img hero-section-img-desktop img-fluid'></img>
-                <img src="https://dndesigns.co.in/uploads/pages/Phooll-hero-mobilewgsda.jpeg" className='hero-section-img hero-section-img-mobile img-fluid'></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Phooll-hero-lapehrj.jpeg" className='hero-section-img hero-section-img-desktop img-fluid' alt="Phool brand audit hero image"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Phooll-hero-mobilewgsda.jpeg" className='hero-section-img hero-section-img-mobile img-fluid' alt="Phool brand audit hero image"></img>
             </div>
         </div>
       </section>
@@ -236,7 +236,7 @@ async function page() {
                             </div>
                         </div>
                         <div className="col-12 col-sm-12 col-md-12 col-lg-4 brand-at-glance-img-div-phool">
-                            <img src="https://dndesigns.co.in/uploads/pages/phoolbrandauditiagewehb.jpg" className='img-fluid brand-at-glance-img-phool'></img>
+                            <img src="https://dndesigns.co.in/uploads/pages/phoolbrandauditiagewehb.jpg" className='img-fluid brand-at-glance-img-phool' alt="Phool brand overview and business profile"></img>
                             <div className='brand-at-glance-text-div-phool brand-at-glance-text-div-phool-img-col'>
                                 <p className="brand-at-glance-text-div-para-phool">Core Audience</p>
                                 <h3 className="brand-at-glance-text-div-head-phool">Urban, sustainability-conscious Indian millennials and Gen Z buying wellness and home fragrance online, plus a growing NRI/global gifting audience.</h3>
@@ -406,7 +406,7 @@ async function page() {
 
                 {/* gali labs image */}
                 <section className='gali-labs-section'>
-                    <img src="https://dndesigns.co.in/uploads/pages/BRANDSELEMENTSphoolbrandauidtwiefug.jpeg" className='img-fluid gali-labs-image'></img>
+                    <img src="https://dndesigns.co.in/uploads/pages/BRANDSELEMENTSphoolbrandauidtwiefug.jpeg" className='img-fluid gali-labs-image' alt="Phool brand elements and visual identity analysis"></img>
                 </section>
 
                 {/* [ Let’s Talk ] */}
@@ -529,7 +529,7 @@ async function page() {
                         </div>
 
                         <div className='col-12 col-sm-12 col-md-12 col-lg-12 order-1 order-lg-2 stp-img-col'>
-                            <img src="https://dndesigns.co.in/uploads/pages/phooldnplaybookbrandaurtwehsdj.jpg" className='img-fluid'></img>
+                            <img src="https://dndesigns.co.in/uploads/pages/phooldnplaybookbrandaurtwehsdj.jpg" className='img-fluid' alt="Phool segmentation targeting and positioning analysis"></img>
                         </div>
                     </div>
                 </section>
@@ -625,7 +625,7 @@ async function page() {
                 <section className='product-mix-section' id='product-mix'>
                     <h2 className='product-mix-section-head'>Product Mix</h2>
                     <div className='product-mix-section-img-div'>
-                        <img src="https://dndesigns.co.in/uploads/pages/A-Vibrant-Diwali-Celebration-Still-Life.jpg.webp" className='img-fluid product-mix-section-img'></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/A-Vibrant-Diwali-Celebration-Still-Life.jpg.webp" className='img-fluid product-mix-section-img' alt="Phool incense and festive product mix"></img>
                     </div>
                     <div className='product-mix-list-div'>
                         <ul className='product-mix-list'>
@@ -871,7 +871,7 @@ async function page() {
 
                 {/* gali shoes image */}
                 <section className='gali-shoes-img-section'>
-                    <img src="https://dndesigns.co.in/uploads/pages/Festive-Gift-in-a-Cozy-Homebrand-audit.jpeg" className='img-fluid gali-shoes-img'></img>
+                    <img src="https://dndesigns.co.in/uploads/pages/Festive-Gift-in-a-Cozy-Homebrand-audit.jpeg" className='img-fluid gali-shoes-img' alt="Phool festive gifting and home fragrance products"></img>
                 </section>
 
 

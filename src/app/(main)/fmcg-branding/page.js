@@ -395,7 +395,7 @@ async function page() {
                   playsInline
                   className=""
                 /> */}
-                <img src="https://dndesigns.co.in/uploads/pages/fmcgnectarpure.jpg.jpeg" className="img-fluid"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/fmcgnectarpure.jpg.jpeg" className="img-fluid" alt="Nectarpure whey protein brand identity and packaging design"></img>
                 <div className="port-content">
                   <div className="potfolio-div-btns">
                     <div className="port-div-headg">
@@ -427,7 +427,7 @@ async function page() {
                   playsInline
                   className=""
                 /> */}
-                <img src="https://dndesigns.co.in/uploads/pages/let.jpg" className="img-fluid"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/let.jpg" className="img-fluid" alt="Let's Supp nutraceutical brand identity and packaging design"></img>
                 <div className="port-content">
                   <div className="potfolio-div-btns">
                     <div className="port-div-headg">
@@ -475,6 +475,7 @@ async function page() {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/nwjkebhdn.webp"
                   className="img-fluid"
+                  alt="Wlue's Makhana brand identity and packaging design"
                 />
                 <div className="port-content">
                   <div className="potfolio-div-btns">
@@ -593,7 +594,7 @@ async function page() {
                   playsInline
                   className=""
                 /> */}
-                <img src="https://dndesigns.co.in/uploads/pages/lppackgingorgainc.gif" className="img-fluid"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/lppackgingorgainc.gif" className="img-fluid" alt="	iOrganic organic food brand packaging and identity design"></img>
                 <div className="port-content">
                   <div className="potfolio-div-btns">
                     <div className="port-div-headg">
@@ -619,7 +620,7 @@ async function page() {
            <div className="row port-row">
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                        <img src="https://dndesigns.co.in/uploads/pages/newupdatednbrendKozu.jpg.jpeg" className="img-fluid"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/newupdatednbrendKozu.jpg.jpeg" className="img-fluid" alt='	Kozu caffeinated water brand identity and packaging design'></img>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -641,7 +642,7 @@ async function page() {
               
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                      <img src="https://dndesigns.co.in/uploads/pages/industrypagesiwehjdsmiatra.jpg.jpeg" className="img-fluid" />
+                      <img src="https://dndesigns.co.in/uploads/pages/industrypagesiwehjdsmiatra.jpg.jpeg" className="img-fluid" alt="Miatra Makhana brand identity and Mithila-inspired packaging design"/>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -844,7 +845,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/fmcgfoodandfirsticon.svg" className="fmcg-industries-icon"></img> */}
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/fmcgindustesersweservelogooneMaskgroup.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/fmcgindustesersweservelogooneMaskgroup.svg" className="fmcg-industries-icon" alt="Food and packaged food FMCG branding"></img>
               </div>
 
               <p className="fmcg-industries-para">Food & Packaged Foods</p>
@@ -853,7 +854,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/bevargegesfmcgbraningicon.svg" className="fmcg-industries-icon"></img> */}
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/fmcgnewfoddandhediconMask group.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/fmcgnewfoddandhediconMask group.svg" className="fmcg-industries-icon" alt="Beverage FMCG branding"></img>
               </div>
               <p className="fmcg-industries-para">Beverages</p>
             </div>
@@ -861,7 +862,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/fmcgbraningicondaiiry.svg" className="fmcg-industries-icon"></img> */}
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/dairyfmcgnewiconMask group.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/dairyfmcgnewiconMask group.svg" className="fmcg-industries-icon" alt="Dairy product FMCG branding"></img>
               </div>
               <p className="fmcg-industries-para">Dairy</p>
             </div>
@@ -870,7 +871,7 @@ async function page() {
               {/* <img src="https://dndesigns.co.in/uploads/pages/fmcgbraningiconconfectinary.svg" className="fmcg-industries-icon"></img> */}
 
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/conf4ectionatrynewfmcgicon.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/conf4ectionatrynewfmcgicon.svg" className="fmcg-industries-icon" alt="	Confectionery FMCG branding"></img>
               </div>
               <p className="fmcg-industries-para">Confectionery</p>
             </div>
@@ -879,7 +880,7 @@ async function page() {
               {/* <img src="https://dndesigns.co.in/uploads/pages/groceryfmcgbraningicon.svg" className="fmcg-industries-icon"></img> */}
 
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/stablesandgroceryfmcgnewicon.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/stablesandgroceryfmcgnewicon.svg" className="fmcg-industries-icon" alt="Staples and grocery FMCG branding"></img>
               </div>
               <p className="fmcg-industries-para">Staples & Grocery</p>
             </div>
@@ -887,7 +888,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/personalcasrefmcgbraningicon.svg" className="fmcg-industries-icon"></img> */}
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/personalcasreendXMLID_491_.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/personalcasreendXMLID_491_.svg" className="fmcg-industries-icon" alt="Personal care FMCG branding"></img>
               </div>
               <p className="fmcg-industries-para">Personal Care</p>
             </div>
@@ -895,7 +896,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/fmcgbraningiconhomecare.svg" className="fmcg-industries-icon"></img> */}
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/homecarefmcgewidhVector (2).svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/homecarefmcgewidhVector (2).svg" className="fmcg-industries-icon" alt="	Home care FMCG branding"></img>
               </div>
               <p className="fmcg-industries-para">Home Care</p>
             </div>
@@ -903,21 +904,21 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/fmcgbraningiconbabycare.svg" className="fmcg-industries-icon"></img> */}
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/wehdbabycareejhd.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/wehdbabycareejhd.svg" className="fmcg-industries-icon" alt="Baby care FMCG branding"></img>
               </div>
               <p className="fmcg-industries-para">Baby Care</p>
             </div>
             {/* 9 */}
             <div className="fmcg-industries-single-col-div">
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/healthandwellnessewdkjVector(2).svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/healthandwellnessewdkjVector(2).svg" className="fmcg-industries-icon" alt="	Health and wellness FMCG branding"></img>
               </div>
               <p className="fmcg-industries-para">Health & Wellness</p>
             </div>
             {/* 10 */}
             <div className="fmcg-industries-single-col-div">
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/petcarefmcgnewicon.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/petcarefmcgnewicon.svg" className="fmcg-industries-icon" alt="petcarefmcgnewicon.svg"></img>
               </div>
               <p className="fmcg-industries-para">Pet Care</p>
             </div>
@@ -960,6 +961,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedidentity.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="FMCG brand identity design and visual identity system"
                   ></img>
                 </div>
               </Link>
@@ -986,6 +988,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/fmcg-pagebrand-positining.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="FMCG brand positioning and strategy"
                   ></img>
                 </div>
               </Link>
@@ -1012,6 +1015,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedpackaging-design.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="	FMCG packaging design for consumer products"
                   ></img>
                 </div>
               </Link>
@@ -1039,6 +1043,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedwebsite-design.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="	FMCG website design and digital brand experience"
                   ></img>
                 </div>
               </Link>
@@ -1064,6 +1069,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/fmcg-pagevisual-assets.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="	FMCG product photography and visual asset creation"
                   ></img>
                 </div>
               </Link>
@@ -1089,6 +1095,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedgtm.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="FMCG go-to-market strategy and product launch planning"
                   ></img>
                 </div>
               </Link>

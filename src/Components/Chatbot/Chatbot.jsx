@@ -1055,6 +1055,7 @@ export default function Chatbot() {
       {!isOpen && (
         
        <img src="https://dndesigns.co.in/uploads/avatars/chatbotnewicon.png" className="img-fluid chatbot-button"
+       alt="ai chat bot"
           onClick={() =>
             setIsOpen(true)
           }

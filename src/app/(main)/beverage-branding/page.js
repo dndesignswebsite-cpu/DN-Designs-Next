@@ -439,6 +439,7 @@ async function page() {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/our-work-portfolioneuzen.jpg.jpeg"
                   className="img-fluid"
+                  alt="Neuzen productivity drink brand identity and packaging design"
                 />
                 <div className="port-content">
                   <div className="potfolio-div-btns">
@@ -464,6 +465,7 @@ async function page() {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/egwdjjbjhewFLUKE.jpg.jpeg"
                   className="img-fluid"
+                  alt="Fluke functional energy drink can and brand identity design"
                 />
                 <div className="port-content">
                   <div className="potfolio-div-btns">
@@ -497,6 +499,7 @@ async function page() {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/rekwhrfdjbrrat_03.jpg.jpeg"
                   className="img-fluid"
+                  alt="Brrat energy drink can packaging and visual identity"
                 />
                 <div className="port-content">
                   <div className="potfolio-div-btns">
@@ -521,7 +524,7 @@ async function page() {
            <div className="row port-row">
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                        <img src="https://dndesigns.co.in/uploads/pages/newupdatednbrendKozu.jpg.jpeg" className="img-fluid"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/newupdatednbrendKozu.jpg.jpeg" className="img-fluid" alt="Kozu caffeinated water bottle branding and packaging design"></img>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -543,7 +546,7 @@ async function page() {
               
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                      <img src="https://dndesigns.co.in/uploads/pages/ekosourportfoliograohicehbw.jpeg" className="img-fluid" />
+                      <img src="https://dndesigns.co.in/uploads/pages/ekosourportfoliograohicehbw.jpeg" className="img-fluid" alt="Ekos beverage brand identity and packaging design" />
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -816,6 +819,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedstrategy.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="Beverage brand strategy and positioning"
                   ></img>
                 </div>
               </Link>
@@ -838,6 +842,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/bevardjewdbrand-identity.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="Beverage brand identity design"
                   ></img>
                 </div>
               </Link>
@@ -860,6 +865,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/bevardjewdbrand-identity.jpgpackaging-design.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="	Beverage packaging design for cans, bottles and labels"
                   ></img>
                 </div>
               </Link>
@@ -884,6 +890,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/bevardjewdbrand-identity.jpgwebsite.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="Beverage website design and digital brand experience"
                   ></img>
                 </div>
               </Link>
@@ -906,6 +913,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/fmcg-pagevisual-assets.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="fmcg-pagevisual-assets.jpg"
                   ></img>
                 </div>
               </Link>
@@ -928,6 +936,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedgtm.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="Beverage go-to-market strategy and launch planning"
                   ></img>
                 </div>
               </Link>

@@ -432,23 +432,28 @@ async function page() {
           </div>
           <div className="conceptual-photgraphy-div-mobile">
           <div className="conceptual-photgraphy-div-mobile-img-div">
-            <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography1.jpg" className="img-fluid conceptual-photgraphy-div-mobile-img"/>
+            <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography1.jpg" className="img-fluid conceptual-photgraphy-div-mobile-img"
+            alt="Conceptual product photography for brand storytelling"/>
           </div>
 
           <div className="conceptual-photgraphy-div-mobile-img-div">
-            <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography2.jpg" className="img-fluid conceptual-photgraphy-div-mobile-img"/>
+            <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography2.jpg" className="img-fluid conceptual-photgraphy-div-mobile-img"
+            alt="Creative conceptual product photography"/>
           </div>
 
           <div className="conceptual-photgraphy-div-mobile-img-div">
-            <img src="https://dndesigns.co.in/uploads/pages/newoneresizedconceptulphotographyimage.jpg" className="img-fluid conceptual-photgraphy-div-mobile-img"/>
+            <img src="https://dndesigns.co.in/uploads/pages/newoneresizedconceptulphotographyimage.jpg" className="img-fluid conceptual-photgraphy-div-mobile-img"
+            alt="Conceptual photography for product storytelling"/>
           </div>
 
           <div className="conceptual-photgraphy-div-mobile-img-div">
-            <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography3.jpg" className="img-fluid conceptual-photgraphy-div-mobile-img"/>
+            <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography3.jpg" className="img-fluid conceptual-photgraphy-div-mobile-img"
+            alt="Creative product photography with conceptual styling"/>
           </div>
 
           <div className="conceptual-photgraphy-div-mobile-img-div">
-            <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography4.jpg" className="img-fluid conceptual-photgraphy-div-mobile-img"/>
+            <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography4.jpg" className="img-fluid conceptual-photgraphy-div-mobile-img"
+            alt="Conceptual product photography for visual brand communication"/>
           </div>
           </div>
 
@@ -502,7 +507,8 @@ No guesswork, no wasted production time, and no on-set surprises. Just visuals t
                 className=""
               /> */}
 
-              <img src="https://dndesigns.co.in/uploads/pages/eccomercePhotography.gif" className="img-fluid e-commerce-photography-img"/>
+              <img src="https://dndesigns.co.in/uploads/pages/eccomercePhotography.gif" className="img-fluid e-commerce-photography-img"
+              alt="E-commerce product photography for online marketplaces"/>
             </div>
           </div>
           <div className="row">

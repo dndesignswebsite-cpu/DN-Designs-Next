@@ -496,7 +496,7 @@ async function page() {
                 <div className="our-brand-mobile-div-clield">
                   <Image
                   src="https://dndesigns.co.in/uploads/pages/2ehwrkjd3hjrekfh5iruphone.jpg.jpeg"
-                  alt="branding page"
+                  alt="branding page case studies"
                   width={1500}
                   height={1000}
                   className="responsive-img our-brand-mobile-div-img"
@@ -534,7 +534,7 @@ async function page() {
                   /> */}
                    <Image
                  src={imageUrl + "enlite main graphic.webp"} 
-                  alt="branding page"
+                  alt="branding page case studies"
                   width={1500}
                   height={1000}
                   className="responsive-img our-brand-mobile-div-img"
@@ -574,7 +574,7 @@ async function page() {
                   /> */}
                   <Image
                   src="https://dndesigns.co.in/uploads/pages/lestupcase12mobile.jpg.jpeg"
-                  alt="branding page"
+                  alt="branding page case studies"
                   width={1500}
                   height={1000}
                   className="responsive-img our-brand-mobile-div-img"
@@ -657,7 +657,7 @@ async function page() {
                   /> */}
                   <Image
                   src={imageUrl + "ewrfeferf.webp"}
-                  alt="branding page"
+                  alt="branding page case studies"
                   width={1500}
                   height={1000}
                   className="responsive-img our-brand-mobile-div-img"

@@ -211,7 +211,7 @@ export default function PhotographyHero() {
                 gridColumn: tile.col + 1,
               }}
             >
-              <img src={tile.url} alt="Gallery item" draggable="false" loading="lazy" />
+              <img src={tile.url} alt="Commercial product photography portfolio image" draggable="false" loading="lazy" />
             </div>
           ))}
         </div>

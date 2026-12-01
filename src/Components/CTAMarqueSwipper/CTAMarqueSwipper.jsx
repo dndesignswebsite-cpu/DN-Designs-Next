@@ -251,7 +251,7 @@ function CTAMarqueSwipper() {
                 <div className='cta-col-img-div'>
                   <img src="https://dndesigns.co.in/uploads/pages/ctaswipperhjwewdfh8.jpg.jpeg" className='img-fluid cta-swipper-img cta-swipper-img-desktop' alt="India's first productivity drink, branded by DN Designs"/>
 
-                  <img src="https://dndesigns.co.in/uploads/pages/newzenrehdfmobileejh8.jpg.jpeg" className='img-fluid cta-swipper-img cta-swipper-img-mobile'/>
+                  <img src="https://dndesigns.co.in/uploads/pages/newzenrehdfmobileejh8.jpg.jpeg" className='img-fluid cta-swipper-img cta-swipper-img-mobile' alt="India's first productivity drink, branded by DN Designs"/>
                 </div>
               </div>
             </div>
@@ -390,9 +390,9 @@ function CTAMarqueSwipper() {
               
               <div className='col-12 col-sm-12 col-md-4 col-lg-4'>
                 <div className='cta-col-img-div'>
-                  <img src="https://dndesigns.co.in/uploads/pages/feechitakealookindiasfirstjelly.webp" className='img-fluid cta-swipper-img cta-swipper-img-desktop' alt='Qaasa jewellery brand preview'/>
+                  <img src="https://dndesigns.co.in/uploads/pages/feechitakealookindiasfirstjelly.webp" className='img-fluid cta-swipper-img cta-swipper-img-desktop' alt='Feechi Jelly brand preview'/>
 
-                  <img src="https://dndesigns.co.in/uploads/pages/feechitakealookindiasfirstjellymobile.jpg" className='img-fluid cta-swipper-img cta-swipper-img-mobile' alt='Qaasa jewellery brand preview'/>
+                  <img src="https://dndesigns.co.in/uploads/pages/feechitakealookindiasfirstjellymobile.jpg" className='img-fluid cta-swipper-img cta-swipper-img-mobile' alt='Feechi Jelly brand preview'/>
                 </div>
               </div>
             </div>
@@ -416,9 +416,9 @@ function CTAMarqueSwipper() {
               </div>
               <div className='col-12 col-sm-12 col-md-4 col-lg-4'>
                 <div className='cta-col-img-div'>
-                  <img src="https://dndesigns.co.in/uploads/pages/mazewalkSteppingIntoSomethingNew.webp" className='img-fluid cta-swipper-img cta-swipper-img-desktop' alt='Qaasa jewellery brand preview'/>
+                  <img src="https://dndesigns.co.in/uploads/pages/mazewalkSteppingIntoSomethingNew.webp" className='img-fluid cta-swipper-img cta-swipper-img-desktop' alt='Mazewalk footwear brand preview'/>
 
-                  <img src="https://dndesigns.co.in/uploads/pages/mazewalkSteppingIntoSomethingNewmobile.jpg" className='img-fluid cta-swipper-img cta-swipper-img-mobile' alt='Qaasa jewellery brand preview'/>
+                  <img src="https://dndesigns.co.in/uploads/pages/mazewalkSteppingIntoSomethingNewmobile.jpg" className='img-fluid cta-swipper-img cta-swipper-img-mobile' alt='Mazewalk footwear brand preview'/>
                 </div>
               </div>
             </div>
