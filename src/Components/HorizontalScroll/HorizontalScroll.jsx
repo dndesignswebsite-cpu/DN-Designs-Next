@@ -213,7 +213,7 @@ export default function HorizontalScroll() {
                       playsInline
                     />
                   ) : (
-                     <img src={item.img} className="img-fluid" /> 
+                     <img src={item.img} className="img-fluid" alt="branding page case studies" /> 
                     // change
                     /* <Image 
                     src={item.img}

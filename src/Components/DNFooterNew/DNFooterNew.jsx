@@ -53,21 +53,21 @@ function DNFooterNew() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram">
-              <img src="https://dndesigns.co.in/uploads/pages/neinstabahudtvhasdwi236.svg" className='footer-social-icons'></img>
+              <img src="https://dndesigns.co.in/uploads/pages/neinstabahudtvhasdwi236.svg" className='footer-social-icons' alt="insta icon dn designs"></img>
               </a>
 
               <a  href="https://www.behance.net/dndesignss"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Behance">
-              <img src="https://dndesigns.co.in/uploads/pages/NEWbehancefooterimagesvgformat.svg" className='footer-social-icons'></img>
+              <img src="https://dndesigns.co.in/uploads/pages/NEWbehancefooterimagesvgformat.svg" className='footer-social-icons' alt="behance logo dn designs"></img>
               </a>
 
                   <a href="https://www.linkedin.com/company/dn-designs-india"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Linkedin">
-              <img src="https://dndesigns.co.in/uploads/pages/newlinkindinefooetrsvgformat.svg" className='footer-social-icons'>
+              <img src="https://dndesigns.co.in/uploads/pages/newlinkindinefooetrsvgformat.svg" className='footer-social-icons' alt="linkedin logo dn designs">
               </img>
               </a>
                  
@@ -78,7 +78,7 @@ function DNFooterNew() {
               <div className='col-12 col-sm-12 col-md-6 col-lg-3 DNFooterNew-footer-list-div mt-4 order-3 order-md-4'>
               <p className='DNFooterNew-footer-list-label'>Contact Us</p>
               <ul className='DNFooterNew-footer-list-item-div'>
-                 <li className='DNFooterNew-footer-list-item'><a href="tel:+91 8683911100"> +91 868 391 1100 </a></li>
+                 <li className='DNFooterNew-footer-list-item'><a href="tel:+919416011100"> +91 941 601 1100 </a></li>
 
                  <li className='DNFooterNew-footer-list-item'> <a href="tel:+91 7206605872"> +91 720 660 5872 </a></li>
                   

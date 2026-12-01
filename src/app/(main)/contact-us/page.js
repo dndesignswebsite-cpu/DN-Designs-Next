@@ -130,7 +130,7 @@ async function page() {
               </div>
               <div className="contact-info-col-text-div">
                 <p className="contact-info-col-text-div-label">Mobile Number</p>
-                <p className="contact-info-col-text-div-para-desc contact-info-col-text-div-para-desc-number"><a href="tel:+91 8683911100">+91 8683911100</a>, <a href="tel:+91 7206605872">+91 7206605872</a></p>
+                <p className="contact-info-col-text-div-para-desc contact-info-col-text-div-para-desc-number"><a href="tel:+91 9416011100">+91 9416011100</a>, <a href="tel:+91 7206605872">+91 7206605872</a></p>
               </div>
             </div>
           </div>

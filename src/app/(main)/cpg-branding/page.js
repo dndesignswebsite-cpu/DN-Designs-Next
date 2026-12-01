@@ -389,7 +389,7 @@ async function page() {
             className=""
           /> */}
 
-          <img src="https://dndesigns.co.in/uploads/pages/let.jpg" className="img-fluid"/>
+          <img src="https://dndesigns.co.in/uploads/pages/let.jpg" className="img-fluid" alt="Let's Supp nutraceutical brand identity and packaging design"/>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -440,7 +440,7 @@ async function page() {
 
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                      <img src="https://dndesigns.co.in/uploads/pages/nwjkebhdn.webp" className="img-fluid" />
+                      <img src="https://dndesigns.co.in/uploads/pages/nwjkebhdn.webp" className="img-fluid" alt="	Wlue's Makhana brand identity and packaging design" />
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -474,7 +474,7 @@ async function page() {
             playsInline
             className=""
           /> */}
-          <img src="https://dndesigns.co.in/uploads/pages/fmcgnectarpure.jpg.jpeg" className="img-fluid"/>
+          <img src="https://dndesigns.co.in/uploads/pages/fmcgnectarpure.jpg.jpeg" className="img-fluid" alt="Nectarpure whey protein brand identity and packaging design"/>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -526,7 +526,7 @@ async function page() {
               
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                      <img src="https://dndesigns.co.in/uploads/pages/lppackgingorgainc.gif" className="img-fluid" />
+                      <img src="https://dndesigns.co.in/uploads/pages/lppackgingorgainc.gif" className="img-fluid" alt="CPG packaging design and brand identity showcase"/>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -555,7 +555,7 @@ async function page() {
                            <div className="row port-row">
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                        <img src="https://dndesigns.co.in/uploads/pages/newupdatednbrendKozu.jpg.jpeg" className="img-fluid"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/newupdatednbrendKozu.jpg.jpeg" className="img-fluid" alt="Kozu caffeinated water brand packaging and identity design"></img>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -577,7 +577,7 @@ async function page() {
               
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                      <img src="https://dndesigns.co.in/uploads/pages/industrypagesiwehjdsmiatra.jpg.jpeg" className="img-fluid" />
+                      <img src="https://dndesigns.co.in/uploads/pages/industrypagesiwehjdsmiatra.jpg.jpeg" className="img-fluid" alt="CPG brand packaging and consumer product design"/>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -689,7 +689,7 @@ async function page() {
                   </div>
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedstrategy.jpg"
-                    className="img-fluid everything-a-food-section-col-img"
+                    className="img-fluid everything-a-food-section-col-img" alt="	CPG brand strategy and positioning"
                   ></img>
                 </div>
               </Link>
@@ -712,6 +712,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedidentity.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="CPG brand identity design and visual identity system"
                   ></img>
                 </div>
               </Link>
@@ -734,6 +735,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedpackaging-design.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="CPG packaging design for consumer products"
                   ></img>
                 </div>
               </Link>
@@ -758,6 +760,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedwebsite-design.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="CPG website design and digital brand experience"
                   ></img>
                 </div>
               </Link>
@@ -780,6 +783,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedbrand-communication.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="CPG brand communication and visual design"
                   ></img>
                 </div>
               </Link>
@@ -802,6 +806,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedgtm.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="foodandbaveragesupdatedgtm.jpg"
                   ></img>
                 </div>
               </Link>

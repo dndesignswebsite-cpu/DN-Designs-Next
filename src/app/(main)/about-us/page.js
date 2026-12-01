@@ -298,7 +298,7 @@ async function page() {
             <div className='row product-and-brand-row'>
               <div className="col-12 col-sm-12 col-md-5 col-lg-5">
                 <div className='product-and-brand-img-col g-0'>
-                  <img src="https://dndesigns.co.in/uploads/pages/aboutbranding1 (2).webp" className='img-fluid product-and-brand-img'></img>
+                  <img src="https://dndesigns.co.in/uploads/pages/aboutbranding1 (2).webp" className='img-fluid product-and-brand-img' alt='DN Designs branding strategy and brand identity design'></img>
                 </div>
               </div>
               <div className='col-12 col-sm-12 col-md-7 col-lg-7'>
@@ -321,7 +321,7 @@ async function page() {
               </div>
               <div className="col-12 col-sm-12 col-md-5 col-lg-5">
                 <div className='product-and-brand-img-col'>
-                  <img src="https://dndesigns.co.in/uploads/pages/communicationabout2.webp" className='img-fluid product-and-brand-img'></img>
+                  <img src="https://dndesigns.co.in/uploads/pages/communicationabout2.webp" className='img-fluid product-and-brand-img' alt='DN Designs brand communication and digital marketing design'></img>
                 </div>
               </div> 
             </div>
@@ -330,7 +330,7 @@ async function page() {
             <div className='row product-and-brand-row product-and-brand-row-third g-0'>
               <div className="col-12 col-sm-12 col-md-5 col-lg-5">
                 <div className='product-and-brand-img-col'>
-                  <img src="https://dndesigns.co.in/uploads/pages/aboutuswebsite.webp" className='img-fluid product-and-brand-img'></img>
+                  <img src="https://dndesigns.co.in/uploads/pages/aboutuswebsite.webp" className='img-fluid product-and-brand-img' alt='	DN Designs website design and digital experience'></img>
                 </div>
               </div>
               <div className='col-12 col-sm-12 col-md-7 col-lg-7'>

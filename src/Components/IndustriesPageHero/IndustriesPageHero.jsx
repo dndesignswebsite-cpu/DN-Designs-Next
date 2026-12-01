@@ -25,7 +25,7 @@ function IndustriesPageHero({heroLabel,heroHead, heroParaDesc, pageHeroimgurl}) 
 
             <div className="col-12 col-sm-12 col-md-12 col-lg-6 mt-4">
                 <div className="fnb-page-hero-img-col">
-                    <img src={pageHeroimgurl} className="img-fluid fnb-page-hero-img-col-img"></img>
+                    <img src={pageHeroimgurl} className="img-fluid fnb-page-hero-img-col-img" alt="DN Designs served industries"></img>
                 </div>
             </div>
 

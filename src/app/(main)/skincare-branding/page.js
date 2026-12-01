@@ -620,6 +620,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedstrategy.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="	Skincare brand strategy and positioning"
                   ></img>
                 </div>
               </Link>
@@ -642,6 +643,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/skiancarelogo-design.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="Skincare brand identity and logo design"
                   ></img>
                 </div>
               </Link>
@@ -664,6 +666,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/skiancarepackaging-design.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="	Skincare packaging design for beauty products"
                   ></img>
                 </div>
               </Link>
@@ -688,6 +691,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/skiancarewebsite.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="	Skincare website design and digital brand experience"
                   ></img>
                 </div>
               </Link>
@@ -710,6 +714,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/skiancarecommunication-design.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="	Skincare brand communication and visual design"
                   ></img>
                 </div>
               </Link>
@@ -732,6 +737,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/skiancarelaunch-and-growth.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="skiancarelaunch-and-growth.jpg"
                   ></img>
                 </div>
               </Link>

@@ -381,7 +381,7 @@ async function page() {
                   playsInline
                   className=""
                 /> */}
-                 <img src="https://dndesigns.co.in/uploads/pages/fmcgnectarpure.jpg.jpeg" className="img-fluid"></img>
+                 <img src="https://dndesigns.co.in/uploads/pages/fmcgnectarpure.jpg.jpeg" className="img-fluid" alt="Nectarpure whey protein brand identity and packaging design"></img>
                 <div className="port-content">
                   <div className="potfolio-div-btns">
                     <div className="port-div-headg">
@@ -411,7 +411,7 @@ async function page() {
                   playsInline
                   className=""
                 /> */}
-                <img src="https://dndesigns.co.in/uploads/pages/let.jpg" className="img-fluid"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/let.jpg" className="img-fluid" alt="Let's Supp nutraceutical brand identity and packaging design"></img>
                 <div className="port-content">
                   <div className="potfolio-div-btns">
                     <div className="port-div-headg">
@@ -501,6 +501,7 @@ async function page() {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/our-work-portfolioneuzen.jpg.jpeg"
                   className="img-fluid"
+                  alt="Neuzen productivity drink brand identity and packaging design"
                 />
                 <div className="port-content">
                   <div className="potfolio-div-btns">
@@ -546,6 +547,7 @@ async function page() {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Untitled-sunny-singh.webp"
                   className="img-fluid"
+                  alt="Food and wellness brand identity and packaging design by DN Designs"
                 />
                 <div className="port-content">
                   <div className="potfolio-div-btns">
@@ -743,7 +745,8 @@ async function page() {
               {/* <img src="https://dndesigns.co.in/uploads/pages/healthandwellnessFrameservice11984081826 (1).svg" className="fmcg-industries-icon"></img> */}
 
                <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/nutraleticsewdbhjjhb.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/nutraleticsewdbhjjhb.svg" className="fmcg-industries-icon"
+              alt="Nutraceutical and wellness branding"></img>
               </div>
               <p className="fmcg-industries-para">Nutraceuticals</p>
             </div>
@@ -751,7 +754,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/healthandwellnessFrameservice2Frame1984081826 (1).svg" className="fmcg-industries-icon"></img> */}
                <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/supllementsvedhgs.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/supllementsvedhgs.svg" className="fmcg-industries-icon" alt="Supplement branding and packaging design"></img>
               </div>
               <p className="fmcg-industries-para">Supplements</p>
             </div>
@@ -759,7 +762,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/healthandwellnessFrameservice3Frame1984081826 (1).svg" className="fmcg-industries-icon"></img> */}
                <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/functionalehdbjhbhjGroup.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/functionalehdbjhbhjGroup.svg" className="fmcg-industries-icon" alt="Functional beverage branding"></img>
               </div>
               <p className="fmcg-industries-para">Functional Beverages</p>
             </div>
@@ -767,7 +770,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/healthandwellnessFrameservice4Frame1984081826 (1).svg" className="fmcg-industries-icon"></img> */}
                <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/wekjdn34ewdjwellnessGroup 1000001488.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/wekjdn34ewdjwellnessGroup 1000001488.svg" className="fmcg-industries-icon" alt="Healthy snacks branding and packaging design"></img>
               </div>
               <p className="fmcg-industries-para">Healthy Snacks</p>
             </div>
@@ -775,7 +778,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/healthandwellnessFrameservicewedjFrame 1984081826 (1).svg" className="fmcg-industries-icon"></img> */}
                <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/organicfoodwejdGroup 1000001495.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/organicfoodwejdGroup 1000001495.svg" className="fmcg-industries-icon" alt="Organic food branding and packaging design"></img>
               </div>
               <p className="fmcg-industries-para">Organic Foods</p>
             </div>
@@ -783,7 +786,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/healthandwellnessFrameserviceayurvedicFrame1984081826 (1).svg" className="fmcg-industries-icon"></img> */}
                <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/aayurvedicjrhfdVector(2).svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/aayurvedicjrhfdVector(2).svg" className="fmcg-industries-icon" alt="Ayurvedic and herbal product branding"></img>
               </div>
               <p className="fmcg-industries-para">Ayurveda and Herbal Products</p>
             </div>
@@ -791,7 +794,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/healthandwellnessFrameservicewsdaeFrame1984081826 (1).svg" className="fmcg-industries-icon"></img> */}
                <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/sportsnutritionhwebjd.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/sportsnutritionhwebjd.svg" className="fmcg-industries-icon" alt="Sports nutrition branding and packaging design"></img>
               </div>
               <p className="fmcg-industries-para">Sports Nutrition</p>
             </div>
@@ -799,7 +802,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/healthandwellnessFrameservicewegvdshvhvqw778Frame1984081826 (1).svg" className="fmcg-industries-icon"></img> */}
                <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/wellnesehbdCosmetic.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/wellnesehbdCosmetic.svg" className="fmcg-industries-icon" alt="Skincare and personal care branding"></img>
               </div>
               <p className="fmcg-industries-para">Skincare and Personal Care</p>
             </div>
@@ -807,7 +810,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/healthandwellnessFrameservicemcbdrew789Frame1984081826 (1).svg" className="fmcg-industries-icon"></img> */}
                <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/medicalrequrmentshedVitamin.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/medicalrequrmentshedVitamin.svg" className="fmcg-industries-icon" alt="Medical nutrition branding and packaging design"></img>
               </div>
               <p className="fmcg-industries-para">Medical Nutrition</p>
             </div>
@@ -815,7 +818,7 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/healthandwellnessFrameservicewsadvnnmeFrame1984081826 (1).svg" className="fmcg-industries-icon"></img> */}
                <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/wellnessstartupGroup 1000001496.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/wellnessstartupGroup 1000001496.svg" className="fmcg-industries-icon" alt="Wellness startup branding and identity design"></img>
               </div>
               <p className="fmcg-industries-para">Wellness Startups</p>
             </div>
@@ -856,6 +859,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedstrategy.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="Wellness brand strategy and positioning"
                   ></img>
                 </div>
               </Link>
@@ -878,6 +882,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/wellnessbrandingbrand-identity.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="Wellness brand identity design and visual identity system"
                   ></img>
                 </div>
               </Link>
@@ -900,6 +905,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/wellnessbrandingpackaging-design.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="Wellness packaging design for health and wellness products"
                   ></img>
                 </div>
               </Link>
@@ -924,6 +930,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/wellnessbrandingcommunication-design.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="Wellness brand communication and visual design"
                   ></img>
                 </div>
               </Link>
@@ -946,6 +953,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/wellnessbrandinggtm.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="Wellness brand launch and go-to-market strategy"
                   ></img>
                 </div>
               </Link>
@@ -968,6 +976,7 @@ async function page() {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/wellnessbrandingproduct-visual.jpg"
                     className="img-fluid everything-a-food-section-col-img"
+                    alt="Wellness product photography and visual content"
                   ></img>
                 </div>
               </Link>

@@ -522,7 +522,7 @@ async function page() {
 
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                      <img src="https://dndesigns.co.in/uploads/pages/nwjkebhdn.webp" className="img-fluid" />
+                      <img src="https://dndesigns.co.in/uploads/pages/nwjkebhdn.webp" className="img-fluid" alt="Wlue's Makhana brand identity and packaging design"/>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -597,7 +597,7 @@ async function page() {
 
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                      <img src="https://dndesigns.co.in/uploads/pages/Untitled-sunny-singh.webp" className="img-fluid" />
+                      <img src="https://dndesigns.co.in/uploads/pages/Untitled-sunny-singh.webp" className="img-fluid" alt="Food and beverage brand identity and packaging design by DN Designs"/>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -697,7 +697,8 @@ async function page() {
                         <h2 className="everything-a-food-section-col-content-div-head">Brand Strategy</h2>
                         <p className="everything-a-food-section-col-content-div-para-desc">Before any design work begins, we define what a food or beverage brand stands for: its positioning, values and the promise it can actually keep. This foundation shapes every decision that follows, from naming to packaging to campaign tone.</p>
                       </div>
-                      <img src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedstrategy.jpg" className="img-fluid everything-a-food-section-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedstrategy.jpg" className="img-fluid everything-a-food-section-col-img"
+                      alt="	Food and beverage brand strategy and positioning"></img>
                     </div>
                     </Link>
                   </div>
@@ -710,7 +711,8 @@ async function page() {
                         <h2 className="everything-a-food-section-col-content-div-head">Brand Identity</h2>
                         <p className="everything-a-food-section-col-content-div-para-desc">A brand's identity is more than a logo; it's the visual and verbal language that makes a product recognisable across a shelf, a delivery app and a social feed. As a food branding and design agency, we build identity systems that scale as SKUs and categories expand.</p>
                       </div>
-                      <img src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedidentity.jpg" className="img-fluid everything-a-food-section-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedidentity.jpg" className="img-fluid everything-a-food-section-col-img"
+                      alt="Food and beverage brand identity design"></img>
                     </div>
                     </Link>
                   </div>
@@ -723,7 +725,8 @@ async function page() {
                         <h2 className="everything-a-food-section-col-content-div-head">Packaging Design</h2>
                         <p className="everything-a-food-section-col-content-div-para-desc">As a food and drink branding agency, we build packaging that wins attention first, and trust next. Together, they win customers. Our designs meet regulatory requirements and perform equally well on physical retail shelves, quick commerce, and marketplaces.  </p>
                       </div>
-                      <img src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedpackaging-design.jpg" className="img-fluid everything-a-food-section-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedpackaging-design.jpg" className="img-fluid everything-a-food-section-col-img"
+                      alt="Food and beverage packaging design for retail and ecommerce"></img>
                     </div>
                     </Link>
                   </div>
@@ -741,7 +744,8 @@ async function page() {
                         <h2 className="everything-a-food-section-col-content-div-head">Brand Communication</h2>
                         <p className="everything-a-food-section-col-content-div-para-desc">From product copy to social posts, brand communication is where a food brand's personality either lands or falls flat. We build communication that speaks with clarity and confidence, so a brand connects emotionally with its target audience and appears credible.</p>
                       </div>
-                      <img src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedbrand-communication.jpg" className="img-fluid everything-a-food-section-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedbrand-communication.jpg" className="img-fluid everything-a-food-section-col-img"
+                      alt="	Food and beverage brand communication and visual design"></img>
                     </div>
                     </Link>
                   </div>
@@ -754,7 +758,8 @@ async function page() {
                         <h2 className="everything-a-food-section-col-content-div-head">Website Design</h2>
                         <p className="everything-a-food-section-col-content-div-para-desc">In the digital space, a website is often a food or beverage brand's first real storefront, and it needs to build trust as fast as a shelf pack does in a store. We designs and develop websites that convert browsers into buyers, with SEO built in from day one.</p>
                       </div>
-                      <img src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedwebsite-design.jpg" className="img-fluid everything-a-food-section-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedwebsite-design.jpg" className="img-fluid everything-a-food-section-col-img"
+                      alt="Food and beverage website design and digital brand experience"></img>
                     </div>
                     </Link>
                   </div>
@@ -767,7 +772,8 @@ async function page() {
                         <h2 className="everything-a-food-section-col-content-div-head">GTM Strategy</h2>
                         <p className="everything-a-food-section-col-content-div-para-desc">Launching a food or beverage product takes more than a good recipe: it takes the right launch and expansion strategy, listing strategy, and retail approach. Our GTM strategy maps how a brand actually reaches its first customers and builds momentum.</p>
                       </div>
-                      <img src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedgtm.jpg" className="img-fluid everything-a-food-section-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/foodandbaveragesupdatedgtm.jpg" className="img-fluid everything-a-food-section-col-img"
+                      alt="Food and beverage go-to-market strategy and product launch planning"></img>
                     </div>
                     </Link>
                   </div>
@@ -855,7 +861,8 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/fmcgfoodandfirsticon.svg" className="fmcg-industries-icon"></img> */}
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/packagedsnackshoverredimage.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/packagedsnackshoverredimage.svg" className="fmcg-industries-icon"
+              alt="Packaged snacks branding and packaging design"></img>
               </div>
 
               <p className="fmcg-industries-para">Packaged Snacks</p>
@@ -864,7 +871,8 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/bevargegesfmcgbraningicon.svg" className="fmcg-industries-icon"></img> */}
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/confectionnaryhoverimagered.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/confectionnaryhoverimagered.svg" className="fmcg-industries-icon"
+              alt="confectionnaryhoverimagered.svg"></img>
               </div>
               <p className="fmcg-industries-para">Confectionery</p>
             </div>
@@ -872,7 +880,8 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/fmcgbraningicondaiiry.svg" className="fmcg-industries-icon"></img> */}
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/dairyandfrozenfoodhoverimagered.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/dairyandfrozenfoodhoverimagered.svg" className="fmcg-industries-icon"
+              alt="Dairy and frozen food branding and packaging design"></img>
               </div>
               <p className="fmcg-industries-para">Dairy & Frozen Foods</p>
             </div>
@@ -881,7 +890,8 @@ async function page() {
               {/* <img src="https://dndesigns.co.in/uploads/pages/fmcgbraningiconconfectinary.svg" className="fmcg-industries-icon"></img> */}
 
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/readytoeatreadytocookhoverred.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/readytoeatreadytocookhoverred.svg" className="fmcg-industries-icon"
+              alt="	Ready-to-eat and ready-to-cook food branding"></img>
               </div>
               <p className="fmcg-industries-para">Ready-to-eat and Ready-to-cook</p>
             </div>
@@ -890,7 +900,8 @@ async function page() {
               {/* <img src="https://dndesigns.co.in/uploads/pages/groceryfmcgbraningicon.svg" className="fmcg-industries-icon"></img> */}
 
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/juicesandsoftdrinkswedjf.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/juicesandsoftdrinkswedjf.svg" className="fmcg-industries-icon"
+              alt="Juice and soft drink branding and packaging design"></img>
               </div>
               <p className="fmcg-industries-para">Juices & Soft Drinks</p>
             </div>
@@ -898,7 +909,8 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/personalcasrefmcgbraningicon.svg" className="fmcg-industries-icon"></img> */}
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/teaandcoffeeehoverimage.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/teaandcoffeeehoverimage.svg" className="fmcg-industries-icon"
+              alt="	Tea and coffee brand packaging and identity design"></img>
               </div>
               <p className="fmcg-industries-para">Tea & Coffee</p>
             </div>
@@ -906,7 +918,8 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/fmcgbraningiconhomecare.svg" className="fmcg-industries-icon"></img> */}
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/juicesandsoftdrinkswedjf.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/juicesandsoftdrinkswedjf.svg" className="fmcg-industries-icon"
+              alt="Juice and soft drink branding and packaging design"></img>
               </div>
               <p className="fmcg-industries-para">Caffeinated Drinks</p>
             </div>
@@ -914,21 +927,24 @@ async function page() {
             <div className="fmcg-industries-single-col-div">
               {/* <img src="https://dndesigns.co.in/uploads/pages/fmcgbraningiconbabycare.svg" className="fmcg-industries-icon"></img> */}
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/packagedwatrhoverimage.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/packagedwatrhoverimage.svg" className="fmcg-industries-icon"
+              alt="Packaged water branding and packaging design"></img>
               </div>
               <p className="fmcg-industries-para">Packaged Water</p>
             </div>
             {/* 9 */}
             <div className="fmcg-industries-single-col-div">
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/functinalbevaragesekhfkhover.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/functinalbevaragesekhfkhover.svg" className="fmcg-industries-icon"
+              alt="	Functional beverage branding and packaging design"></img>
               </div>
               <p className="fmcg-industries-para">Functional Beverages</p>
             </div>
             {/* 10 */}
             <div className="fmcg-industries-single-col-div">
               <div className="fmcg-industries-icon-div">
-              <img src="https://dndesigns.co.in/uploads/pages/nutracuticalhealthewd.svg" className="fmcg-industries-icon"></img>
+              <img src="https://dndesigns.co.in/uploads/pages/nutracuticalhealthewd.svg" className="fmcg-industries-icon"
+              alt="	Nutraceutical and health food branding and packaging design"></img>
               </div>
               <p className="fmcg-industries-para">Nutraceuticals & Health Foods</p>
             </div>
@@ -947,7 +963,8 @@ async function page() {
 
             <div className="col-12 col-sm-12 col-md-12 col-lg-3 mt-4">
               <div className="bussiness-we-brand-section-col-div-black">
-                <img src="https://dndesigns.co.in/uploads/pages/foodandbevaragesevenimage.png" className="img-fluid foodandbevaragesevenimage"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/foodandbevaragesevenimage.png" className="img-fluid foodandbevaragesevenimage"
+                alt="	Food and beverage brand illustration"></img>
                  <h2 className="bussiness-we-brand-section-col-div-number-black">01</h2>
                  <div className="bussiness-we-brand-section-col-div-bottom-black">
                   <h3 className="bussiness-we-brand-section-col-div-bottom-head-black">Food & Beverage Startups</h3>
@@ -968,7 +985,8 @@ async function page() {
                   </p>
                  </div>
                   <h2 className="bussiness-we-brand-section-col-div-number-white">02</h2>
-                  <img src="https://dndesigns.co.in/uploads/pages/foodandbevaragesoddimage.png" className="img-fluid foodandbevaragesoddimage"></img>
+                  <img src="https://dndesigns.co.in/uploads/pages/foodandbevaragesoddimage.png" className="img-fluid foodandbevaragesoddimage"
+                  alt="Food and beverage brand growth illustration"></img>
               </div>
             </div>
 

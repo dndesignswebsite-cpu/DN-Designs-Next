@@ -119,7 +119,7 @@ function AboutUsHoverPage() {
               <img
                 key={activeImage}
                 src={activeImage}
-                alt="service"
+                alt="Brand strategy and identity design services by DN Designs"
                 className="about-us-hover-img fade-in"
               />
             </div>
@@ -181,7 +181,7 @@ function AboutUsHoverPage() {
         <div className="about-us-hover-section-mobile">
 
           <div className="about-us-hover-section-mobile-div">
-            <img src="https://dndesigns.co.in/uploads/pages/brand-stratergy.webp" className="img-fluid about-us-hover-section-mobile-div-img"></img>
+            <img src="https://dndesigns.co.in/uploads/pages/brand-stratergy.webp" className="img-fluid about-us-hover-section-mobile-div-img" alt="Brand strategy and identity design services by DN Designs"></img>
           <div className="about-us-hover-list-div">
                 <h3 className="about-us-hover-list-head">
                   [ Branding ]
@@ -201,7 +201,7 @@ function AboutUsHoverPage() {
 
 
                <div className="about-us-hover-section-mobile-div">
-            <img src="https://dndesigns.co.in/uploads/pages/aboutdigital-marketing.webp" className="img-fluid about-us-hover-section-mobile-div-img"></img>
+            <img src="https://dndesigns.co.in/uploads/pages/aboutdigital-marketing.webp" className="img-fluid about-us-hover-section-mobile-div-img" alt="Digital marketing and brand communication services by DN Designs"></img>
           <div className="about-us-hover-list-div">
                 <h3 className="about-us-hover-list-head">
                   [ Communication ]
@@ -221,7 +221,7 @@ function AboutUsHoverPage() {
 
 
                <div className="about-us-hover-section-mobile-div">
-            <img src="https://dndesigns.co.in/uploads/pages/aboutwebsite-development.webp" className="img-fluid about-us-hover-section-mobile-div-img"></img>
+            <img src="https://dndesigns.co.in/uploads/pages/aboutwebsite-development.webp" className="img-fluid about-us-hover-section-mobile-div-img" alt="Website development and UI UX design services by DN Designs"></img>
           <div className="about-us-hover-list-div">
                 <h3 className="about-us-hover-list-head">
                   [ Web Design ]

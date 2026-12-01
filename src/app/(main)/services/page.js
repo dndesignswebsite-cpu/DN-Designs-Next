@@ -324,7 +324,7 @@ async function page() {
                     <Image
                  src={imageUrl + "Communication.webp"}
                   className="responsive-img front-img front-img-services-page"
-                  alt="services page image"
+                  alt="services Communication strategy"
                   width={1500}
                   height={1500}
                   priority
@@ -401,7 +401,7 @@ async function page() {
                       <Image
                  src={imageUrl + "wegheghhvg.webp"}
                   className="responsive-img front-img front-img-services-page"
-                  alt="services page image"
+                  alt="website designs service"
                   width={1500}
                   height={1500}
                   priority
