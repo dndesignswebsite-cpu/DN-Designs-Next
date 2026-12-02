@@ -140,7 +140,7 @@ async function page() {
                   <Image
                   src={imageUrl + "wlues1.webp"}
                   className="responsive-img mt-5 case-study-img1 wlues-three-by-two-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues makhana branding case study"
                   width={1500}
                   height={1000}
                    sizes="(max-width:768px) 100vw, 100vw"
@@ -191,7 +191,7 @@ async function page() {
              <Image
                   src={imageUrl + "gsadjgjhsd.webp"}
                   className="responsive-img case-study-img8 wlues-swaure-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues makhana brand visual identity"
                   width={1500}
                   height={1500}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -208,7 +208,7 @@ async function page() {
               <Image
                   src={imageUrl + "wvehdhjej.webp"}
                   className="responsive-img case-study-img9 wlues-swaure-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues makhana packaging design"
                   width={1500}
                   height={1500}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -226,7 +226,7 @@ async function page() {
            <Image
                    src={imageUrl + "3ygewudhgew.webp"}
                   className="responsive-img case-study-img5 wlues-three-by-two-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues brand identity and packaging showcase"
                   width={1500}
                   height={1000}
                   sizes="(max-width:768px) 100vw, 100vw"
@@ -282,7 +282,7 @@ async function page() {
                  <Image
                   src={imageUrl + "whevdhvhjvh.webp"}
                   className="responsive-img case-study-img2 mt-lg-4 wlues-swaure-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues logo and brand identity design"
                   width={1500}
                   height={1500}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -299,7 +299,7 @@ async function page() {
             <Image
                   src={imageUrl + "whgevghsdavcd.webp"}
                   className="responsive-img case-study-img3 mt-lg-4 wlues-swaure-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues makhana packaging visual design"
                   width={1500}
                   height={1500}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -330,7 +330,7 @@ async function page() {
             <Image
                   src={imageUrl + "tfewgygvdhgvw.webp"}
                   className="responsive-img case-study-img6 wlues-swaure-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues playful makhana packaging design"
                   width={1500}
                   height={1500}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -360,7 +360,7 @@ async function page() {
              <Image
                   src={imageUrl + "uyfjhjhjhgvvhj.webp"}
                   className="responsive-img case-study-img7 wlues-swaure-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues makhana packaging brand design"
                   width={1500}
                   height={1500}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -377,7 +377,7 @@ async function page() {
              <Image
                   src={imageUrl + "rwqtefdgwvh.webp"}
                   className="responsive-img case-study-img7 wlues-swaure-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues makhana packaging visual identity"
                   width={1500}
                   height={1500}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -395,7 +395,7 @@ async function page() {
           <Image
                   src={imageUrl + "werwhvdshj.webp"}
                   className="responsive-img case-study-img wlues-three-by-two-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues branding and packaging design"
                   width={1500}
                   height={1000}
                   sizes="(max-width:768px) 100vw, 100vw"
@@ -412,7 +412,7 @@ async function page() {
              <Image
                   src={imageUrl + "rwefhdgvhrjdj.webp"}
                   className="responsive-img case-study-img2 mt-lg-4 wlues-swaure-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues makhana product packaging design"
                   width={1500}
                   height={1500}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -429,7 +429,7 @@ async function page() {
             <Image
                   src={imageUrl + "nwjkebhdn.webp"}
                   className="responsive-img case-study-img3 mt-lg-4 wlues-swaure-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues makhana brand visual identity"
                   width={1500}
                   height={1500}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -446,7 +446,7 @@ async function page() {
           <Image
                    src={imageUrl + "mweghgcadsvjg.webp"}
                   className="responsive-img case-study-img wlues-three-by-two-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues packaging design showcase"
                   width={1500}
                   height={1000}
                   sizes="(max-width:768px) 100vw, 100vw"
@@ -464,7 +464,7 @@ async function page() {
             <Image
                    src={imageUrl + "wyegwhdvbnbn.webp"}
                   className="responsive-img case-study-img2 mt-lg-4 wlues-swaure-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues makhana packaging variant design"
                   width={1500}
                   height={1500}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -481,7 +481,7 @@ async function page() {
             <Image
                    src={imageUrl + "yewfdewghe.webp"}
                   className="responsive-img case-study-img3 mt-lg-4 wlues-swaure-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues snack packaging visual identity"
                   width={1500}
                   height={1500}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -500,7 +500,7 @@ async function page() {
           <Image
                   src={imageUrl + "tyweffdcewghvh.webp"}
                   className="responsive-img case-study-img wlues-swaure-img-hgdeh"
-                  alt="Wlues case study page image"
+                  alt="Wlues makhana branding and packaging showcase"
                   width={1080}
                   height={720}
                   sizes="(max-width:768px) 100vw, 100vw"
@@ -519,7 +519,7 @@ async function page() {
              <Image
                   src={imageUrl + "nwejkbhdvvjh.webp"}
                   className="responsive-img case-study-img7 wlues-swaure-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues makhana packaging design"
                   width={1500}
                   height={1500}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -536,7 +536,7 @@ async function page() {
              <Image
                  src={imageUrl + "weigydshvwjd.webp"}
                   className="responsive-img case-study-img7 wlues-swaure-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues visual identity and packaging design"
                   width={1500}
                   height={1500}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -554,7 +554,7 @@ async function page() {
            <Image
                   src={imageUrl + "wejhbvdhgvwehd.webp"}
                   className="responsive-img case-study-img mt-4 p-2 wlues-three-by-two-img"
-                  alt="Wlues case study page image"
+                  alt="Wlues brand packaging design"
                   width={1500}
                   height={1000}
                   sizes="(max-width:768px) 100vw, 100vw"

@@ -9,20 +9,20 @@ function ConceptualPhotographyArrow() {
       <div className='row conceptualphotographyarrowsection-row'>
        <div className='col-3'>
        <div className='conceptualphotography-col-left'>
-        <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography1.jpg" className='img-fluid conceptualphotography-col-img conceptualphotography-col-img-upper'/>
-        <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography2.jpg" className='img-fluid conceptualphotography-col-img'/>
+        <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography1.jpg" className='img-fluid conceptualphotography-col-img conceptualphotography-col-img-upper' alt="Conceptual product photography for brand storytelling"/>
+        <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography2.jpg" className='img-fluid conceptualphotography-col-img' alt="Creative product photography with conceptual styling"/>
        </div>
        </div>
 
        <div className='col-6'>
-        <img src="https://dndesigns.co.in/uploads/pages/newoneresizedconceptulphotographyimage.jpg" className='img-fluid conceptualphotography-mid-col-img'/>
+        <img src="https://dndesigns.co.in/uploads/pages/newoneresizedconceptulphotographyimage.jpg" className='img-fluid conceptualphotography-mid-col-img' alt="Creative conceptual product photography"/>
        </div>
 
         <div className='col-3'>
        <div className='conceptualphotography-col-right'>
-        <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography3.jpg" className='img-fluid conceptualphotography-col-img conceptualphotography-col-img-upper'/>
+        <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography3.jpg" className='img-fluid conceptualphotography-col-img conceptualphotography-col-img-upper' alt="Conceptual photography for product storytelling"/>
        
-        <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography4.jpg" className='img-fluid conceptualphotography-col-img'/>
+        <img src="https://dndesigns.co.in/uploads/pages/conceptualphotography4.jpg" className='img-fluid conceptualphotography-col-img' alt="Creative product photography with conceptual styling"/>
         
        </div>
        </div>

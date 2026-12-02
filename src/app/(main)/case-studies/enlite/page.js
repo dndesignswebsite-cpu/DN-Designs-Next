@@ -54,6 +54,7 @@ export async function generateMetadata() {
     },
   };
 }
+
 // ends here
 
 async function page() {
@@ -137,14 +138,14 @@ async function page() {
             className="img-fluid mt-5 enlitecase-study-img1"
           /> */}
 
-            <Image
-                 src={imageUrl + "Enlite1.webp"}
-                  className="responsive-img mt-5 enlitecase-study-img1 enlitecaseStudyImgThreeByTwo"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1000}
-                  sizes="(max-width:768px) 100vw, 100vw"
-                />
+          <Image
+            src={imageUrl + "Enlite1.webp"}
+            className="responsive-img mt-5 enlitecase-study-img1 enlitecaseStudyImgThreeByTwo"
+            alt="Enlite prebiotic drink branding and packaging design"
+            width={1500}
+            height={1000}
+            sizes="(max-width:768px) 100vw, 100vw"
+          />
         </div>
 
         <div className="row align-items-start mt-5">
@@ -188,15 +189,14 @@ async function page() {
               className="img-fluid enlitecase-study-img8"
             /> */}
 
-            
             <Image
-                src={imageUrl + "Enlite2.webp"}
-                  className="responsive-img enlitecase-study-img8 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+              src={imageUrl + "Enlite2.webp"}
+              className="responsive-img enlitecase-study-img8 enlitecaseStudyImgSquare"
+              alt="Enlite beverage brand identity and packaging design"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
 
           <div className="col-lg-6 col-12 col-md-6">
@@ -206,13 +206,13 @@ async function page() {
               className="img-fluid enlitecase-study-img9"
             /> */}
             <Image
-                src={imageUrl + "Enlite3.webp"}
-                  className="responsive-img enlitecase-study-img9 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+              src={imageUrl + "Enlite3.webp"}
+              className="responsive-img enlitecase-study-img9 enlitecaseStudyImgSquare"
+              alt="Enlite sparkling drink branding and visual identity"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
         </div>
 
@@ -223,14 +223,14 @@ async function page() {
             className="img-fluid enlitecase-study-img5"
           /> */}
 
-           <Image
-                src={imageUrl + "Enlite4.webp"}
-                  className="responsive-img enlitecase-study-img5 enlitecaseStudyImgThreeByTwo"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1000}
-                  sizes="(max-width:768px) 100vw, 100vw"
-                />
+          <Image
+            src={imageUrl + "Enlite4.webp"}
+            className="responsive-img enlitecase-study-img5 enlitecaseStudyImgThreeByTwo"
+            alt="Enlite beverage brand visual identity design"
+            width={1500}
+            height={1000}
+            sizes="(max-width:768px) 100vw, 100vw"
+          />
         </div>
 
         <div className="row">
@@ -264,14 +264,14 @@ async function page() {
               className="img-fluid enlitecase-study-img6"
             /> */}
 
-              <Image
-                src={imageUrl + "Enlite5.webp"}
-                  className="responsive-img enlitecase-study-img6 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+            <Image
+              src={imageUrl + "Enlite5.webp"}
+              className="responsive-img enlitecase-study-img6 enlitecaseStudyImgSquare"
+              alt="Enlite logo and character design"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
         </div>
 
@@ -282,14 +282,14 @@ async function page() {
             className="img-fluid enlitecase-study-img5"
           /> */}
 
-           <Image
-               src={imageUrl + "Enlite6.webp"}
-                  className="responsive-img enlitecase-study-img5 enlitecaseStudyImgThreeByTwo"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1000}
-                  sizes="(max-width:768px) 100vw, 100vw"
-                />
+          <Image
+            src={imageUrl + "Enlite6.webp"}
+            className="responsive-img enlitecase-study-img5 enlitecaseStudyImgThreeByTwo"
+            alt="Enlite beverage branding and can design"
+            width={1500}
+            height={1000}
+            sizes="(max-width:768px) 100vw, 100vw"
+          />
         </div>
 
         <div className="row">
@@ -312,14 +312,14 @@ async function page() {
               className="img-fluid enlitecase-study-img6"
             /> */}
 
-             <Image
-                 src={imageUrl + "Enlite7.webp"}
-                  className="responsive-img enlitecase-study-img6 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+            <Image
+              src={imageUrl + "Enlite7.webp"}
+              className="responsive-img enlitecase-study-img6 enlitecaseStudyImgSquare"
+              alt="Enlite prebiotic drink can branding and packaging"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
           <div className="col-lg-6 col-12 col-md-6">
             <h2 id="enliteapproach-heading1">Our Approach</h2>
@@ -343,13 +343,13 @@ async function page() {
           /> */}
 
           <Image
-                 src={imageUrl + "Enlite8.webp"}
-                  className="responsive-img enlitecase-study-img5 enlitecaseStudyImgThreeByTwo"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1000}
-                  sizes="(max-width:768px) 100vw, 100vw"
-                />
+            src={imageUrl + "Enlite8.webp"}
+            className="responsive-img enlitecase-study-img5 enlitecaseStudyImgThreeByTwo"
+            alt="Enlite can design for sparkling prebiotic drinks"
+            width={1500}
+            height={1000}
+            sizes="(max-width:768px) 100vw, 100vw"
+          />
         </div>
       </div>
 
@@ -363,13 +363,13 @@ async function page() {
             /> */}
 
             <Image
-                 src={imageUrl + "Enlite9.webp"}
-                  className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+              src={imageUrl + "Enlite9.webp"}
+              className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
+              alt="Enlite beverage branding and product design"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
 
           <div className="col-lg-6 col-12 col-md-6">
@@ -380,13 +380,13 @@ async function page() {
             /> */}
 
             <Image
-                 src={imageUrl + "Enlite10.webp"}
-                  className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+              src={imageUrl + "Enlite10.webp"}
+              className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
+              alt="Enlite prebiotic drink brand identity showcase"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
         </div>
 
@@ -398,15 +398,14 @@ async function page() {
               className="img-fluid enlitecase-study-img2 mt-lg-4"
             /> */}
 
-            
             <Image
-                 src={imageUrl + "Enlite11.webp"}
-                  className="responsive-img enlitecase-study-img2 mt-lg-4 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+              src={imageUrl + "Enlite11.webp"}
+              className="responsive-img enlitecase-study-img2 mt-lg-4 enlitecaseStudyImgSquare"
+              alt="Enlite prebiotic drink branding and can design"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
 
           <div className="col-lg-6 col-12 col-md-6 px-0">
@@ -417,13 +416,13 @@ async function page() {
             /> */}
 
             <Image
-                 src={imageUrl + "gewjvfhjr.webp"}
-                  className="responsive-img enlitecase-study-img3 mt-lg-4 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+              src={imageUrl + "gewjvfhjr.webp"}
+              className="responsive-img enlitecase-study-img3 mt-lg-4 enlitecaseStudyImgSquare"
+              alt="Enlite beverage brand packaging and visual identity"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
         </div>
 
@@ -435,14 +434,14 @@ async function page() {
               className="img-fluid enlitecase-study-img7"
             /> */}
 
-             <Image
-                 src={imageUrl + "Enlite13.webp"}
-                  className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+            <Image
+              src={imageUrl + "Enlite13.webp"}
+              className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
+              alt="Enlite beverage packaging and brand identity design"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
 
           <div className="col-lg-6 col-12 col-md-6">
@@ -452,14 +451,14 @@ async function page() {
               className="img-fluid enlitecase-study-img7"
             /> */}
 
-             <Image
-                 src={imageUrl + "Enlite14.webp"}
-                  className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+            <Image
+              src={imageUrl + "Enlite14.webp"}
+              className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
+              alt="Enlite sparkling beverage packaging design"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
         </div>
 
@@ -471,14 +470,14 @@ async function page() {
               className="img-fluid enlitecase-study-img2 mt-lg-4"
             /> */}
 
-             <Image
-                src={imageUrl + "Enlite15.webp"}
-                  className="responsive-img enlitecase-study-img2 mt-lg-4 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+            <Image
+              src={imageUrl + "Enlite15.webp"}
+              className="responsive-img enlitecase-study-img2 mt-lg-4 enlitecaseStudyImgSquare"
+              alt="Enlite prebiotic drink brand visual identity"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
 
           <div className="col-lg-6 col-md-6 col-12 px-0">
@@ -488,14 +487,14 @@ async function page() {
               className="img-fluid enlitecase-study-img3 mt-lg-4"
             /> */}
 
-             <Image
-                src={imageUrl + "Enlite16.webp"}
-                  className="responsive-img enlitecase-study-img3 mt-lg-4 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+            <Image
+              src={imageUrl + "Enlite16.webp"}
+              className="responsive-img enlitecase-study-img3 mt-lg-4 enlitecaseStudyImgSquare"
+              alt="Enlite beverage can branding and packaging design"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
         </div>
 
@@ -507,14 +506,14 @@ async function page() {
               className="img-fluid enlitecase-study-img7"
             /> */}
 
-             <Image
-                 src={imageUrl + "Enlite17.webp"}
-                  className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+            <Image
+              src={imageUrl + "Enlite17.webp"}
+              className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
+              alt="Enlite prebiotic drink packaging showcase"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
 
           <div className="col-lg-6 col-12 col-md-6">
@@ -524,14 +523,14 @@ async function page() {
               className="img-fluid enlitecase-study-img7"
             /> */}
 
-             <Image
-                src={imageUrl + "Enlite18.webp"}
-                  className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+            <Image
+              src={imageUrl + "Enlite18.webp"}
+              className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
+              alt="Enlite beverage branding and packaging showcase"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
         </div>
 
@@ -543,13 +542,13 @@ async function page() {
           /> */}
 
           <Image
-                  src={imageUrl + "Enlite19.webp"}
-                  className="responsive-img enlitecase-study-img enlitecaseStudyImgThreeByTwo"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1000}
-                  sizes="(max-width:768px) 100vw, 100vw"
-                />
+            src={imageUrl + "Enlite19.webp"}
+            className="responsive-img enlitecase-study-img enlitecaseStudyImgThreeByTwo"
+            alt="Enlite brand identity and beverage packaging design"
+            width={1500}
+            height={1000}
+            sizes="(max-width:768px) 100vw, 100vw"
+          />
         </div>
 
         <div className="row mt-lg-4">
@@ -561,13 +560,13 @@ async function page() {
             /> */}
 
             <Image
-                  src={imageUrl + "Enlite20.webp"}
-                  className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+              src={imageUrl + "Enlite20.webp"}
+              className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
+              alt="Enlite prebiotic beverage branding showcase"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
 
           <div className="col-lg-6 col-12 col-md-6">
@@ -577,14 +576,14 @@ async function page() {
               className="img-fluid enlitecase-study-img7"
             /> */}
 
-             <Image
-                  src={imageUrl + "Enlite21.webp"}
-                  className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
+            <Image
+              src={imageUrl + "Enlite21.webp"}
+              className="responsive-img enlitecase-study-img7 enlitecaseStudyImgSquare"
+              alt="Enlite beverage brand identity design"
+              width={1500}
+              height={1500}
+              sizes="(max-width:768px) 100vw, 50vw"
+            />
           </div>
         </div>
 
@@ -595,14 +594,14 @@ async function page() {
             className="img-fluid enlitecase-study-img"
           /> */}
 
-           <Image
-                  src={imageUrl + "Enlite22.webp"}
-                  className="responsive-img enlitecase-study-img enlitecaseStudyImgThreeByTwo"
-                  alt="enlite case study page image"
-                  width={1500}
-                  height={1000}
-                  sizes="(max-width:768px) 100vw, 100vw"
-                />
+          <Image
+            src={imageUrl + "Enlite22.webp"}
+            className="responsive-img enlitecase-study-img enlitecaseStudyImgThreeByTwo"
+            alt="Enlite beverage packaging and label design"
+            width={1500}
+            height={1000}
+            sizes="(max-width:768px) 100vw, 100vw"
+          />
         </div>
       </div>
 
