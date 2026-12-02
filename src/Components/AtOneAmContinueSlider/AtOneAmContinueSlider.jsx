@@ -26,7 +26,7 @@ export default function AtOneAmContinueSlider() {
         <div className="slider-track">
           {[...slides, ...slides].map((img, i) => (
             <div className="slide" key={i}>
-              <img src={img} alt="" />
+              <img src={img} alt="1 AM cold coffee branding case study" />
             </div>
           ))}
         </div>
@@ -37,7 +37,7 @@ export default function AtOneAmContinueSlider() {
         <div className="slider-track reverse">
           {[...slides_two, ...slides_two].map((img, i) => (
             <div className="slide" key={i}>
-              <img src={img} alt="" />
+              <img src={img} alt="1 AM cold coffee branding case study" />
             </div>
           ))}
         </div>

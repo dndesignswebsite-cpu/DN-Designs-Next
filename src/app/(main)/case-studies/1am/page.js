@@ -150,7 +150,7 @@ async function page() {
 
       <div className='at-one-am-logo-section'>
         <div className='container-fluid-custom container-fluid-custom-for-logo'>
-          <Image src="https://dndesigns.co.in/uploads/pages/1am.webp" className="img-fluid at-one-am-logo" width={0} height={0} sizes="100vw" loading="eager" decoding="async" alt="" priority />
+          <Image src="https://dndesigns.co.in/uploads/pages/1am.webp" className="img-fluid at-one-am-logo" width={0} height={0} sizes="100vw" loading="eager" decoding="async" alt="1 AM cold coffee brand logo" priority />
 
          
         </div>
@@ -205,12 +205,12 @@ async function page() {
 
             <Image src="https://dndesigns.co.in/uploads/pages/atoneamsectionfirstimageone.jpg" className='img-fluid sticky-section-img-left' loading="lazy" decoding="async" 
     height={500} width={500}
-     alt="" />
+     alt="1 AM cold coffee brand identity and packaging" />
 
 
 
             <div className='sticky-section-img-right'>
-            <Image src="https://dndesigns.co.in/uploads/pages/atoneamsectionfirstimagetwo.jpg" className="img-fluid " width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="" />
+            <Image src="https://dndesigns.co.in/uploads/pages/atoneamsectionfirstimagetwo.jpg" className="img-fluid " width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee branding and visual identity" />
               <p className="one-am-para-text-right">
       <BlockReveal>
         1AM stands for momentum, not moderation
@@ -221,7 +221,7 @@ async function page() {
 
           <div className='sticky-section-img-div-two'>
         
-            <Image src="https://dndesigns.co.in/uploads/pages/stillbrewingwefjdb14.jpg.jpeg" className="img-fluid sticky-section-img-right" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
+            <Image src="https://dndesigns.co.in/uploads/pages/stillbrewingwefjdb14.jpg.jpeg" className="img-fluid sticky-section-img-right" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold brew coffee branding and packaging" />
            
             
             {/* <img src="https://dndesigns.co.in/uploads/pages/10.webp" className='img-fluid sticky-section-img-left' loading="lazy" decoding="async" alt="" /> */}
@@ -230,7 +230,7 @@ async function page() {
 
           <div className='sticky-section-img-div-three'>
           <div className='for-text'>
-            <Image src="https://dndesigns.co.in/uploads/videos/atoneamsectionfirstimagesixdj.jpg" className="img-fluid " width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="" />
+            <Image src="https://dndesigns.co.in/uploads/videos/atoneamsectionfirstimagesixdj.jpg" className="img-fluid " width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee brand visual identity" />
           <p className="one-am-para-text-left">
       <BlockReveal>
         1AM keeps its coffee fam coming back every day.
@@ -238,7 +238,7 @@ async function page() {
     </p>
              </div>
 
-            <Image src="https://dndesigns.co.in/uploads/pages/newimagejwebdfnvvvvvv.jpg.jpeg" className="img-fluid sticky-section-img-left" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
+            <Image src="https://dndesigns.co.in/uploads/pages/newimagejwebdfnvvvvvv.jpg.jpeg" className="img-fluid sticky-section-img-left" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee packaging and brand experience" />
           </div>
 
         </div>
@@ -328,7 +328,7 @@ async function page() {
      <div className='banner-image-section'>
       <div className='container-fluid-custom'>
         <div className='banner-after-hero-div'>
-          <Image src="https://dndesigns.co.in/uploads/pages/revisedatoneamnsecondsectionbabnnerbbbn.jpeg" className="img-fluid banner-after-hero-img" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
+          <Image src="https://dndesigns.co.in/uploads/pages/revisedatoneamnsecondsectionbabnnerbbbn.jpeg" className="img-fluid banner-after-hero-img" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee packaging design showcase" />
         </div>
       </div>
       </div>
@@ -403,7 +403,7 @@ async function page() {
 
           <div className='sticky-section-img-div'>
           <div className='sticky-section-img-left-section-2'>
-            <Image src="https://dndesigns.co.in/uploads/pages/atoneamcoinimage.jpg" className="img-fluid " width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="" />
+            <Image src="https://dndesigns.co.in/uploads/pages/atoneamcoinimage.jpg" className="img-fluid " width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee brand identity concept" />
                <p className="one-am-para-text-white">
       <BlockReveal>
         1 AM isn't a time on the clock. It's a state of mind.
@@ -419,7 +419,7 @@ async function page() {
             {/* <img src="https://dndesigns.co.in/uploads/pages/10.webp" className='img-fluid sticky-section-img-right' loading="lazy" decoding="async" alt="" /> */}
             {/* <video src="https://dndesigns.co.in/uploads/videos/atoneam-watch-viedoComp 2-compressed.mp4" autoPlay muted loop className='at-one-am-section-2-video-2'></video> */}
             <div className="atoneamsectionseond-image-two">
-            <Image src="https://dndesigns.co.in/uploads/videos/atoneamsectionseond-image-two.jpg" className="img-fluid " width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="" />
+            <Image src="https://dndesigns.co.in/uploads/videos/atoneamsectionseond-image-two.jpg" className="img-fluid " width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="1 AM Cold Brewed Protein Coffee cans displayed on a store shelf" />
                   <p className="one-am-para-text-white">
       <BlockReveal>
         A Brand Identity That Owns the Shelf.
@@ -457,7 +457,7 @@ async function page() {
       <div className='container-fluid-custom'>
       <div className="alone-two-images-after-slider-div">
       <div className='sticky-section-img-right'>
-       <Image src="https://dndesigns.co.in/uploads/videos/atoneamsection2.5imageafter-slider.jpg" className="img-fluid" width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="" />
+       <Image src="https://dndesigns.co.in/uploads/videos/atoneamsection2.5imageafter-slider.jpg" className="img-fluid" width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee brand visual identity" />
              <p className="one-am-para-text-left">
       <BlockReveal>
         Every visual choice screams main character energy, period.
@@ -465,7 +465,7 @@ async function page() {
     </p>
        </div>
      
-         <Image src="https://dndesigns.co.in/uploads/videos/httpsdndesigns.co.inuploadsvideosatoneamsection2.5imageafter-imagetwo.jpg" className="img-fluid sticky-section-img-left" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" /> 
+         <Image src="https://dndesigns.co.in/uploads/videos/httpsdndesigns.co.inuploadsvideosatoneamsection2.5imageafter-imagetwo.jpg" className="img-fluid sticky-section-img-left" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee packaging and brand identity" /> 
         
       </div>
       </div>
@@ -516,7 +516,7 @@ async function page() {
      <div className='banner-image-section'>
       <div className='container-fluid-custom'>
         <div className='banner-after-hero-div'>
-          <Image src="https://dndesigns.co.in/uploads/pages/atoneewghdsvhblur.jpg.jpeg" className="img-fluid banner-after-hero-img" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
+          <Image src="https://dndesigns.co.in/uploads/pages/atoneewghdsvhblur.jpg.jpeg" className="img-fluid banner-after-hero-img" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee brand character design" />
         </div>
       </div>
       </div>
@@ -544,8 +544,8 @@ async function page() {
           </div>
 
           <div className='sticky-section-img-div'>
-           <Image src="https://dndesigns.co.in/uploads/pages/glassewbdsj1-am-character-02.jpg.jpeg" className="img-fluid sticky-section-img-right" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
-            <Image src="https://dndesigns.co.in/uploads/videos/skatesectionimagetwoatoneam.jpg" className="img-fluid sticky-section-img-left" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
+           <Image src="https://dndesigns.co.in/uploads/pages/glassewbdsj1-am-character-02.jpg.jpeg" className="img-fluid sticky-section-img-right" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee brand character illustration" />
+            <Image src="https://dndesigns.co.in/uploads/videos/skatesectionimagetwoatoneam.jpg" className="img-fluid sticky-section-img-left" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM branded skateboard and coffee brand identity" />
           </div>
 
         <div className="skate-board-div">
@@ -571,12 +571,12 @@ async function page() {
       <section className='container-fluid-custom skate-board-mobile'>
         <div className='skate-board-mobile-div-one'>
           <MomentumSection triggerSelector="#sticky-parent-6" className="sticky-section-text at-one-am-font">DESIGNED</MomentumSection>
-          <Image src="https://dndesigns.co.in/uploads/pages/glassewbdsj1-am-character-02.jpg.jpeg" className="img-fluid skate-board-section-mobile-img-one" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
+          <Image src="https://dndesigns.co.in/uploads/pages/glassewbdsj1-am-character-02.jpg.jpeg" className="img-fluid skate-board-section-mobile-img-one" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee brand character illustration" />
         </div>
 
         <div className='skate-board-mobile-div-two'>
           <MomentumSection triggerSelector="#sticky-parent-6" className="sticky-section-text at-one-am-font">FOR THE DROP</MomentumSection>
-          <Image src="https://dndesigns.co.in/uploads/videos/skatesectionimagetwoatoneam.jpg" className="img-fluid skate-board-section-mobile-img-one" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
+          <Image src="https://dndesigns.co.in/uploads/videos/skatesectionimagetwoatoneam.jpg" className="img-fluid skate-board-section-mobile-img-one" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM branded skateboard and coffee brand identity" />
         </div>
 
      <div className="skate-board-div-for-mobile">    
@@ -609,11 +609,11 @@ async function page() {
         <div className='container-fluid-custom'>
           <div className='section-after-skate-and-box-div'>
             <div className='section-after-skate-and-box-div-child'>
-            <Image src="https://dndesigns.co.in/uploads/pages/wedfeoadspagessection-after-skate-and-box-divimg-two.jpg (1).jpeg" className="img-fluid section-after-skate-and-box-div-child-img-one" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
+            <Image src="https://dndesigns.co.in/uploads/pages/wedfeoadspagessection-after-skate-and-box-divimg-two.jpg (1).jpeg" className="img-fluid section-after-skate-and-box-div-child-img-one" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee lifestyle brand visual" />
              <LazyVideo src="https://dndesigns.co.in/uploads/videos/atoneamlogoimagevideosectionafterskate.mp4" className="section-after-skate-and-box-div-child-video-one" eager={false} preload="none" autoPlay loop muted playsInline rootMargin="600px" />
             </div>
             <div className='section-after-skate-and-box-div-child'>
-              <Image src="https://dndesigns.co.in/uploads/pages/section-after-skate-and-box-divimg-one.jpg" className="img-fluid section-after-skate-and-box-div-child-img-two" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
+              <Image src="https://dndesigns.co.in/uploads/pages/section-after-skate-and-box-divimg-one.jpg" className="img-fluid section-after-skate-and-box-div-child-img-two" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee lifestyle branding" />
             </div>  
           </div>
            <LazyVideo src="https://dndesigns.co.in/uploads/videos/trainatonevideo%20(1).mp4" className="tarinatonevideo" eager={false} preload="none" autoPlay loop muted playsInline rootMargin="600px" />
@@ -682,14 +682,14 @@ async function page() {
 
           <div className="own-the-hour-images-div">
           <div className='own-the-hour-img-1'>
-            <Image src="https://dndesigns.co.in/uploads/pages/ownthehourfirstimage.jpg" className="img-fluid " width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="" />
+            <Image src="https://dndesigns.co.in/uploads/pages/ownthehourfirstimage.jpg" className="img-fluid " width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee social media branding" />
                   <p className="one-am-para-text-left">
       <BlockReveal>
         This feed was built for the ones who never log off.
       </BlockReveal>
     </p>
     </div>
-            <Image src="https://dndesigns.co.in/uploads/pages/own-thehourimg2e.jpg" className="img-fluid own-the-hour-img-2" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
+            <Image src="https://dndesigns.co.in/uploads/pages/own-thehourimg2e.jpg" className="img-fluid own-the-hour-img-2" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee digital brand experience" />
           </div>
         </div>
       </section>
@@ -775,12 +775,12 @@ condensed </p>
         <div className='container-fluid-custom'>
           <div className='shot-show-reel-image-row'>
             <div className='shot-show-reel-image-col-1'>
-              <Image src="https://dndesigns.co.in/uploads/pages/shootshowreelimage-1new-2.jpg" className="img-fluid shot-show-reel-img-1" width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="" />
+              <Image src="https://dndesigns.co.in/uploads/pages/shootshowreelimage-1new-2.jpg" className="img-fluid shot-show-reel-img-1" width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee brand photography" />
               <LazyVideo src="https://dndesigns.co.in/uploads/videos/compressedatoneamvideog3dkjhjewdb (1).mp4" className="img-fluid shot-show-reel-img-2" eager={false} preload="none" autoPlay loop muted playsInline rootMargin="600px" />
             </div>
 
             <div className='shot-show-reel-image-col-2'>
-              <Image src="https://dndesigns.co.in/uploads/pages/at1amshowreelimage3.jpg" className="img-fluid shot-show-reel-img-3" width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="" />
+              <Image src="https://dndesigns.co.in/uploads/pages/at1amshowreelimage3.jpg" className="img-fluid shot-show-reel-img-3" width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee product and lifestyle photography" />
                     <p className="one-am-para-text-right">
       <BlockReveal>
        brewing dreams one can at a time.
@@ -813,7 +813,7 @@ condensed </p>
       <section clasName="social-media-showcase-image-section">
         <div className='container-fluid-custom'>
           <div className='social-media-showcase-image-div'>
-            <Image src="https://dndesigns.co.in/uploads/pages/socialmediaewidtablet.jpg.jpeg" className="img-fluid social-media-showcase-image-1" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
+            <Image src="https://dndesigns.co.in/uploads/pages/socialmediaewidtablet.jpg.jpeg" className="img-fluid social-media-showcase-image-1" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee social media design" />
             <div className='social-media-showcase-image-2'>
               <LazyVideo src="https://dndesigns.co.in/uploads/videos/compressedsocialmediaimg2ewjd (1).mp4" className="img-fluid " eager={false} preload="none" autoPlay loop muted playsInline rootMargin="600px" />
                     <p className="one-am-para-text-right">
@@ -887,9 +887,9 @@ condensed </p>
 
 <div>
           <div className='brewed-for-image-div'>
-            <Image src="https://dndesigns.co.in/uploads/pages/brewed-for-image-1.jpg" className="img-fluid brewed-for-image-1" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
+            <Image src="https://dndesigns.co.in/uploads/pages/brewed-for-image-1.jpg" className="img-fluid brewed-for-image-1" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee digital branding campaign" />
             <div className='brewed-for-image-2'>
-            <Image src="https://dndesigns.co.in/uploads/pages/httpsdndesigns.co.inuploadspagesbr2systum.jpg" className="img-fluid " width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="" />
+            <Image src="https://dndesigns.co.in/uploads/pages/httpsdndesigns.co.inuploadspagesbr2systum.jpg" className="img-fluid " width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee digital brand experience" />
                   <p className="one-am-para-text-right">
       <BlockReveal>
         Built to Keep the Energy Alive
@@ -900,7 +900,7 @@ condensed </p>
 
            <div className='brewed-for-image-div'>
            <div className='brewed-for-image-4'>
-            <Image src="https://dndesigns.co.in/uploads/pages/skipbasicimagatoneamvvvv.jpg" className="img-fluid brewed-for-image-4-img" width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="" />
+            <Image src="https://dndesigns.co.in/uploads/pages/skipbasicimagatoneamvvvv.jpg" className="img-fluid brewed-for-image-4-img" width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee digital branding visual" />
             <p className="one-am-para-text-left">
       <BlockReveal>
         The digital shelf matches the brand’s attitude. 
@@ -921,9 +921,9 @@ condensed </p>
 <section className='vending-machine-section'>
   <div className='container-fluid-custom'>
     <div className='vending-machine-img-div-1'>
-      <Image src="https://dndesigns.co.in/uploads/pages/compressedcartenimgvendingmachineimg1.jpg.jpeg" className="vending-machine-img-1" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="" />
+      <Image src="https://dndesigns.co.in/uploads/pages/compressedcartenimgvendingmachineimg1.jpg.jpeg" className="vending-machine-img-1" width={0} height={0} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee vending machine branding" />
       <div className='vending-machine-img-2'>
-      <Image src="https://dndesigns.co.in/uploads/pages/have1amvendingmachineimg2.jpg" className="img-fluid" width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="" />
+      <Image src="https://dndesigns.co.in/uploads/pages/have1amvendingmachineimg2.jpg" className="img-fluid" width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="1 AM cold coffee vending machine campaign" />
             <p className="one-am-para-text-right">
       <BlockReveal>
         
@@ -936,7 +936,7 @@ Turning an Hour Into a Brand
 
     <div className='vending-machine-img-div-2'>
     <div className='vending-machine-img-3'>
-      <Image src="https://dndesigns.co.in/uploads/pages/nightmodesectionimgfdjtshirt.jpg" className="img-fluid" width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="" />
+      <Image src="https://dndesigns.co.in/uploads/pages/nightmodesectionimgfdjtshirt.jpg" className="img-fluid" width={1000} height={1000} sizes="100vw" loading="lazy" decoding="async" alt="1 AM branded apparel and coffee campaign" />
          <p className="one-am-para-text-left">
       <BlockReveal>
         The night looks different when you're building something.

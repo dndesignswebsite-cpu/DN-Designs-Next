@@ -156,7 +156,7 @@
     }
 
     .nectarpure-second{
-        padding: 0px 20px 140px 20px;
+        padding: 0px 20px 40px 20px;
     }
     .nectarpure-h2{
         font-size: 40px;
@@ -231,7 +231,8 @@
 }
 
 .nectarpure-hero-logo{
-    aspect-ratio: 1188 / 388;
+    aspect-ratio: 1188 / 304;
+    /* padding: 10px; */
 }
 
 .nectarpure-problem-img-1{

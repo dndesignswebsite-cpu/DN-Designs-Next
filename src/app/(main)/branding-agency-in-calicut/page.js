@@ -199,7 +199,7 @@ const Page = async () => {
     description: " A clear brand direction aligned with your business goals. ",
     image:
       "https://dndesigns.co.in/uploads/pages/calicut-01-brand-strategy-calicut.webp",
-    alt: "Brand positioning strategy for Kochi businesses",
+    alt: "Brand strategy for businesses in Calicut",
     theme: "dark",
   },
 
@@ -213,7 +213,7 @@ const Page = async () => {
     description: "A clear market position that sets your brand apart.",
     image:
       "https://dndesigns.co.in/uploads/pages/calicut-02-brand-positioning-calicut.webp",
-    alt: "Brand naming and messaging strategy for businesses",
+    alt: "Brand positioning strategy for Calicut businesses",
     theme: "light",
   },
 
@@ -227,7 +227,7 @@ const Page = async () => {
     description: "Memorable brand names and messaging that connect with audiences.",
     image:
       "https://dndesigns.co.in/uploads/pages/calicut-03-naming-and-messaging-calicut.webp",
-    alt: "Brand identity design and visual branding",
+    alt: "Brand naming and messaging strategy for Calicut businesses",
     theme: "dark",
   },
 
@@ -241,7 +241,7 @@ const Page = async () => {
     description: "Cohesive visual identities that build brand recognition.",
     image:
       "https://dndesigns.co.in/uploads/pages/calicut-04-brand-identity-design-calicut.webp",
-    alt: "Packaging design for FMCG and consumer brands",
+    alt: "Brand identity design for Calicut businesses",
     theme: "light",
   },
 
@@ -255,7 +255,7 @@ const Page = async () => {
     description: "Impactful packaging that attracts attention and drives sales.",
     image:
       "https://dndesigns.co.in/uploads/pages/calicut-05-packaging-design-calicut.webp",
-    alt: "Go-to-market strategy for new and growing brands",
+    alt: "Packaging design for Calicut brands",
     theme: "dark",
   },
 
@@ -265,7 +265,7 @@ const Page = async () => {
     description: "Strategic market entry plan to reach the right audience.",
     image:
       "https://dndesigns.co.in/uploads/pages/calicut-06-go-to-market-strategy-calicut.webp",
-    alt: "Product photography for brand and packaging presentation",
+    alt: "Go-to-market strategy for Calicut businesses",
     theme: "light",
   },
 
@@ -275,7 +275,7 @@ const Page = async () => {
     description: "Compelling brand and product visuals that enhance appeal.",
     image:
       "https://dndesigns.co.in/uploads/pages/calicut-07-photography-calicut.webp",
-    alt: "Brand animation and visual communication",
+    alt: "Brand and product photography for Calicut businesses",
     theme: "dark",
   },
 
@@ -290,7 +290,7 @@ const Page = async () => {
       "Engaging animations that bring your brand stories to life.",
     image:
       "https://dndesigns.co.in/uploads/pages/calicut-08-animation-calicut.webp",
-    alt: "Brand guidelines for consistent visual identity",
+    alt: "Brand animation and motion design",
     theme: "light",
   },
 
@@ -305,7 +305,7 @@ const Page = async () => {
       "Clear guidelines for consistent brand presentation & communication.",
     image:
       "https://dndesigns.co.in/uploads/pages/calicut-09-brand-guidelines-calicut.webp",
-    alt: "Website and digital presence design for brands",
+    alt: "Brand guidelines and visual identity system",
     theme: "dark",
   },
 
@@ -320,7 +320,7 @@ const Page = async () => {
       "User-friendly websites that strengthen your digital presence.",
     image:
       "https://dndesigns.co.in/uploads/pages/calicut-10-website-design-calicut.webp",
-    alt: "Website and digital presence design for brands",
+    alt: "Website design and digital brand experience for Calicut businesses",
     theme: "light",
   },
 
@@ -335,7 +335,7 @@ const Page = async () => {
       "Targeted campaigns that increase reach and generate engagement.",
     image:
       "https://dndesigns.co.in/uploads/pages/calicut-11-digital-marketing-calicut.webp",
-    alt: "Website and digital presence design for brands",
+    alt: "Digital marketing for Calicut businesses",
     theme: "dark",
   },
 ];
@@ -632,7 +632,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/A_Legacy_of_Trade__A_Future_of_Business_updated_new.webp"
                   className="why-you-should-work-section-img img-fluid"
-                  alt="Branding strategy and creative packaging design for Kochi businesses"
+                  alt="Branding strategy for businesses in Calicut"
                 ></img>
               </div>
             </div>
@@ -677,9 +677,9 @@ const Page = async () => {
             <div className="col-12 col-sm-12 col-md-12 col-lg-6 mt-4 order-1 order-lg-2">
               <div className="why-you-should-work-section-col">
                 <img
-                  src="https://dndesigns.co.in/uploads/pages/Building_a_Cohesive_Brand_Across_Product_Ranges_updated_new.webp"
+                  src="https://dndesigns.co.in/uploads/pages/Branding_for_Businesses_at_Every_Stage.webp"
                   className="why-you-should-work-section-img img-fluid"
-                  alt="Branding journey from strategy to brand identity design"
+                  alt="Branding for businesses at different stages of growth"
                 ></img>
               </div>
             </div>
@@ -744,7 +744,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Our_Approach_to_Building_Strong_Brands_updated_new.webp"
                   className="img-fluid"
-                  alt="Brand identity and packaging design for Kerala food and beverage brands"
+                  alt="Brand strategy and identity design for Calicut businesses"
                 ></img>
               </div>
             </div>
@@ -763,7 +763,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Calicut_s_Evolving_Business_Landscape_updated_new.webp"
                   className="img-fluid"
-                  alt="Consistent brand identity and packaging design across retail and digital channels"
+                  alt="Branding opportunities in Calicut's evolving business landscape"
                 ></img>
               </div>
             </div>
@@ -840,9 +840,9 @@ const Page = async () => {
               <div className="col-12 cl-sm-12 col-md-12 col-lg-6">
                 <div className="packaging-design-india-consumers-section-col">
                   <img
-                    src="https://dndesigns.co.in/uploads/pages/From_Local_Roots_to_Wider_Markets_updated_new.webp"
+                    src="https://dndesigns.co.in/uploads/pages/From_Local_Roots_to_Wider_Markets_1.webp"
                     className="packaging-design-india-consumers-section-col-img img-fluid"
-                    alt="Branding process from concept to go-to-market strategy"
+                    alt="Branding strategy for expanding Calicut businesses into wider markets"
                   ></img>
                 </div>
               </div>
@@ -916,7 +916,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Taking_Your_Brand_in_a_New_Direction_updated_new.webp"
                   className="img-fluid"
-                  alt="Strategic rebranding and scalable brand identity design by DN Designs"
+                  alt="Rebranding strategy for growing businesses"
                 ></img>
               </div>
             </div>
@@ -935,7 +935,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/packgingdesignagecyswipperladder.png"
                   className="img-fluid how-we-approach-section-ladder-image"
-                  alt=""
+                  alt="Brand growth and packaging design strategy illustration"
                 ></img>
               </div>
             </div>

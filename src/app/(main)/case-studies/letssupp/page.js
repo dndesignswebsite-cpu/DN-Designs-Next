@@ -1,4 +1,4 @@
-import React from "react";
+ import React from "react";
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
 import "./lets-up-case-study.css";
@@ -152,7 +152,7 @@ async function page() {
             <Image
               src="https://dndesigns.co.in/uploads/pages/letssupnewcase1.webp"
               className="responsive-img mt-5 lets-up-study-img1 letssuppThreeTwoImgthreebytwo"
-              alt="enlite case study page image"
+              alt="Let's Supp nutraceutical branding and packaging design"
               width={1500}
               height={1000}
             />
@@ -203,7 +203,7 @@ async function page() {
               <Image
                 src={imageUrl + "letsupcase1.webp"}
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp nutraceutical brand identity design"
                 width={1500}
                 height={1500}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -214,7 +214,7 @@ async function page() {
               <Image
                 src={imageUrl + "letsupcase2.webp"}
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp nutraceutical packaging design"
                 width={1500}
                 height={1500}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -261,7 +261,7 @@ async function page() {
             <Image
               src={imageUrl + "letsupcase4.webp"}
               className="responsive-img letsup-case-study-three-image-row-img letssuppThreeTwoImgthreebytwo"
-              alt="enlite case study page image"
+              alt="Let's Supp brand identity and visual design"
               width={1500}
               height={1000}
               sizes="(max-width:767px) 100vw, 100vw"
@@ -285,7 +285,7 @@ async function page() {
               <Image
                 src={imageUrl + "letsup8.webp"}
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp wellness brand visual identity"
                 width={1500}
                 height={1500}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -363,7 +363,7 @@ async function page() {
               <Image
                 src={imageUrl + "letsupcase12.jpg"}
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp nutraceutical branding and packaging showcase"
                 width={1500}
                 height={1500}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -403,7 +403,7 @@ async function page() {
               <Image
                 src="https://dndesigns.co.in/uploads/pages/letsuppnewcase3.webp"
                 className="letsup-case-study-three-image-col-img responsive-img bigger-z-index letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp brand principles and visual identity"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -451,7 +451,7 @@ async function page() {
               <Image
                 src={imageUrl + "Artboard-34.jpg"}
                 className="letsup-case-study-three-image-col-img responsive-img letssuppThreeTwoImgthreebytwo"
-                alt="enlite case study page image"
+                alt="Let's Supp brand identity design"
                 width={1500}
                 height={1000}
                 sizes="(max-width:767px) 100vw, 80vw"
@@ -462,7 +462,7 @@ async function page() {
               <Image
                 src={imageUrl + "ghfq.jpg"}
                 className="letsup-case-study-three-image-col-img responsive-img letssupp-aspect-ratio-img"
-                alt="enlite case study page image"
+                alt="Let's Supp wellness brand identity"
                 width={750}
                 height={1020}
                 sizes="(max-width:767px) 100vw, 40vw"
@@ -473,7 +473,7 @@ async function page() {
             <Image
               src={imageUrl + "infintylogoletsup.png"}
               className="letsup-case-study-three-image-col-img responsive-img infinity-logo-img "
-              alt="enlite case study page image "
+              alt="Let's Supp infinity logo and brand mark"
               width={1500}
               height={1500}
               sizes="(max-width:767px) 100vw, 50vw"
@@ -530,7 +530,7 @@ async function page() {
             <Image
               src={imageUrl + "caselets.webp"}
               className="responsive-img letsup-case-study-three-image-row-img letssuppThreeTwoImgthreebytwo"
-              alt="enlite case study page image"
+              alt="Let's Supp nutraceutical brand packaging"
               width={1500}
               height={1000}
               sizes="(max-width:767px) 100vw, 100vw"
@@ -543,7 +543,7 @@ async function page() {
               <Image
                 src={imageUrl + "letscase17.jpg"}
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp packaging and brand identity design"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -554,7 +554,7 @@ async function page() {
               <Image
                 src={imageUrl + "letsupcase18.jpg"}
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp nutraceutical packaging showcase"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -674,7 +674,7 @@ digital, print, and environmental design.
              <Image
                 src="https://dndesigns.co.in/uploads/pages/lestsuppcasenew17ewjhv.webp"
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp nutraceutical product packaging design"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -692,7 +692,7 @@ digital, print, and environmental design.
               <Image
                 src="https://dndesigns.co.in/uploads/pages/letsupcasen25.jpg"
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp supplement packaging and visual identity"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -703,7 +703,7 @@ digital, print, and environmental design.
               <Image
                 src="https://dndesigns.co.in/uploads/pages/letssuppnewcase10wekdbh.webp"
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp wellness product branding"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -764,7 +764,7 @@ digital, print, and environmental design.
               <Image
                 src="https://dndesigns.co.in/uploads/pages/letsupcase13.jpg"
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp nutraceutical packaging design"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -775,7 +775,7 @@ digital, print, and environmental design.
               <Image
                 src="https://dndesigns.co.in/uploads/pages/letssuppnewcase11hewjd.webp"
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp supplement brand packaging"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -830,7 +830,7 @@ digital, print, and environmental design.
               <Image
                 src="https://dndesigns.co.in/uploads/pages/letsup9.webp"
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp nutraceutical product identity"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -841,7 +841,7 @@ digital, print, and environmental design.
               <Image
                 src="https://dndesigns.co.in/uploads/pages/letsupcasess24.jpg"
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp wellness packaging design"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -885,7 +885,7 @@ digital, print, and environmental design.
               <Image
                 src="https://dndesigns.co.in/uploads/pages/letssuppnewcase12wkjed.webp"
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp nutraceutical packaging showcase"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -896,7 +896,7 @@ digital, print, and environmental design.
               <Image
                 src="https://dndesigns.co.in/uploads/pages/letssuppnewcase4uwegd13.webp"
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp supplement brand visual identity"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -960,7 +960,7 @@ digital, print, and environmental design.
             <Image
               src={imageUrl + "letsupcase20.jpg"}
               className="responsive-img letsup-case-study-three-image-row-img letssuppThreeTwoImgthreebytwo"
-              alt="enlite case study page image"
+              alt="Let's Supp wellness product branding and packaging"
               width={1500}
               height={1000}
               sizes="(max-width:767px) 100vw, 100vw"
@@ -1016,7 +1016,7 @@ digital, print, and environmental design.
                 <Image
                   src={imageUrl + "letsupcase21.jpg"}
                   className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImgspeaspect"
-                  alt="enlite case study page image"
+                  alt="Let's Supp Advanced Omega 3 product packaging"
                   width={1080}
                   height={1440}
                   sizes="(max-width:767px) 100vw, 50vw"
@@ -1027,7 +1027,7 @@ digital, print, and environmental design.
                 <Image
                   src={imageUrl + "letsupcase22.jpg"}
                   className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImgspeaspect"
-                  alt="enlite case study page image"
+                  alt="Let's Supp Vegan Omega product packaging"
                   width={1080}
                   height={1440}
                   sizes="(max-width:767px) 100vw, 50vw"
@@ -1038,7 +1038,7 @@ digital, print, and environmental design.
                 <Image
                   src={imageUrl + "letscasej23.jpg"}
                   className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImgspeaspect"
-                  alt="enlite case study page image"
+                  alt="Let's Supp Magnesium Balance product packaging"
                   width={1080}
                   height={1440}
                   sizes="(max-width:767px) 100vw, 50vw"
@@ -1068,7 +1068,7 @@ digital, print, and environmental design.
               <Image
                 src={imageUrl + "letsupcase21.jpg"}
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImgspeaspect"
-                alt="enlite case study page image"
+                alt="Let's Supp Advanced Omega 3 product packaging"
                 width={1080}
                 height={1440}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -1090,7 +1090,7 @@ digital, print, and environmental design.
               <Image
                 src={imageUrl + "letsupcase22.jpg"}
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImgspeaspect"
-                alt="enlite case study page image"
+                alt="Let's Supp Vegan Omega product packaging"
                 width={1080}
                 height={1440}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -1111,7 +1111,7 @@ digital, print, and environmental design.
               <Image
                 src={imageUrl + "letscasej23.jpg"}
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImgspeaspect"
-                alt="enlite case study page image"
+                alt="Let's Supp Magnesium Balance product packaging"
                 width={1080}
                 height={1440}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -1200,7 +1200,7 @@ digital, print, and environmental design.
               <Image
                 src="https://dndesigns.co.in/uploads/pages/letssuppnewcase414edwgjh.webp"
                 className="letsup-case-study-three-image-col-img responsive-img letssuppthirteenimg"
-                alt="enlite case study page image"
+                alt="Let's Supp brand identity across digital and physical touchpoints"
                 width={1000}
                 height={1300}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -1208,7 +1208,7 @@ digital, print, and environmental design.
                <Image
                 src="https://dndesigns.co.in/uploads/pages/ejletsupcase.jpg"
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg letsupspeimgformargin"
-                alt="enlite case study page image"
+                alt="Let's Supp visual identity and brand communication"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -1219,7 +1219,7 @@ digital, print, and environmental design.
               <Image
                 src="https://dndesigns.co.in/uploads/pages/last-final.jpg"
                 className="letsup-case-study-three-image-col-img responsive-img letssuppSaqureImg"
-                alt="enlite case study page image"
+                alt="Let's Supp brand identity and packaging design"
                 width={1080}
                 height={1080}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -1321,7 +1321,7 @@ digital, print, and environmental design.
               <Image
                 src="https://dndesigns.co.in/uploads/pages/letssuppnewcase15whdb.webp"
                 className="letsup-case-study-three-image-col-img responsive-img letssuppthirteenimg"
-                alt="enlite case study page image"
+                alt="Let's Supp social and digital brand identity"
                 width={1000}
                 height={1300}
                 sizes="(max-width:767px) 100vw, 50vw"
@@ -1356,7 +1356,7 @@ digital, print, and environmental design.
             <Image
               src="https://dndesigns.co.in/uploads/pages/letsupcaseh32.jpg"
               className="responsive-img letsup-case-study-three-image-row-img letssuppThreeTwoImgthreebytwo"
-              alt="enlite case study page image"
+              alt="Let's Supp wellness brand identity showcase"
               width={1500}
               height={1000}
               sizes="(max-width:767px) 100vw, 100vw"

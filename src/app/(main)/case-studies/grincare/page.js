@@ -112,7 +112,7 @@ async function page() {
                <Image
                   src={imageUrl + "Frame-427324077.webp"}
                   className="responsive-img w-50 grincare-hero-logo-img "
-                  alt="enlite case study page image"
+                  alt="Grincare brand identity logo"
                   width={1090}
                   height={425}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -139,7 +139,7 @@ async function page() {
                 <Image
                   src={imageUrl + "grin 8.webp"}
                   className="responsive-img grincare-banner-img"
-                  alt="grin care case study page image"
+                  alt="Grincare oral care case study"
                   width={1600}
                   height={938}
                   sizes="100vw"
@@ -200,7 +200,7 @@ async function page() {
                 <Image
                   src={imageUrl + "Frame-427324077.webp"}
                   className="responsive-img grincare-hero-logo-img"
-                  alt="grin care case study page image"
+                  alt="Grincare brand identity logo"
                   width={1090}
                   height={425}
                   sizes="(max-width:768px) 100vw, 50vw"
@@ -253,7 +253,7 @@ async function page() {
                       <Image
                    src={imageUrl + "grin 5.webp"}
                   className="responsive-img grincare-problem-img1 grincareThreeByTwoImg"
-                  alt="grin care case study page image"
+                  alt="Grincare oral care product design"
                   width={1500}
                   height={1000}
                   sizes="(max-width:767px) 100vw, 50vw"
@@ -268,7 +268,7 @@ async function page() {
                        <Image
                   src={imageUrl + "grin 2.webp"}
                   className="responsive-img grincare-problem-img2 mb-lg-3 mb-md-3 grincareThreeByTwoImgDiff"
-                  alt="grin care case study page image"
+                  alt="Grincare oral care product showcase"
                   width={1600}
                   height={842}
                   sizes="(max-width:767px) 100vw, 50vw"
@@ -282,7 +282,7 @@ async function page() {
                          <Image
                   src={imageUrl + "grin 1.webp"}
                   className="responsive-img grincare-problem-img2 grincareThreeByTwoImgDiff" 
-                  alt="grin care case study page image"
+                  alt="Grincare oral care brand visual"
                   width={1600}
                   height={842}
                   sizes="(max-width:767px) 100vw, 50vw"
@@ -314,7 +314,7 @@ async function page() {
                          <Image
                   src="https://dndesigns.co.in/uploads/pages/grin ui.webp"
                   className="responsive-img grincare-packaging-design-img grincareThreeByTwoImgDiffVery"
-                  alt="grin care case study page image"
+                  alt="Grincare website wireframe design"
                   width={1600}
                   height={1921}
                   sizes="(max-width:767px) 100vw, 50vw"
@@ -349,7 +349,7 @@ async function page() {
                   <Image
                   src={imageUrl + "grin care logo.webp"}
                   className="responsive-img grincare-problem-img1 mb-3 mb-lg-0 mb-md-0 new-identity-img"
-                  alt="grin care case study page image"
+                  alt="Grincare logo and visual identity"
                   width={1232}
                   height={1048}
                   sizes="(max-width:767px) 100vw, 50vw"
@@ -364,7 +364,7 @@ async function page() {
                        <Image
                   src={imageUrl + "Frame-427324120.webp"}
                   className="responsive-img grincare-problem-img1 new-identity-img-2"
-                  alt="grin care case study page image"
+                  alt="Grincare visual identity design"
                   width={1600}
                   height={915}
                   sizes="(max-width:767px) 100vw, 100vw"
@@ -382,7 +382,7 @@ async function page() {
                       <Image
                   src={imageUrl + "Group-427321841-2048x807.webp"}
                   className="responsive-img grincare-problem-img1 mb-3 new-identity-img-3"
-                  alt="grin care case study page image"
+                  alt="Grincare brand identity design"
                   width={2048}
                   height={807}
                   sizes="(max-width:767px) 100vw, 100vw"
@@ -396,7 +396,7 @@ async function page() {
                        <Image
                    src={imageUrl + "Group-427321842-2048x807.webp"}
                   className="responsive-img grincare-problem-img1 new-identity-img-3"
-                  alt="grin care case study page image"
+                  alt="Grincare brand identity visual system"
                   width={2048}
                   height={807}
                   sizes="(max-width:767px) 100vw, 100vw"
@@ -430,7 +430,7 @@ async function page() {
                       <Image
                   src={imageUrl + "grin ux.webp"}
                   className="responsive-img grincare-packaging-design-img grincare-packaging-design-img-long"
-                  alt="grin care case study page image"
+                  alt="Grincare website UI UX design"
                   width={1600}
                   height={1920}
                   sizes="(max-width:767px) 100vw, 50vw"
@@ -452,7 +452,7 @@ async function page() {
            <Image
                   src={imageUrl + "grin 3.webp"}
                   className="responsive-img w-100 grincare-packaging-design-img-full"
-                  alt="grin care case study page image"
+                  alt="Grincare website design showcase"
                   width={1600}
                   height={625}
                   sizes="(max-width:767px) 100vw, 100vw"
@@ -467,7 +467,7 @@ async function page() {
            <Image
                  src={imageUrl + "grin 6.webp"}
                   className="responsive-img w-100 grincare-packaging-design-img-full"
-                  alt="grin care case study page image"
+                  alt="Grincare oral care website design"
                   width={1600}
                   height={625}
                   sizes="(max-width:767px) 100vw, 100vw"
@@ -480,7 +480,7 @@ async function page() {
               <Image
                  src={imageUrl + "grin 7.webp"}
                   className="responsive-img w-100 grincare-packaging-design-img-full"
-                  alt="grin care case study page image"
+                  alt="Grincare responsive website design"
                   width={1600}
                   height={625}
                   sizes="(max-width:767px) 100vw, 100vw"
@@ -503,7 +503,7 @@ async function page() {
         <Image
                   src="https://dndesigns.co.in/uploads/videos/grin 4.webp"
                   className="responsive-img w-100 grincare-packaging-design-img-full"
-                  alt="grin care case study page image"
+                  alt="Grincare website design visual"
                   width={1600}
                   height={625}
                   sizes="(max-width:767px) 100vw, 100vw"
