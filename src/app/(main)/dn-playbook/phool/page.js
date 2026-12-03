@@ -14,6 +14,7 @@ import "./phool-brand-audit.css"
 import Form from '@/Components/Form/Form';
 import TalkToUs from '@/Components/TalkToUsCityPages/TalkToUsCityPages';
 import SwotTabSectionBrandAudit from '@/Components/SwotTabSectionBrandAudit/SwotTabSectionBrandAudit';
+import DNPlayBookSlider from '@/Components/DNPlayBookSlider/DNPlayBookSlider';
 
 
 // meta tags
@@ -150,6 +151,30 @@ async function page() {
             ],
         },
     ];
+
+
+    var slidesData=[
+        {
+            img:"https://dndesigns.co.in/uploads/pages/parent-page-gully-labs.jpg.jpeg",
+            name:"Gully Labs",
+            linkhref:"/dn-playbook/gully-labs"
+        },
+        {
+            img:"https://dndesigns.co.in/uploads/pages/dnplaybookparentsnitch.jpg.jpeg",
+            name:"Snitch",
+            linkhref:"/dn-playbook/snitch"
+        },
+        {
+            img:"https://dndesigns.co.in/uploads/pages/dnplaybookparentsyperyou.jpg.jpeg",
+            name:"Super You",
+            linkhref:"/dn-playbook/superyou"
+        },
+        {
+            img:"https://dndesigns.co.in/uploads/pages/dnplaybookmainpageugaoo.jpg.jpeg",
+            name:"Ugaoo",
+            linkhref:"/dn-playbook/ugaoo"
+        }
+    ]
 
 
       // form content
@@ -725,11 +750,12 @@ async function page() {
                     {/* competive analysis table */}
                     <div className='competive-analysis-table-wrapper'>
                    <table className="competive-analysis-table">
+                    <tbody>
                         <tr className='competive-analysis-table-head-row'>
-                            <th className='competive-analysis-table-head-row-text' colspan="1">Brand</th>
-                            <th className='competive-analysis-table-head-row-text' colspan="1">Core Focus</th>
-                            <th className='competive-analysis-table-head-row-text' colspan="1">Price Range</th>
-                            <th className='competive-analysis-table-head-row-text' colspan="1">Competitive Stance</th>
+                            <th className='competive-analysis-table-head-row-text' colSpan="1">Brand</th>
+                            <th className='competive-analysis-table-head-row-text' colSpan="1">Core Focus</th>
+                            <th className='competive-analysis-table-head-row-text' colSpan="1">Price Range</th>
+                            <th className='competive-analysis-table-head-row-text' colSpan="1">Competitive Stance</th>
                         </tr>
                         <tr className="competive-analysis-table-data-row">
                             <td className='competive-analysis-table-data-row-text'>Nirmalaya</td>
@@ -749,6 +775,7 @@ async function page() {
                             <td className='competive-analysis-table-data-row-text'>Very low, with common packs at roughly ₹20 to ₹55 and larger packs up to about ₹120. </td>
                             <td className='competive-analysis-table-data-row-text table-data-main-para'>Not a rival for the same buyer. It wins on reach, which Phool isn’t contesting. </td>
                         </tr>
+                        </tbody>
                     </table>
                     </div>
                     {/* <p className='stratgic-note-para'><span className='stratgic-note-para-span'>Strategic Note:</span> "Same category, three entirely different bets on product vs. brand relevance."</p> */}
@@ -1007,6 +1034,8 @@ async function page() {
                     </div>
                     </div>
                 </section> */}
+                <DNPlayBookSlider slidesData={slidesData}/>
+                
 
                 <CTAMarqueSwipper/>
 

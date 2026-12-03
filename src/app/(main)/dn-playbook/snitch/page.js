@@ -13,6 +13,7 @@ import Breadcrumb from '@/Components/BreadCrumb/BreadCrumb';
 import Form from '@/Components/Form/Form';
 import TalkToUs from '@/Components/TalkToUsCityPages/TalkToUsCityPages';
 import SwotTabSectionBrandAudit from '@/Components/SwotTabSectionBrandAudit/SwotTabSectionBrandAudit';
+import DNPlayBookSlider from '@/Components/DNPlayBookSlider/DNPlayBookSlider';
 // import TalkToUs from '@/Components/TalkToUs/TalkToUs';
 
 
@@ -179,6 +180,31 @@ async function page() {
             ],
         },
     ];
+
+
+     var slidesData=[
+        {
+            img:"https://dndesigns.co.in/uploads/pages/parent-page-gully-labs.jpg.jpeg",
+            name:"Gully Labs",
+            linkhref:"/dn-playbook/gully-labs"
+        },
+        {
+            img:"https://dndesigns.co.in/uploads/pages/dnplaybookmainpageugaoo.jpg.jpeg",
+            name:"Ugaoo",
+            linkhref:"/dn-playbook/ugaoo"
+        },
+        {
+            img:"https://dndesigns.co.in/uploads/pages/dnplaybookparentsyperyou.jpg.jpeg",
+            name:"Super You",
+            linkhref:"/dn-playbook/superyou"
+        },
+        {
+            img:"https://dndesigns.co.in/uploads/pages/dnplaybookparentPhool.jpg.jpeg",
+            name:"Phool",
+            linkhref:"/dn-playbook/phool"
+        }
+    ]
+
 
 
       // form content
@@ -612,11 +638,12 @@ $40M Series B (2025) led by 360 ONE Asset.</h3>
                     {/* competive analysis table */}
                     <div className='competive-analysis-table-wrapper'>
                    <table className="competive-analysis-table">
+                    <tbody>
                         <tr className='competive-analysis-table-head-row'>
-                            <th className='competive-analysis-table-head-row-text' colspan="1">Brand</th>
-                            <th className='competive-analysis-table-head-row-text' colspan="1">Core Focus</th>
-                            <th className='competive-analysis-table-head-row-text' colspan="1">Price Range</th>
-                            <th className='competive-analysis-table-head-row-text' colspan="1">Competitor Stance</th>
+                            <th className='competive-analysis-table-head-row-text' colSpan="1">Brand</th>
+                            <th className='competive-analysis-table-head-row-text' colSpan="1">Core Focus</th>
+                            <th className='competive-analysis-table-head-row-text' colSpan="1">Price Range</th>
+                            <th className='competive-analysis-table-head-row-text' colSpan="1">Competitor Stance</th>
                         </tr>
                         <tr className="competive-analysis-table-data-row">
                             <td className='competive-analysis-table-data-row-text'>The Souled Store</td>
@@ -636,6 +663,7 @@ $40M Series B (2025) led by 360 ONE Asset.</h3>
                             <td className='competive-analysis-table-data-row-text'>Tees sell at about ₹649–999 against listed MRPs of ₹1,299–1,999, with routine 23–65% discounts.</td>
                             <td className='competive-analysis-table-data-row-text table-data-main-para'>Fights on price and novelty, with group backing for supply chain and stores. Snitch’s full-price discipline is the clearest contrast.</td>
                         </tr>
+                        </tbody>
                     </table>
                     </div>
                     {/* <p className='stratgic-note-para'><span className='stratgic-note-para-span'>Strategic Note:</span> "Same category, three entirely different bets on product vs. brand relevance."</p> */}
@@ -880,6 +908,9 @@ $40M Series B (2025) led by 360 ONE Asset.</h3>
                     </div>
                     </div>
                 </section> */}
+
+                 <DNPlayBookSlider slidesData={slidesData}/>
+                 
 
                 <CTAMarqueSwipper/>
 

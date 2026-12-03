@@ -13,6 +13,7 @@ import Breadcrumb from '@/Components/BreadCrumb/BreadCrumb';
 import Form from '@/Components/Form/Form';
 import TalkToUs from '@/Components/TalkToUsCityPages/TalkToUsCityPages';
 import SwotTabSectionBrandAudit from '@/Components/SwotTabSectionBrandAudit/SwotTabSectionBrandAudit';
+import DNPlayBookSlider from '@/Components/DNPlayBookSlider/DNPlayBookSlider';
 // import TalkToUs from '@/Components/TalkToUs/TalkToUs';
 
 
@@ -185,6 +186,30 @@ async function page() {
   const FormHead = "Let’s Discuss Over a Cup of Coffee";
   const FormPara =
     "Whether you have a brand to build, a problem to solve, a big idea you can’t stop thinking about, or simply don’t know where to begin, let’s talk. No formalities, no long briefs, no need to have everything figured out. Just a good conversation, a little curiosity, and a cup of coffee. We’ll bring the questions, you bring the idea, and together, let’s see where the conversation takes us.";
+
+
+     var slidesData=[
+        {
+            img:"https://dndesigns.co.in/uploads/pages/dnplaybookmainpageugaoo.jpg.jpeg",
+            name:"Ugaoo",
+            linkhref:"/dn-playbook/ugaoo"
+        },
+        {
+            img:"https://dndesigns.co.in/uploads/pages/dnplaybookparentsnitch.jpg.jpeg",
+            name:"Snitch",
+            linkhref:"/dn-playbook/snitch"
+        },
+        {
+            img:"https://dndesigns.co.in/uploads/pages/dnplaybookparentsyperyou.jpg.jpeg",
+            name:"Super You",
+            linkhref:"/dn-playbook/superyou"
+        },
+        {
+            img:"https://dndesigns.co.in/uploads/pages/dnplaybookparentPhool.jpg.jpeg",
+            name:"Phool",
+            linkhref:"/dn-playbook/phool"
+        }
+    ]
 
   return (
     <div>
@@ -569,11 +594,12 @@ async function page() {
                     {/* competive analysis table */}
                     <div className='competive-analysis-table-wrapper'>
                    <table className="competive-analysis-table">
+                    <tbody>
                         <tr className='competive-analysis-table-head-row'>
-                            <th className='competive-analysis-table-head-row-text' colspan="1">Brand</th>
-                            <th className='competive-analysis-table-head-row-text' colspan="1">Core Focus</th>
-                            <th className='competive-analysis-table-head-row-text' colspan="1">Price Range</th>
-                            <th className='competive-analysis-table-head-row-text' colspan="1">Competitive Stance</th>
+                            <th className='competive-analysis-table-head-row-text' colSpan="1">Brand</th>
+                            <th className='competive-analysis-table-head-row-text' colSpan="1">Core Focus</th>
+                            <th className='competive-analysis-table-head-row-text' colSpan="1">Price Range</th>
+                            <th className='competive-analysis-table-head-row-text' colSpan="1">Competitive Stance</th>
                         </tr>
                         <tr className="competive-analysis-table-data-row">
                             <td className='competive-analysis-table-data-row-text'>Neeman's</td>
@@ -593,6 +619,7 @@ async function page() {
                             <td className='competive-analysis-table-data-row-text'>₹1,000 to ₹3,000,</td>
                             <td className='competive-analysis-table-data-row-text table-data-main-para'>Wins on range and mass retail presence, not on any singular story.<br></br>More product-led than brand-led, the opposite of where Gully Labs is placing its bet.</td>
                         </tr>
+                        </tbody>
                     </table>
                     </div>
                     {/* <p className='stratgic-note-para'><span className='stratgic-note-para-span'>Strategic Note:</span> "Same category, three entirely different bets on product vs. brand relevance."</p> */}
@@ -841,6 +868,9 @@ async function page() {
                     </div>
                     </div>
                 </section> */}
+
+                <DNPlayBookSlider slidesData={slidesData}/>
+                
 
                 <CTAMarqueSwipper/>
 
