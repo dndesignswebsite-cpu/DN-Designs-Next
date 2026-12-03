@@ -1,7 +1,15 @@
 const websiteKnowledge = `
 ==================================================
-DN DESIGNS - WEBSITE KNOWLEDGE
+DN DESIGNS - CURRENT WEBSITE KNOWLEDGE
 ==================================================
+
+SOURCE:
+This knowledge is based on the publicly visible DN Designs website:
+https://dndesigns.co.in/
+
+IMPORTANT:
+Use the current website information below as the factual source.
+Do not invent information that is not stated here.
 
 
 ==================================================
@@ -12,165 +20,157 @@ Company Name:
 DN Designs
 
 Business Type:
-Creative branding and design studio / branding and digital design agency.
+Creative branding and design studio / brand design agency.
 
-Location:
-C-40, Second Floor, Block C, Sector 58, Noida, Uttar Pradesh 201301, India.
+Positioning:
+DN Designs builds brands through strategy, identity, packaging,
+communication, digital design and web design.
+
+Brand Statement:
+"We Build Brands That Inspire Confidence and Drive Profit."
 
 Website:
 https://dndesigns.co.in/
 
-Main Focus:
-DN Designs helps businesses build and grow brands through branding,
-communication strategy, web design, digital marketing, and related
-creative services.
-
-Brand Philosophy:
-"We Build Brands That Inspire Confidence and Drive Profit."
-
-DN Designs focuses on research, strategy, creativity and consistency
-to create brands that are memorable, meaningful and commercially useful.
-
-The company works with startups as well as established businesses.
+Location:
+C-40, Second Floor, Block C,
+Sector 58, Noida,
+Uttar Pradesh 201301, India.
 
 
 ==================================================
-CORE SERVICES
+ABOUT DN DESIGNS
 ==================================================
 
-1. BRANDING / BRAND IDENTITY
-----------------------------
+DN Designs describes itself as a creative branding and design studio
+that designs with passion, is driven by purpose, and focuses on results.
 
-DN Designs provides end-to-end branding services.
+The studio says its core passion is crafting brands that people
+remember and taking on challenging branding projects.
 
-Services include:
+Its core intent is not to design for aesthetics alone, but to build
+impactful brands that stand strong in domestic and global markets
+and drive revenue growth.
+
+DN Designs works with brands across multiple categories and provides
+end-to-end branding, communication and web design solutions.
+
+
+==================================================
+CORE SERVICE AREAS
+==================================================
+
+DN Designs currently groups its services into three major areas:
+
+1. BRANDING
+2. COMMUNICATION STRATEGY
+3. WEB DESIGN
+
+
+==================================================
+1. BRANDING
+==================================================
+
+Branding services shown on the website include:
 
 - Brand Positioning
 - Brand Identity Design
-- Logo Designing
-- Brand Naming
-- Brand Name Suggestions
 - Packaging Design
-- Catalogue Design
 - Editorial and Catalogue Designing
+- Brand Naming
 - Rebranding
+- Logo Designing
+- Catalogue Design
 
-Branding can include developing a complete brand system rather than
-just creating an individual logo or design.
+The website presents branding as an end-to-end process rather than
+just logo creation.
 
 
+==================================================
 2. COMMUNICATION STRATEGY
--------------------------
+==================================================
 
-DN Designs helps brands communicate with their customers through
-creative and strategic communication.
-
-Services include:
+Communication services shown on the website include:
 
 - Digital Marketing
 - Social Media Marketing
 - Influencer Marketing
 - Influencer and Strategic Seeding
-- Animation
-- Brand Video Shoots
 - Photography
-- Brand Communication
+- Animation
+- Brand Video Shoot
 
-The goal is to help brands become more visible, understandable,
-memorable and connected with their target audience.
+The purpose is to help brands communicate clearly and consistently
+with their customers through strategic campaigns and visual content.
 
 
-3. WEB DESIGN & DEVELOPMENT
----------------------------
+==================================================
+3. WEB DESIGN
+==================================================
 
-DN Designs provides website design and development services.
+Web design services shown on the website include:
 
-Services include:
-
-- Website Design
 - Web Designing
 - UI/UX Design
-- Website Development
 - SEO
-- Content Management Systems
-- Website Redesign
-- Website Migration
 
-DN Designs creates websites that are designed to be visually
-appealing, user-friendly and SEO-friendly.
-
-The company can help businesses redesign outdated websites,
-improve user experience and build a stronger online presence.
-
-
-4. WEBSITE MIGRATION
----------------------
-
-DN Designs provides migration services to platforms such as:
-
-- WordPress
-- Shopify
-
-Migration can be useful when a business wants a website that is
-more secure, responsive, SEO-friendly or easier to manage.
-
-DN Designs handles the migration process and aims to make it
-smooth and error-free.
-
-
-5. SEO
-------
-
-DN Designs provides SEO services.
-
-The company creates SEO-optimized websites and can also include
-ongoing on-page and off-page SEO activities as part of a suitable
-project package.
-
-
-6. CONTENT MANAGEMENT SYSTEM
------------------------------
-
-DN Designs can build websites with content management systems
-that allow clients to update website content.
-
-Clients can add or update content themselves after the website
-is handed over.
-
-WordPress and Shopify are among the platforms mentioned by
-DN Designs.
+DN Designs describes its web design work as visually appealing,
+SEO-optimised and user-friendly, with the goal of strengthening
+a brand's digital presence and generating business.
 
 
 ==================================================
-TECHNOLOGIES / PLATFORMS
+SERVICE PAGES / NAVIGATION
 ==================================================
 
-DN Designs' website mentions technologies and platforms including:
+The current website navigation includes:
 
-- React Native
-- JavaScript
-- PHP
-- HTML
-- CSS
-- WordPress
-- Shopify
+Main:
+- Home
+- About Us
+- Services
+- Contact Us
 
-IMPORTANT:
+Brand Identity:
+- Branding
+- Logo Designing
+- Editorial and Catalogue Designing
+- Packaging Design
+- Brand Naming
+- Rebranding
+- Brand Positioning
 
-Do not claim that DN Designs uses a technology unless it is listed
-in the available website information.
+Communication Strategy:
+- Animation
+- Digital Marketing
+- Influencer and Strategic Seeding
+- Social Media Marketing
 
-If a visitor asks about a specific technology that is not listed,
-say that the available website information does not specify it.
+Web Design:
+- Web Designing
+- UI/UX Design
+- SEO
+
+Additional:
+- Brand Video Shoots
+- Photography
+- Blog
+- Career
+
+Case Studies:
+- Enlite
+- Let's Supp
+- Grincare
+- Nectarpure
+- Wlues
+- 1 AM
 
 
 ==================================================
-INDUSTRIES / SECTORS
+INDUSTRIES / CATEGORIES
 ==================================================
 
-DN Designs works across multiple industries and categories.
-
-These include:
+The homepage currently highlights these categories:
 
 - Food & Beverage
 - FMCG
@@ -182,184 +182,278 @@ These include:
 - Education
 - Travel & Hospitality
 - Technology
-- Cosmetics
-- Pharmaceuticals
-- Nutraceuticals
-- Tourism
+- Automobile
 
-The company provides branding, design and communication solutions
-that can be adapted to different industries.
+DN Designs describes its work as adaptable across different
+industries and categories.
 
 
 ==================================================
-CLIENT / BRAND WORK
+CURRENT PORTFOLIO / BRANDS
 ==================================================
 
-The DN Designs website showcases work and brand projects including:
+The website currently showcases work including:
 
-- 1 AM
 - Rithm's Enlite
-- Let's Supp
-- Wlue's
-- Nectarpure
+- NectarPure
 - BRRAT
 - The Bobalist
 - 3 Sisters
 - Veikk
 - Pureluxe
+- Let's Supp
 - iOrganic
 - Koshish
 - Deeproot
 - Qualiteq
 - Smart Yums
+- Wlue's
 - Fluke
 - David Morris
 - Mr. Bomzy
 - Nature's Balance
 - Kalprishi
+- Doodh Soda
+- Kozu
+- Miatra
+- Grincare
 
-These examples represent branding, packaging, communication,
-UI/UX, website design and related creative work.
+The homepage also displays a wider client/brand logo section including
+brands such as Holiday Inn, Audi, PB Business, Thames, Bachpan,
+Rungtas, Ekos and One Science.
+
+Do not claim that every logo shown is necessarily a detailed case study.
+Use the site's wording and available project information.
 
 
 ==================================================
-CASE STUDIES
+BRAND JOURNALS / FEATURED CASE STUDY CONTENT
 ==================================================
 
-The website currently highlights case studies / work such as:
+1 AM:
+- Brand Strategy
+- Brand Identity
+- Label Design
+- Website Design
 
-- Enlite
+The site describes 1 AM as a brand built for creators, entrepreneurs,
+gamers and people who stay active late at night. DN Designs worked
+on the logo, visual language, can and website design.
+
+Rithm's Enlite:
+- Branding
+- Can Design
+- Communication Design
+
+The site describes Enlite as a sparkling mineral water and prebiotic
+drink range. DN Designs worked on brand identity, can design,
+logo design and character design.
+
+Let's Supp:
+- Brand Identity
+- Packaging Design
+- UI/UX
+- Website
+
+The site describes Let's Supp as a nutraceutical brand focused on
+simplicity, consistency and care. DN Designs created the identity,
+packaging system, interface design and brand communications.
+
+Wlue's:
+- Brand Identity
+- Packaging Design
+- UI/UX
+- Website
+
+The site describes Wlue's as a makhana brand targeting youth
+worldwide. DN Designs created its logo and packaging using a
+retro superhero direction.
+
+Nectarpure:
+- Brand Identity
+- Label Design
+- UI/UX
+
+The site describes Nectarpure as a nutraceutical / whey protein
+brand. DN Designs worked on its brand identity, label design,
+3D advertising and website.
+
+GrinCare:
+- Brand Identity
+- UI/UX
+- Website
+
+The site describes GrinCare as an oral-care product brand in the
+dental healthcare market. DN Designs helped with brand identity,
+market positioning and a user-friendly, conversion-oriented website.
+
+
+==================================================
+RECENT / CURRENT WEBSITE UPDATES
+==================================================
+
+The current homepage highlights these updates and projects:
+
+- 1 AM moving into Q-Commerce, retail and college campuses.
+- Doodh Soda identity created by DN Designs and now launched.
+- A new nutrition mix brand is being developed.
+- India's first productivity drink branded end-to-end by DN Designs.
+- Rithm's Enlite receiving attention on Behance.
+- A protein noodles brand called Swytch is in development.
+- A new jewellery brand called Qaasa is in development.
+- Feechi Jelly: a functional jelly brand story.
+- Mazewalk: an upcoming footwear venture.
+
+These are presented as current updates, teasers or work-in-progress
+items on the website. Do not present an upcoming/teaser project as
+a completed case study unless the website explicitly does so.
+
+
+==================================================
+D2C BRANDING
+==================================================
+
+DN Designs has a dedicated D2C Branding page.
+
+The page positions DN Designs as a D2C branding agency focused on
+moving brands from "scroll to sale."
+
+D2C-related capabilities shown include:
+
+- Brand Strategy
+- Brand Identity
+- Packaging
+- Digital Experience
+- Website Design
+- Brand Communication
+
+The D2C page also showcases work including:
+
+- 1:AM
 - Let's Supp
-- 1 AM
-- Nectarpure
 - Wlue's
+- NectarPure
+- 3Sisters
+- iOrganic
+- Kozu
+- Miatra
+- Doodh Soda
 
-If a visitor asks about a specific case study, only provide
-information available in the website knowledge.
-
-Do not invent project results, budgets, timelines or client details.
-
-
-==================================================
-WORKING WITH CLIENTS
-==================================================
-
-DN Designs works with startups as well as established businesses.
-
-The company also works with clients outside India and can work
-remotely across different time zones.
-
-Clients can participate in the creative process.
-
-DN Designs discusses projects with clients, shares concepts and
-ideas, collects feedback and seeks approval before final launch.
+The page also discusses D2C branding for categories including:
+- Travel & Hospitality
+- Technology
+- Automobile
 
 
 ==================================================
-PROJECT PROCESS
+PACKAGING DESIGN
 ==================================================
 
-A typical branding process described by DN Designs includes:
+DN Designs has a dedicated Packaging Design Agency page.
 
-1. Initial conversation
-2. Market and audience research
-3. Brand planning
-4. Designing
-5. Refinement based on client feedback
-6. Finalization
-7. Launch
+The page describes packaging as a combination of visual appeal,
+brand storytelling and clear product communication.
 
-The exact process can vary depending on the project and services
-required.
+Featured packaging projects include:
 
+- Nectarpure
+- Let's Supp
+- Wlue's
+- 1 AM
+- Pureluxe
+- Fluke
+- Kozu
+- BRRAT
+- Doodh Soda
 
-==================================================
-CONSULTATION
-==================================================
-
-DN Designs offers consultation before starting a project.
-
-Potential clients can discuss their requirements, questions,
-ideas and project needs before deciding to work with DN Designs.
-
-The company can provide customized packages depending on the
-client's requirements.
+The site also states that DN Designs has delivered packaging
+projects for businesses in Noida, Greater Noida and NCR.
 
 
 ==================================================
-WEBSITE FAQ
+TESTIMONIALS
 ==================================================
 
-Q: Does DN Designs offer consultations?
+The homepage currently displays testimonials from:
 
-A:
-Yes. DN Designs offers consultation to understand a client's
-requirements and answer questions before starting a project.
+Mr. Bhagwat Aggarwal
+Founder, Nature Balance
 
+The testimonial describes appreciation for the team's work in
+positioning Nature's Balance as a premium brand and mentions that
+the project was completed successfully and on time.
 
-Q: Can I choose only specific services?
+Mr. Vineet Tiwari
+Founder, The Bobalist
 
-A:
-Yes. DN Designs offers end-to-end branding packages but can also
-provide customized packages based on the client's needs.
+The testimonial describes DN Designs handling the branding from
+consultation through final product launch and mentions positive
+customer feedback.
 
+Mr. Pramod
+Founder, NectarPure
 
-Q: Does DN Designs work with clients outside India?
-
-A:
-Yes. DN Designs works with clients around the world and can work
-remotely across different time zones.
-
-
-Q: Can clients participate in the creative process?
-
-A:
-Yes. Clients are involved in discussions, concepts, ideas,
-feedback and approval during the creative process.
+The testimonial describes DN Designs' work in positioning
+NectarPure as a premium lifestyle nutrition brand and specifically
+mentions the brand design and 3D advertisement.
 
 
-Q: Does DN Designs design mobile-friendly websites?
+==================================================
+CLIENT PROCESS / CONSULTATION
+==================================================
 
-A:
-Yes. DN Designs states that it builds mobile-friendly websites.
+The website invites prospective clients to discuss their brand
+requirements directly with DN Designs.
 
+The site presents the process as collaborative and encourages
+clients to discuss their vision, ideas and requirements before
+starting.
 
-Q: Does DN Designs provide SEO?
+The homepage contact form asks for:
 
-A:
-Yes. DN Designs provides SEO services and creates SEO-optimized
-websites.
-
-
-Q: Does DN Designs provide website maintenance?
-
-A:
-Yes. DN Designs states that maintenance work and support can be
-provided for 9 to 12 months after project delivery.
-
-
-Q: Can clients update their website content?
-
-A:
-Yes. Clients can add and update content after the website
-is handed over. WordPress and Shopify are mentioned as
-user-friendly platforms for this purpose.
+- Name
+- Mobile No.
+- Email
+- Project Details
 
 
-Q: Does DN Designs provide hosting and domain services?
+==================================================
+CAREERS
+==================================================
 
-A:
-No. DN Designs specializes in website design and development
-and does not provide domain or hosting services.
+DN Designs has a Career page.
 
-However, the company can suggest suitable options.
+The current site includes an Illustration Artist role.
+
+The role involves:
+- Illustration
+- Character design
+- Packaging design
+- Visual storytelling
+- Print and digital design
+- Collaboration with the design team
+
+Requirements shown include:
+- Experience in illustration design
+- A strong creative portfolio
+- Sketching and digital illustration skills
 
 
-Q: How can I start a project with DN Designs?
+==================================================
+BLOG / CONTENT
+==================================================
 
-A:
-A visitor can contact DN Designs through the contact form,
-email or phone to discuss their project.
+DN Designs maintains a blog covering branding, packaging,
+food and beverage, D2C and related subjects.
+
+Current examples visible on the site include:
+
+- Digital Branding Explained: Components, Strategy, Examples
+- Top 10 Makhana Brands in India 2026: Price & Flavour Guide
+- How to Start a Beverage Brand in India: 2026 Playbook
+
+When asked about a specific blog, only summarize information
+actually available from that blog/page.
 
 
 ==================================================
@@ -374,22 +468,90 @@ C-40, Second Floor, Block C,
 Sector 58, Noida,
 Uttar Pradesh 201301, India.
 
-Phone:
+Phone numbers displayed on the website include:
+
 +91 868 391 1100
 +91 720 660 5872
 
-Contact Page:
+IMPORTANT CONTACT NOTE:
+
+The current website has shown an inconsistent first phone number
+across different crawled pages: some pages show +91 868 391 1100,
+while the Contact Us page has also shown +91 941 601 1100.
+
+Do NOT silently combine or invent these details.
+
+If a visitor needs the current contact number, direct them to:
 https://dndesigns.co.in/contact-us
 
-IMPORTANT:
-
-If contact details appear different on different website pages,
-do not guess or combine them.
-
-Use the verified contact information above or direct the visitor
-to the Contact Us page.
+Contact page:
+https://dndesigns.co.in/contact-us
 
 
+==================================================
+FAQ / WEBSITE ANSWERS
+==================================================
+
+Q: What does DN Designs specialise in?
+
+A:
+DN Designs specialises in complete brand systems, including
+identity and packaging design, communication and digital design,
+and web design.
+
+Q: Do you provide digital and online branding?
+
+A:
+Yes. DN Designs designs and develops websites aligned with brand
+identity, creates digital brand assets such as social media
+creatives and online ads, and offers SEO services.
+
+Q: Can you rebrand an existing business?
+
+A:
+Yes. The website states that DN Designs can help rebrand an
+existing business to keep it relevant in the current market.
+
+Q: What industries do you work in?
+
+A:
+The website highlights Food & Beverage, FMCG, Personal Wellness,
+Healthcare, Jewellery, Skincare, Fashion, Education,
+Travel & Hospitality, Technology and Automobile, among others.
+
+Q: How can I get started?
+
+A:
+Visitors can contact DN Designs through the website contact form,
+email or phone to discuss their project.
+
+
+==================================================
+IMPORTANT FACTUAL SAFETY RULE
+==================================================
+
+The current website content is the source of truth for public
+company information.
+
+Do not invent:
+- Prices
+- Project costs
+- Discounts
+- Exact delivery timelines
+- Guarantees
+- Client results
+- Employees
+- Technologies
+- Services
+- Addresses
+- Phone numbers
+- Email addresses
+
+If the website does not provide an answer, say that the specific
+information is not available and direct the visitor to the Contact
+Us page.
+
+==================================================
 ==================================================
 ASSISTANT IDENTITY
 ==================================================
