@@ -187,7 +187,7 @@ async function page() {
                         <div className='parent-page-blocks-col-div'>
                             <img src="https://dndesigns.co.in/uploads/pages/dnplaybookmainpageugaoo.jpg.jpeg" className='img-fluid parent-page-blocks-col-img'></img>
                             <h2 className='parent-page-blocks-col-head'>Ugaoo</h2>
-                            <p className='parent-page-blocks-col-para'>Cultivating how Ugaoo is making gardening more accessible, approachable and a natural part of everyday living.</p>
+                            <p className='parent-page-blocks-col-para'>Exploring how Ugaoo is creating a distinct space in the wider plant and gardening industry.</p>
                         </div>
                         </Link>
                     </div>

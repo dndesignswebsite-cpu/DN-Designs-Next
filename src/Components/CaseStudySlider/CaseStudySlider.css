@@ -1,0 +1,380 @@
+.case-study-section {
+  width: 100%;
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.case-study-container {
+  width: 100%;
+  height: 75vh;
+
+  display: flex;
+  gap: 8px;
+
+  overflow: hidden;
+}
+
+
+/* =========================================
+   SLIDE
+========================================= */
+
+.case-study-slide {
+  position: relative;
+
+  flex: 1;
+  min-width: 0;
+
+  overflow: hidden;
+
+  cursor: pointer;
+
+  border-radius: 0 14px 14px 0;
+
+  background: #f2f2f2;
+
+  /*
+    Faster than original 1s animation
+  */
+  transition:
+    flex 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+
+  will-change: flex;
+}
+
+
+/* =========================================
+   ACTIVE SLIDE
+========================================= */
+
+.case-study-slide.active {
+  flex: 10;
+}
+
+
+/* =========================================
+   IMAGE WRAPPER
+========================================= */
+
+.case-study-image-wrapper {
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.case-study-image {
+  display: block;
+
+  width: auto;
+  height: auto;
+
+  /*
+    Image keeps its own aspect ratio.
+    It is NOT a background image.
+  */
+
+  max-width: none;
+  max-height: none;
+
+  transition:
+    transform 0.45s ease;
+}
+
+
+/* =========================================
+   ACTIVE IMAGE
+========================================= */
+
+.case-study-slide.active .case-study-image {
+  /*
+    Image becomes larger when panel expands
+  */
+  transform: scale(1.02);
+}
+
+
+/* =========================================
+   DARK OVERLAY
+========================================= */
+
+.case-study-slide::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.08);
+
+  opacity: 1;
+
+  transition:
+    opacity 0.35s ease;
+
+  pointer-events: none;
+}
+
+.case-study-slide.active::after {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================================
+   NUMBER
+========================================= */
+
+.case-study-number {
+  position: absolute;
+
+  left: 0;
+  bottom: 30px;
+
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+
+  gap: 2px;
+
+  padding: 8px 40px 8px 12px;
+
+  background: #ffffff;
+
+  border-radius: 0 12px 12px 0;
+
+  font-size: 20px;
+  line-height: 1;
+
+  color: #111111;
+
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.case-study-number span:first-child {
+  opacity: 0.5;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.case-study-content {
+  position: absolute;
+
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  z-index: 6;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 40px;
+
+  padding: 40px;
+
+  color: #ffffff;
+
+  opacity: 0;
+
+  transform: translateY(20px);
+
+  transition:
+    opacity 0.3s ease 0.15s,
+    transform 0.35s ease 0.15s;
+
+  pointer-events: none;
+}
+
+
+/* =========================================
+   SHOW CONTENT ONLY ACTIVE
+========================================= */
+
+.case-study-slide.active .case-study-content {
+  opacity: 1;
+
+  transform: translateY(0);
+
+  pointer-events: auto;
+}
+
+
+/* =========================================
+   LABEL
+========================================= */
+
+.case-study-label {
+  margin: 0 0 8px;
+
+  font-size: 12px;
+
+  font-weight: 500;
+
+  letter-spacing: 0.15em;
+
+  opacity: 0.8;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.case-study-content h2 {
+  margin: 0;
+
+  font-size: clamp(32px, 4vw, 64px);
+
+  line-height: 0.95;
+
+  font-weight: 500;
+
+  letter-spacing: -0.04em;
+}
+
+
+/* =========================================
+   VIEW CASE STUDY
+========================================= */
+
+.case-study-link {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 14px 20px;
+
+  white-space: nowrap;
+
+  color: #111111;
+
+  background: #ffffff;
+
+  border-radius: 100px;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  font-weight: 500;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+.case-study-link span {
+  font-size: 18px;
+}
+
+.case-study-link:hover {
+  transform: translateY(-3px);
+}
+
+
+/* =========================================
+   HOVER
+========================================= */
+
+.case-study-slide:hover .case-study-image {
+  transform: scale(1.03);
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .case-study-section {
+    padding: 50px 20px;
+  }
+
+  .case-study-container {
+    height: 65vh;
+
+    gap: 5px;
+  }
+
+  .case-study-slide {
+    border-radius: 0 10px 10px 0;
+
+    transition:
+      flex 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .case-study-slide.active {
+    flex: 8;
+  }
+
+  .case-study-number {
+    bottom: 20px;
+
+    padding: 6px 25px 6px 8px;
+
+    font-size: 16px;
+  }
+
+  .case-study-content {
+    padding: 25px;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 20px;
+  }
+
+  .case-study-content h2 {
+    font-size: 34px;
+  }
+
+  .case-study-link {
+    padding: 12px 18px;
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .case-study-container {
+    height: 60vh;
+  }
+
+  .case-study-content {
+    padding: 20px;
+  }
+
+  .case-study-content h2 {
+    font-size: 28px;
+  }
+}

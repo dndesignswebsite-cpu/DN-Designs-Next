@@ -504,6 +504,10 @@
     line-height: 1.2em;
 }
 
+.competive-analysis-table-data-row-text ul{
+    list-style: square;
+}
+
 .table-data-main-para{
     color: #888888;
 }
