@@ -789,6 +789,19 @@ export default function Header() {
                       </Link>
                     </li>
 
+
+                    <li>
+                      <Link
+                        href="/dn-playbook"
+                        onClick={handleLinkClick}
+                        className={`${styles["header-solo-link"]} ${
+                          pathname === "/dn-playbook" ? styles["active"] : ""
+                        }`}
+                      >
+                        View All
+                      </Link>
+                    </li>
+
                    
                   </ul>
                 </div>
@@ -1745,6 +1758,16 @@ export default function Header() {
                             className={`${styles["header-solo-link"]}`}
                           >
                             Phool
+                          </Link>
+                        </li>
+
+                         <li>
+                          <Link
+                            href="/dn-playbook/ugaoo"
+                            onClick={handleLinkClick}
+                            className={`${styles["header-solo-link"]}`}
+                          >
+                            Ugaoo
                           </Link>
                         </li>
 
