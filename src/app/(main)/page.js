@@ -17,6 +17,7 @@ import HomePageIndustriesSwipper from "@/Components/HomePageIndustriesSwipper/Ho
 import CTAMarqueSwipper from "@/Components/CTAMarqueSwipper/CTAMarqueSwipper";
 import HomePointsNew from "@/Components/HomePointsNew/HomePointsNew";
 import HomePageHeroNew from "@/Components/HomePageNewSeprateHeroSection/HomePageHeroNew";
+import BrandAuditSwipperHome from "@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome";
 
 // schema
 // HOME PAGE SCHEMA
@@ -210,6 +211,9 @@ export default function Home() {
       <HomePointsNew/>
       {/* testimonial  */}
       {/* <Testimonial /> */}
+
+      {/* brand audit */}
+      <BrandAuditSwipperHome/>
       {/* form */}
       <Form FormHead={FormHead} FormPara={FormPara} pageName="Landing Page" />
     </>
