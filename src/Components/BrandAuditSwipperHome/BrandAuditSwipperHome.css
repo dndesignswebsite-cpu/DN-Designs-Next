@@ -1,0 +1,99 @@
+.brand-audit-swipper-home-section{
+    padding: 0px 0 80px 0;
+}
+
+.brand-audit-swipper-home-section-head{
+    font-family: var(--font-helvetica);
+    font-size: 60px;
+    font-weight: 500;
+    color: #202020;
+}
+
+.brand-audit-swipper-home-section-mySwiper{
+    padding: 0px 0 0 0;
+}
+
+.brand-audit-swipper-home-section-slide-name{
+    font-family: var(--font-helvetica);
+    font-size: 30px;
+    font-weight: 400;
+    color: #202020;
+    padding-top: 10px;
+}
+
+.brand-audit-swipper-home-section-slide-para{
+    font-family: var(--font-helvetica);
+    font-size: 18px;
+    font-weight: 400;
+    color: #202020;
+}
+
+.brand-audit-swipper-home-section-slide-link{
+    text-decoration: none;
+    cursor: url("https://dndesigns.co.in/uploads/pages/see-playbook-hover-icon.png"), auto;
+}
+
+/* webds */
+
+
+.brand-audit-swipper-home-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.brand-audit-swipper-home-section-head {
+    margin: 0;
+}
+
+.brand-audit-swipper-home-section-navigation {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-audit-swipper-home-section-navigation button {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #202020;
+    background: transparent;
+    color: #202020;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.brand-audit-swipper-home-section-navigation button:hover {
+    background: #202020;
+    color: #fff;
+}
+
+@media(max-width:991px){
+    .brand-audit-swipper-home-section-head{
+        font-size: 40px;
+    }
+}
+
+@media(max-width:767px){
+    .brand-audit-swipper-home-section-head{
+        font-size: 32px;
+    }
+
+    .brand-audit-swipper-home-section{
+    padding: 20px 0 40px 0;
+}
+.brand-audit-swipper-home-section-navigation button{
+    height: 35px;
+    width: 35px;
+}
+.brand-audit-swipper-home-section-slide-name{
+    font-size: 24px;
+}
+.brand-audit-swipper-home-section-slide-para{
+    font-size: 16px;
+}
+}
