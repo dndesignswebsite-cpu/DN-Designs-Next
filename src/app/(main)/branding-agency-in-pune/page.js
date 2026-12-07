@@ -218,7 +218,7 @@ const Page = async () => {
     description: "Establishing your brand's place in the market.",
     image:
       "https://dndesigns.co.in/uploads/pages/Card-01-Brand-Strategy-and-Positioning.jpg",
-    alt: "Brand strategy for businesses in Calicut",
+    alt: "Brand strategy and positioning services in Pune",
     theme: "dark",
   },
 
@@ -232,7 +232,7 @@ const Page = async () => {
     description: "Giving your brand a name and voice that stays with customers.",
     image:
       "https://dndesigns.co.in/uploads/pages/Card-02-Naming-and-Messaging.jpg",
-    alt: "Brand positioning strategy for Calicut businesses",
+    alt: "Brand naming and messaging services in Pune",
     theme: "light",
   },
 
@@ -246,7 +246,7 @@ const Page = async () => {
     description: "Making your brand instantly recognisable.",
     image:
       "https://dndesigns.co.in/uploads/pages/Card-03-Visual-Identity-Design.jpg",
-    alt: "Brand naming and messaging strategy for Calicut businesses",
+    alt: "Visual identity design for businesses in Pune",
     theme: "dark",
   },
 
@@ -260,7 +260,7 @@ const Page = async () => {
     description: "Making every product shelf-worthy.",
     image:
       "https://dndesigns.co.in/uploads/pages/Card-04-Packaging-Design.jpg",
-    alt: "Brand identity design for Calicut businesses",
+    alt: "Packaging design services for Pune brands",
     theme: "light",
   },
 
@@ -274,7 +274,7 @@ const Page = async () => {
     description: "Keeping your brand consistent everywhere.",
     image:
       "https://dndesigns.co.in/uploads/pages/Card-05-Brand-Guidelines-Design.jpg",
-    alt: "Packaging design for Calicut brands",
+    alt: "Brand guidelines and visual identity design",
     theme: "dark",
   },
 
@@ -284,7 +284,7 @@ const Page = async () => {
     description: "Making every offering count.",
     image:
       "https://dndesigns.co.in/uploads/pages/Card-06-Catalogue-and-Collateral-Design.jpg",
-    alt: "Go-to-market strategy for Calicut businesses",
+    alt: "Catalogue and marketing collateral design services",
     theme: "light",
   },
 
@@ -294,7 +294,7 @@ const Page = async () => {
     description: "Turning visitors into customers.",
     image:
       "https://dndesigns.co.in/uploads/pages/Card-07-Website-Design.jpg",
-    alt: "Brand and product photography for Calicut businesses",
+    alt: "Website design and digital brand experiences",
     theme: "dark",
   },
 
@@ -309,7 +309,7 @@ const Page = async () => {
       "Getting your brand noticed and talked about.",
     image:
       "https://dndesigns.co.in/uploads/pages/Card-08-Social-Media-Marketing.jpg",
-    alt: "Brand animation and motion design",
+    alt: "Social media marketing and brand communication services",
     theme: "light",
   },
 
@@ -324,7 +324,7 @@ const Page = async () => {
       "Taking your brand to the right market.",
     image:
       "https://dndesigns.co.in/uploads/pages/Card-09-GTM-Strategy.jpg",
-    alt: "Brand guidelines and visual identity system",
+    alt: "Go-to-market strategy for growing businesses",
     theme: "dark",
   },
 
@@ -339,7 +339,7 @@ const Page = async () => {
       "Making your products picture-perfect.",
     image:
       "https://dndesigns.co.in/uploads/pages/Card-10-Photography.jpg",
-    alt: "Website design and digital brand experience for Calicut businesses",
+    alt: "Professional product and brand photography",
     theme: "light",
   },
 
@@ -354,7 +354,7 @@ const Page = async () => {
       "Bringing your brand stories to life.",
     image:
       "https://dndesigns.co.in/uploads/pages/Card-11-Animation.jpg",
-    alt: "Digital marketing for Calicut businesses",
+    alt: "Brand animation and motion graphics services",
     theme: "dark",
   },
 ];
@@ -651,7 +651,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Branding_for_Pune_Growing_Business_Landscape.webp"
                   className="why-you-should-work-section-img img-fluid"
-                  alt="Branding strategy for businesses in Calicut"
+                  alt="Branding strategies for growing businesses in Pune"
                 ></img>
               </div>
             </div>
@@ -723,7 +723,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Our_Brand_Building_Process_for_Pune_Businesses.webp"
                   className="why-you-should-work-section-img img-fluid"
-                  alt="Branding for businesses at different stages of growth"
+                  alt="Brand-building process for businesses in Pune"
                 ></img>
               </div>
             </div>
@@ -791,7 +791,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Getting_Your_Brand_Ready_for_the_Market.webp"
                   className="img-fluid"
-                  alt="Brand strategy and identity design for Calicut businesses"
+                  alt="	Brand strategy and market positioning for Pune businesses"
                 ></img>
               </div>
             </div>
@@ -810,7 +810,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Local_Understanding_Wider_Ambitions.webp"
                   className="img-fluid"
-                  alt="Branding opportunities in Calicut's evolving business landscape"
+                  alt="Building scalable brand identities for Pune businesses"
                 ></img>
               </div>
             </div>
@@ -947,7 +947,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Rebranding_in_Pune_When_Your_Brand_Needs_to_Evolve.webp"
                   className="img-fluid"
-                  alt="Rebranding strategy for growing businesses"
+                  alt="Rebranding services for growing businesses in Pune"
                 ></img>
               </div>
             </div>
