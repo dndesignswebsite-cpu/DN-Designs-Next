@@ -1,0 +1,139 @@
+.great-coffee-deserves-section{
+    padding: 60px 0;
+    background: #202020;
+    margin: 60px 0;
+}
+
+.great-coffee-deserves-section-head{
+    font-family: var(--font-helvetica);
+    font-size: 50px;
+    font-weight: 500;
+    color: #F5F5F5;
+    width: 70%;
+    padding-bottom: 10px;
+}
+
+
+
+.great-coffee-deserves-section-tabs-all-btn{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* tabs btn */
+.great-coffee-deserves-section-tab-btn{
+  color: #C8C8C8;
+  font-family: var(--font-helvetica);
+  font-size: 18px;
+  font-weight: 400;
+  border: 1px solid #fff;
+  background: #202020;
+  padding: 10px 20px;
+  transition: 0.2s ease all;
+}
+
+.great-coffee-deserves-section-tab-btn.great-coffee-deserves-section-tab-btn-active {
+  color: #202020;
+  border: 1px solid #fff;
+  background-color: #fff;
+}
+
+
+
+
+
+/* tabs inner  */
+
+.great-coffee-deserves-section-tab-col{
+    display: flex;
+    /* justify-content: space-between; */
+    flex-direction: column;
+    height: 100%;
+    gap: 30px;
+}
+
+.great-coffee-deserves-section-tab-col-head{
+    color: #F5F5F5;
+    font-family: var(--font-helvetica);
+    font-weight: 500;
+    font-size: 28px;
+}
+
+.great-coffee-deserves-section-sub-tabs-all-btn{
+    display: flex;
+    padding: 20px 0 10px 0;
+}
+
+.great-coffee-deserves-section-sub-tab-btn{
+    color: #525252;
+    border: none;
+    border-bottom: 2px solid #525252;
+    background-color: #202020;
+    padding: 5px 30px;
+    font-family: var(--font-helvetica);
+    font-size: 20px;
+    font-weight: 500;
+    width: 100%;
+    transition: 0.4s all ease;
+}
+
+
+
+.great-coffee-deserves-section-sub-tab-btn.great-coffee-deserves-section-sub-tab-btn-active{
+    color: #F5F5F5;
+    border: none;
+    border-bottom: 2px solid #F5F5F5;
+    background-color: #202020;
+    padding: 5px 30px;
+    font-family: var(--font-helvetica);
+    font-weight: 500;
+}
+
+.sub-tab-list{
+    list-style: square;
+}
+
+.sub-tab-list-item{
+    color: #C8C8C8;
+    font-family: var(--font-helvetica);
+    font-size: 16px;
+    font-weight: 400;
+    padding: 5px 0;
+}
+
+
+.view-full-case-study-btn{
+    font-family: var(--font-helvetica);
+    font-size: 18px;
+    font-weight: 500;
+    color: #000;
+    background-color: #fff;
+    padding: 10px 20px;
+    margin-bottom: 0;
+}
+
+
+@media(max-width:767px){
+    .great-coffee-deserves-section-head{
+        font-size: 30px;
+        width: 100%;
+    }
+    .great-coffee-deserves-section{
+    padding: 40px 0;
+    background: #202020;
+    margin: 40px 0;
+}
+
+.great-coffee-deserves-section-tab-btn{
+    font-size: 16px;
+    padding: 5px 18px;
+}
+
+.great-coffee-deserves-section-sub-tab-btn{
+    font-size: 16px;
+}
+.view-full-case-study-btn{
+    font-size: 16px;
+}
+}

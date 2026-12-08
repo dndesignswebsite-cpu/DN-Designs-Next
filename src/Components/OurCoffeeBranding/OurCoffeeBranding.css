@@ -1,0 +1,65 @@
+
+.our-coffee-branding {
+    width: 100%;
+}
+
+.our-coffee-branding-item {
+    border-bottom: 1px solid #DBDBDB;
+}
+
+/* .our-coffee-branding-item.active {
+    border-left: 3px solid #2196f3;
+    padding-left: 10px;
+} */
+
+.our-coffee-branding-question {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    border: none;
+    padding: 20px 0;
+    font-size: 20px;
+    text-align: left;
+    cursor: pointer;
+    color: #000;
+    font-family: var(--font-helvetica);
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.our-coffee-branding-question span {
+    font-size: 30px;
+    line-height: 1;
+}
+
+.our-coffee-branding-answer {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition: grid-template-rows 0.4s ease, opacity 0.4s ease;
+}
+
+.our-coffee-branding-item.active .our-coffee-branding-answer {
+    grid-template-rows: 1fr;
+    opacity: 1;
+}
+
+.our-coffee-branding-answer-inner {
+    overflow: hidden;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #777;
+    min-height: 0;
+    padding: 0;
+    transition: padding 0.4s ease;
+}
+
+.our-coffee-branding-item.active .our-coffee-branding-answer-inner {
+    padding-bottom: 20px;
+    color: #707070;
+    font-family: var(--font-helvetica);
+    font-size: 16px;
+    font-weight: 400;
+}
