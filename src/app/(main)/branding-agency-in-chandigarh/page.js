@@ -185,7 +185,7 @@ const Page = async () => {
     description: " A clear brand direction aligned with your business goals. ",
     image:
       "https://dndesigns.co.in/uploads/pages/Chandigarh02-Brand-Strategy-and-Positioning.webp",
-    alt: "What sets your brand apart in the market.",
+    alt: "Brand strategy and positioning services in Chandigarh",
     theme: "dark",
   },
 
@@ -199,7 +199,7 @@ const Page = async () => {
     description: "Memorable names and meaningful brand communication.",
     image:
       "https://dndesigns.co.in/uploads/pages/Chandigarh03-Naming-and-Messaging.webp",
-    alt: "Brand positioning strategy for Calicut businesses",
+    alt: "Brand naming and messaging services for Chandigarh businesses",
     theme: "light",
   },
 
@@ -213,7 +213,7 @@ const Page = async () => {
     description: "A distinctive and recognisable visual identity.",
     image:
       "https://dndesigns.co.in/uploads/pages/Chandigarh04-Brand-Identity-Design.webp",
-    alt: "Brand naming and messaging strategy for Calicut businesses",
+    alt: "Brand identity design services in Chandigarh",
     theme: "dark",
   },
 
@@ -227,7 +227,7 @@ const Page = async () => {
     description: "Packaging that communicates and differentiates your products.",
     image:
       "https://dndesigns.co.in/uploads/pages/Chandigarh05-Packaging-Design.webp",
-    alt: "Brand identity design for Calicut businesses",
+    alt: "Packaging design services for brands in Chandigarh",
     theme: "light",
   },
 
@@ -241,7 +241,7 @@ const Page = async () => {
     description: "Your product launch, positioning and route-to-market plan.",
     image:
       "https://dndesigns.co.in/uploads/pages/Chandigarh06-Go-to-Market-Strategy.webp",
-    alt: "Packaging design for Calicut brands",
+    alt: "Go-to-market strategy for growing businesses in Chandigarh",
     theme: "dark",
   },
 
@@ -251,7 +251,7 @@ const Page = async () => {
     description: "Engaging visuals for products and brand communication.",
     image:
       "https://dndesigns.co.in/uploads/pages/Chandigarh07-Photography.webp",
-    alt: "Go-to-market strategy for Calicut businesses",
+    alt: "Professional product and brand photography services",
     theme: "light",
   },
 
@@ -261,7 +261,7 @@ const Page = async () => {
     description: "Brand idea communication through motion and storytelling.",
     image:
       "https://dndesigns.co.in/uploads/pages/Chandigarh08-Animation.webp",
-    alt: "Brand and product photography for Calicut businesses",
+    alt: "Brand animation and motion graphics services",
     theme: "dark",
   },
 
@@ -276,7 +276,7 @@ const Page = async () => {
       "Rulebook for consistency across all brand applications.",
     image:
       "https://dndesigns.co.in/uploads/pages/Chandigarh09-Brand-Guidelines-Design.webp",
-    alt: "Brand animation and motion design",
+    alt: "Brand guidelines and visual identity design",
     theme: "light",
   },
 
@@ -291,7 +291,7 @@ const Page = async () => {
       "A cohesive identity across digital platforms.",
     image:
       "https://dndesigns.co.in/uploads/pages/Chandigarh10-Digital-Presence.webp",
-    alt: "Brand guidelines and visual identity system",
+    alt: "Digital presence and online brand experience design",
     theme: "dark",
   },
 
@@ -589,7 +589,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Chandigarh-A-City-of-Enterprise-and-Ambition.webp"
                   className="why-you-should-work-section-img img-fluid"
-                  alt="Branding strategy for businesses in Calicut"
+                  alt="Branding strategies for growing businesses in Chandigarh"
                 ></img>
               </div>
             </div>
@@ -658,7 +658,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Branding-Across-Bakery-Dairy-and-Nutraceuticals.webp"
                   className="why-you-should-work-section-img img-fluid"
-                  alt="Branding for businesses at different stages of growth"
+                  alt="Branding for bakery, dairy and nutraceutical businesses"
                 ></img>
               </div>
             </div>
@@ -712,7 +712,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/The-Thinking-Behind-Every-Brand-We-Create.webp"
                   className="img-fluid"
-                  alt="Brand strategy and identity design for Calicut businesses"
+                  alt="Brand strategy and identity design for Chandigarh businesses"
                 ></img>
               </div>
             </div>
@@ -731,7 +731,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Finding-Your-Brands-Place-in-the-Market.webp"
                   className="img-fluid"
-                  alt="Branding opportunities in Calicut's evolving business landscape"
+                  alt="Finding the right market position for your brand in Chandigarh"
                 ></img>
               </div>
             </div>
@@ -810,7 +810,7 @@ const Page = async () => {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/Strategic-Branding-for-Business-Growth.webp"
                     className="packaging-design-india-consumers-section-col-img img-fluid"
-                    alt="Branding strategy for expanding Calicut businesses into wider markets"
+                    alt="Strategic branding for businesses expanding into new markets"
                   ></img>
                 </div>
               </div>
@@ -864,7 +864,7 @@ const Page = async () => {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/Preparing-Your-Brand-for-New-Markets.webp"
                     className="packaging-design-india-consumers-section-col-img img-fluid"
-                    alt="Rebranding and brand identity design for growing businesses"
+                    alt="Preparing brands for growth and entry into new markets"
                   ></img>
                 </div>
               </div>
@@ -884,7 +884,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Rebranding-An-Established-Brand.webp"
                   className="img-fluid"
-                  alt="Rebranding strategy for growing businesses"
+                  alt="Rebranding strategy and identity design for established businesses"
                 ></img>
               </div>
             </div>
