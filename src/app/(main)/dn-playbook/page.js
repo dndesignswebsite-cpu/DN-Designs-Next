@@ -135,7 +135,7 @@ async function page() {
                     <div className='col-12 col-sm-12 col-md-12 col-lg-6 mt-4'>
                     <Link href="/dn-playbook/gully-labs"  className="parent-page-blocks-col-link">
                         <div className='parent-page-blocks-col-div'>
-                            <img src="https://dndesigns.co.in/uploads/pages/parent-page-gully-labs.jpg.jpeg" className='img-fluid parent-page-blocks-col-img'></img>
+                            <img src="https://dndesigns.co.in/uploads/pages/gully-labs-brand-audit-swipper-image.webp" className='img-fluid parent-page-blocks-col-img'></img>
                             <h2 className='parent-page-blocks-col-head'>Gully Labs</h2>
                             <p className='parent-page-blocks-col-para'>Exploring a handcrafted sneaker brand rooted in Indian street fashion and culture. </p>
                         </div>
@@ -145,7 +145,7 @@ async function page() {
                     <div className='col-12 col-sm-12 col-md-12 col-lg-6 mt-4'>
                     <Link href="/dn-playbook/snitch"  className="parent-page-blocks-col-link">
                         <div className='parent-page-blocks-col-div'>
-                         <img src="https://dndesigns.co.in/uploads/pages/dnplaybookparentsnitch.jpg.jpeg" className='img-fluid parent-page-blocks-col-img'></img>
+                         <img src="https://dndesigns.co.in/uploads/pages/snitch-brand-audit-swipper-image.webp" className='img-fluid parent-page-blocks-col-img'></img>
 
                            
                             <h2 className='parent-page-blocks-col-head'>Snitch</h2>
@@ -161,7 +161,7 @@ async function page() {
                    <div className='col-12 col-sm-12 col-md-12 col-lg-6 mt-4'>
                     <Link href="/dn-playbook/superyou"  className="parent-page-blocks-col-link">
                         <div className='parent-page-blocks-col-div'>
-                            <img src="https://dndesigns.co.in/uploads/pages/dnplaybookparentsyperyou.jpg.jpeg" className='img-fluid parent-page-blocks-col-img'></img>
+                            <img src="https://dndesigns.co.in/uploads/pages/superyou-brand-audit-swipper-image.webp" className='img-fluid parent-page-blocks-col-img'></img>
                             <h2 className='parent-page-blocks-col-head'>Super You </h2>
                             <p className='parent-page-blocks-col-para'>Examining how the brand is bringing protein into the snacking conversation.</p>
                         </div>
@@ -171,7 +171,7 @@ async function page() {
                     <div className='col-12 col-sm-12 col-md-12 col-lg-6 mt-4'>
                     <Link href="/dn-playbook/phool" className="parent-page-blocks-col-link">
                         <div className='parent-page-blocks-col-div'>
-                            <img src="https://dndesigns.co.in/uploads/pages/dnplaybookparentPhool.jpg.jpeg" className='img-fluid parent-page-blocks-col-img'></img>
+                            <img src="https://dndesigns.co.in/uploads/pages/phool-brand-audit-swipper-image.webp" className='img-fluid parent-page-blocks-col-img'></img>
                             <h2 className='parent-page-blocks-col-head'>Phool Organic</h2>
                             <p className='parent-page-blocks-col-para'>Digging into a brand that’s built on sustainability, purpose and product innovation. </p>
                         </div>
@@ -185,7 +185,7 @@ async function page() {
                    <div className='col-12 col-sm-12 col-md-12 col-lg-6 mt-4'>
                     <Link href="/dn-playbook/ugaoo"  className="parent-page-blocks-col-link">
                         <div className='parent-page-blocks-col-div'>
-                            <img src="https://dndesigns.co.in/uploads/pages/dnplaybookmainpageugaoo.jpg.jpeg" className='img-fluid parent-page-blocks-col-img'></img>
+                            <img src="https://dndesigns.co.in/uploads/pages/ugaoo-brand-audit-swipper-image.webp" className='img-fluid parent-page-blocks-col-img'></img>
                             <h2 className='parent-page-blocks-col-head'>Ugaoo</h2>
                             <p className='parent-page-blocks-col-para'>Exploring how Ugaoo is creating a distinct space in the wider plant and gardening industry.</p>
                         </div>

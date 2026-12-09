@@ -184,22 +184,22 @@ async function page() {
 
      var slidesData=[
         {
-            img:"https://dndesigns.co.in/uploads/pages/parent-page-gully-labs.jpg.jpeg",
+            img:"https://dndesigns.co.in/uploads/pages/gully-labs-brand-audit-swipper-image.webp",
             name:"Gully Labs",
             linkhref:"/dn-playbook/gully-labs"
         },
         {
-            img:"https://dndesigns.co.in/uploads/pages/dnplaybookmainpageugaoo.jpg.jpeg",
+            img:"https://dndesigns.co.in/uploads/pages/ugaoo-brand-audit-swipper-image.webp",
             name:"Ugaoo",
             linkhref:"/dn-playbook/ugaoo"
         },
         {
-            img:"https://dndesigns.co.in/uploads/pages/dnplaybookparentsyperyou.jpg.jpeg",
+            img:"https://dndesigns.co.in/uploads/pages/superyou-brand-audit-swipper-image.webp",
             name:"Super You",
             linkhref:"/dn-playbook/superyou"
         },
         {
-            img:"https://dndesigns.co.in/uploads/pages/dnplaybookparentPhool.jpg.jpeg",
+            img:"https://dndesigns.co.in/uploads/pages/phool-brand-audit-swipper-image.webp",
             name:"Phool",
             linkhref:"/dn-playbook/phool"
         }
