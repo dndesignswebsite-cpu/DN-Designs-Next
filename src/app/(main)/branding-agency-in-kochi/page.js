@@ -16,6 +16,7 @@ import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import connectDB from "@/lib/config/database.js";
 import { getPageById } from "@/lib/services/pageService.js";
 import CityBrandingPagesSwipper from "@/Components/CityBrandingPagesSwipper/CityBrandingPagesSwipper";
+import BrandAuditSwipperHome from "@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome";
 
 // meta data
 export async function generateMetadata() {
@@ -939,6 +940,11 @@ const Page = async () => {
 
       {/* what brewing in dn */}
       <CTAMarqueSwipper />
+
+        {/* brand audit */}
+        <section className="baic-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
 
       {/* faqs */}
 

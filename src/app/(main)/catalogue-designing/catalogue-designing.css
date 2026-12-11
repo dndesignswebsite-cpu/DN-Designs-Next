@@ -415,3 +415,14 @@ font-family: var(--font-helvetica);
 .e-catalogues-right-img{
   aspect-ratio: 1500 / 1000;
 }
+
+
+/* brand audit css */
+.baic-brand-audit-for-margin{
+  margin: 40px 0 -60px 0;
+}
+@media(max-width:767px){
+  .baic-brand-audit-for-margin{
+  margin: 0px 0 -40px 0;
+}
+}

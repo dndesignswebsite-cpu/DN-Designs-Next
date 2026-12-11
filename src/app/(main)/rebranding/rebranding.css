@@ -934,3 +934,13 @@ font-family: var(--font-helvetica);
   width: 100%;
   border-radius: 0px;
 }
+
+/* brand audit css */
+.rebranding-brand-audit-for-margin{
+  margin: 40px 0 -130px 0;
+}
+@media(max-width:767px){
+  .rebranding-brand-audit-for-margin{
+  margin: 0px 0 -80px 0;
+}
+}

@@ -384,3 +384,13 @@ a{
   text-decoration: none;
 }
 
+
+/* brand audit css */
+.sba-brand-audit-for-margin{
+  margin: 40px 0 -100px 0;
+}
+@media(max-width:767px){
+  .sba-brand-audit-for-margin{
+  margin: 0px 0 -70px 0;
+}
+}

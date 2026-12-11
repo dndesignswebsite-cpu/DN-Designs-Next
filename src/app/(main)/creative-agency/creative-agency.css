@@ -456,3 +456,14 @@
 .why-dn-designs-mobile-content{
   padding: 20px 0;
 }
+
+
+/* brand audit css */
+.ca-brand-audit-for-margin{
+  margin: 40px 0 -80px 0;
+}
+@media(max-width:767px){
+  .ca-brand-audit-for-margin{
+  margin: 0px 0 -40px 0;
+}
+}

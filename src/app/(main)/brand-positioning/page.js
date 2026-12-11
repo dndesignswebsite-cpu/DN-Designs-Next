@@ -27,6 +27,7 @@ import LPBrandIdentityCategorySwipper from '@/Components/LPBrandIdentityCategory
 import IndustriesSectionNewLayout from '@/Components/IndustriesSectionNewLayout/IndustriesSectionNewLayout';
 import CTAMarqueSwipper from '@/Components/CTAMarqueSwipper/CTAMarqueSwipper';
 import BookDirectCallCTA from '@/Components/BookDirectCallCTA/BookDirectCallCTA';
+import BrandAuditSwipperHome from '@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome';
 
 
 
@@ -905,11 +906,19 @@ async function page() {
 
       <CTAMarqueSwipper/>
 
+      {/* brand audit */}
+        <section className="bp-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
+
 
      {/*.....our-constant-companions...... */}
      <section className='our-constant-clients-section'>
       <OurConstant />
       </section>
+
+       
+        
 
      
 

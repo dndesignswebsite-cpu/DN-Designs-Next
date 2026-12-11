@@ -60,3 +60,14 @@
 /* .packaging-design-img-next-section{
     aspect-ratio: 1500 / 1600;
 } */
+
+
+/* brand audit css */
+.dman-brand-audit-for-margin{
+  margin: 40px 0 -60px 0;
+}
+@media(max-width:767px){
+  .dman-brand-audit-for-margin{
+  margin: 0px 0 -40px 0;
+}
+}

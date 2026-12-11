@@ -16,6 +16,7 @@ import LPBrandIdentityCategorySwipper from "@/Components/LPBrandIdentityCategory
 import HomePageIndustriesSwipper from "@/Components/HomePageIndustriesSwipper/HomePageIndustriesSwipper";
 import CTAMarqueSwipper from "@/Components/CTAMarqueSwipper/CTAMarqueSwipper";
 import BookDirectCallCTA from "@/Components/BookDirectCallCTA/BookDirectCallCTA";
+import BrandAuditSwipperHome from "@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome";
 
 // meta tags
 export async function generateMetadata() {
@@ -1042,6 +1043,11 @@ async function page() {
             {/* <HomePageIndustriesSwipper/> */}
             
             <CTAMarqueSwipper/>
+
+             {/* brand audit */}
+        <section className="uiux-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
 
       {/* faqs */}
 

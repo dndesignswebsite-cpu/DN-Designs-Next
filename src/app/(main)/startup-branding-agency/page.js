@@ -29,6 +29,7 @@ import HomePageIndustriesSwipper from '@/Components/HomePageIndustriesSwipper/Ho
 import IndustriesSectionNewLayout from '@/Components/IndustriesSectionNewLayout/IndustriesSectionNewLayout';
 import CTAMarqueSwipper from '@/Components/CTAMarqueSwipper/CTAMarqueSwipper';
 import BookDirectCallCTA from '@/Components/BookDirectCallCTA/BookDirectCallCTA';
+import BrandAuditSwipperHome from '@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome';
 
 
 
@@ -1308,6 +1309,12 @@ async function page() {
 
 
             <CTAMarqueSwipper/>
+
+
+             {/* brand audit */}
+        <section className="sba-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
 
 
 

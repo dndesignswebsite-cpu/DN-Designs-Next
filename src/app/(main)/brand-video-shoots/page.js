@@ -13,6 +13,7 @@ import LPBrandIdentityCategorySwipper from "@/Components/LPBrandIdentityCategory
 import HomePageIndustriesSwipper from "@/Components/HomePageIndustriesSwipper/HomePageIndustriesSwipper";
 import CTAMarqueSwipper from "@/Components/CTAMarqueSwipper/CTAMarqueSwipper";
 import BookDirectCallCTA from "@/Components/BookDirectCallCTA/BookDirectCallCTA";
+import BrandAuditSwipperHome from "@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome";
 
 // meta data
 export async function generateMetadata() {
@@ -313,6 +314,11 @@ async function page() {
           </div>
         </div>
       </section>
+
+      {/* brand audit */}
+        <section className="brand-video-shoots-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
 
       
             

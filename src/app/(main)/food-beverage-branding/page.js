@@ -23,6 +23,7 @@ import BookDirectCTABtn from "@/Components/BookDirectCTABtn/BookDirectCTABtn";
 import BookDirectCallCTA from "@/Components/BookDirectCallCTA/BookDirectCallCTA";
 import OurBrandsSectionHome from "@/Components/OurBrandsSectionHome/OurBrandsSectionHome";
 import BookADirectCallNewCTASection from "@/Components/BookADirectCallNewCTASection/BookADirectCallNewCTASection";
+import BrandAuditSwipperHome from "@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome";
 
 
 
@@ -1344,6 +1345,11 @@ async function page() {
             */}
 
             <CTAMarqueSwipper/>
+
+             {/* brand audit */}
+                    <section className="dman-brand-audit-for-margin">
+                        <BrandAuditSwipperHome/>
+                    </section>
 
            
 

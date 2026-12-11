@@ -232,3 +232,14 @@
 .winning-brand-companies-img{
   aspect-ratio: 750 / 750;
 }
+
+
+/* brand audit css */
+.bns-brand-audit-for-margin{
+  margin: 20px 0 -20px 0;
+}
+@media(max-width:767px){
+  .bns-brand-audit-for-margin{
+  margin: 0px 0 -40px 0;
+}
+}

@@ -1060,3 +1060,12 @@ font-family: var(--font-helvetica);
 }
 }
 
+/* brand audit css */
+.bb-brand-audit-for-margin{
+  margin: 20px 0 -20px 0;
+}
+@media(max-width:767px){
+  .bb-brand-audit-for-margin{
+  margin: 0px 0 -40px 0;
+}
+}

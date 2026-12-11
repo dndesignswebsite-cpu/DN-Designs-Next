@@ -60,3 +60,14 @@
 .image-box-city-page-img{
     aspect-ratio: 1500 / 1000;
 }
+
+
+/* brand audit css */
+.baib-brand-audit-for-margin{
+  margin: 40px 0 -40px 0;
+}
+@media(max-width:767px){
+  .baib-brand-audit-for-margin{
+  margin: 0px 0 -40px 0;
+}
+}

@@ -19,6 +19,7 @@ import BookDirectCTABtn from "@/Components/BookDirectCTABtn/BookDirectCTABtn";
 import CTAMarqueSwipper from "@/Components/CTAMarqueSwipper/CTAMarqueSwipper";
 import { BooleanKeyframeTrack } from "three";
 import BookDirectCallCTA from "@/Components/BookDirectCallCTA/BookDirectCallCTA";
+import BrandAuditSwipperHome from "@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome";
 
 // meta tags
 export async function generateMetadata() {
@@ -1443,6 +1444,11 @@ async function page() {
             {/* IndustriesSectionNewLayout */}
         <IndustriesSectionNewLayout/>
         <CTAMarqueSwipper/>
+
+         {/* brand audit */}
+        <section className="dman-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
             
 
       {/* faqs */}

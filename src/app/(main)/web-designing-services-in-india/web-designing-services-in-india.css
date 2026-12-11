@@ -589,3 +589,13 @@ font-family: var(--font-helvetica);
 .make-your-brand-img{
   aspect-ratio: 1500 / 800;
 }
+
+/* brand audit css */
+.dman-brand-audit-for-margin{
+  margin: 40px 0 -60px 0;
+}
+@media(max-width:767px){
+  .dman-brand-audit-for-margin{
+  margin: 0px 0 -40px 0;
+}
+}
