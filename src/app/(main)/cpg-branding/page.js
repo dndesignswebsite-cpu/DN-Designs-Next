@@ -19,6 +19,7 @@ import { getPageById } from "@/lib/services/pageService.js";
 import CTAMarqueSwipper from '@/Components/CTAMarqueSwipper/CTAMarqueSwipper';
 import BookDirectCallCTA from '@/Components/BookDirectCallCTA/BookDirectCallCTA';
 import OurBrandsSectionHome from '@/Components/OurBrandsSectionHome/OurBrandsSectionHome';
+import BrandAuditSwipperHome from '@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome';
 
 
 // meta   data
@@ -985,6 +986,11 @@ async function page() {
 
    
       <CTAMarqueSwipper/>
+
+        {/* brand audit */}
+        <section className=".bb-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
 
       {/* faqs */}
       <section className="faqs">

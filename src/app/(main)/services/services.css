@@ -420,3 +420,14 @@ font-family: var(--font-helvetica);
 .front-img-services-page{
 aspect-ratio: 1500 / 1500;
 }
+
+
+/* brand audit css */
+.dman-brand-audit-for-margin{
+  margin: 40px 0 -60px 0;
+}
+@media(max-width:767px){
+  .dman-brand-audit-for-margin{
+  margin: 0px 0 -40px 0;
+}
+}

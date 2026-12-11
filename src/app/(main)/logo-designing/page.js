@@ -18,6 +18,7 @@ import LPBrandIdentityCategorySwipper from "@/Components/LPBrandIdentityCategory
 import HomePageIndustriesSwipper from "@/Components/HomePageIndustriesSwipper/HomePageIndustriesSwipper";
 import CTAMarqueSwipper from "@/Components/CTAMarqueSwipper/CTAMarqueSwipper";
 import BookDirectCallCTA from "@/Components/BookDirectCallCTA/BookDirectCallCTA";
+import BrandAuditSwipperHome from "@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome";
 
 // meta tags
 export async function generateMetadata() {
@@ -1510,6 +1511,11 @@ async function page() {
       <LogoDesigningTab para1={para1} para2={para2} para3={para3} para4={para4} para5={para5}/>
 
       <CTAMarqueSwipper/>
+
+       {/* brand audit */}
+        <section className="dman-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
 
         {/* industries we serve */}
             {/* <LPBrandIdentityCategorySwipper/> */}

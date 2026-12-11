@@ -16,6 +16,7 @@ import Form from '@/Components/Form/Form';
 
 import connectDB from "@/lib/config/database.js";
 import { getPageById } from "@/lib/services/pageService.js";
+import BrandAuditSwipperHome from '@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome';
 
 
 // meta data
@@ -715,6 +716,11 @@ export async function generateMetadata() {
 
               {/* what brewing in dn */}
               <CTAMarqueSwipper/>
+
+               {/* brand audit */}
+        <section className="dman-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
 
 
 

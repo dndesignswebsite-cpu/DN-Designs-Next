@@ -429,3 +429,15 @@ padding: 20px;
 .user-engagement-div-mid-img{
   aspect-ratio: 1000 / 1100;
 }
+
+
+
+/* brand audit css */
+.animation-brand-audit-for-margin{
+  margin: 20px 0 -20px 0;
+}
+@media(max-width:767px){
+  .animation-brand-audit-for-margin{
+  margin: 0px 0 -40px 0;
+}
+}

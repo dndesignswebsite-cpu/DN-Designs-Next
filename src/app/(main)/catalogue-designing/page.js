@@ -20,6 +20,7 @@ import LPBrandIdentityCategorySwipper from "@/Components/LPBrandIdentityCategory
 import HomePageIndustriesSwipper from "@/Components/HomePageIndustriesSwipper/HomePageIndustriesSwipper";
 import BookDirectCallCTA from "@/Components/BookDirectCallCTA/BookDirectCallCTA";
 import CTAMarqueSwipper from "@/Components/CTAMarqueSwipper/CTAMarqueSwipper";
+import BrandAuditSwipperHome from "@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome";
 
 // meta data
 export async function generateMetadata() {
@@ -508,6 +509,12 @@ async function page() {
           </ul>
         </div>
       </section>
+
+
+        {/* brand audit */}
+        <section className="baic-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
 
       {/* Creative Catalogue Designing - Our Process mobile view */}
 

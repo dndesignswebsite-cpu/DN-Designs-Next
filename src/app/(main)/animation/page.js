@@ -18,6 +18,7 @@ import Link from "next/link";
 import HomePageIndustriesSwipper from "@/Components/HomePageIndustriesSwipper/HomePageIndustriesSwipper";
 import CTAMarqueSwipper from "@/Components/CTAMarqueSwipper/CTAMarqueSwipper";
 import BookDirectCallCTA from "@/Components/BookDirectCallCTA/BookDirectCallCTA";
+import BrandAuditSwipperHome from "@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome";
 
 // meta data
 export async function generateMetadata() {
@@ -599,6 +600,11 @@ async function page() {
 
        <BookDirectCallCTA/>
 
+       {/* brand audit */}
+        <section className="animation-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
+        
       {/* The Power of Animation */}
       <section className="power-of-animation">
         <div className="container">
@@ -673,8 +679,10 @@ async function page() {
         </div>
       </section>
 
-      {/* User Engagement  User Conversion */}
+      
+            
 
+      {/* User Engagement  User Conversion */}
       <section className="user-engagement">
         <div className="container">
           <div className="row">

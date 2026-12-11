@@ -138,3 +138,13 @@
 .brand-video-shoots-img{
     aspect-ratio: 503 / 493;
 }
+
+/* brand audit css */
+.brand-video-shoots-brand-audit-for-margin{
+  margin: 20px 0 -20px 0;
+}
+@media(max-width:767px){
+  .brand-video-shoots-brand-audit-for-margin{
+  margin: 0px 0 -0px 0;
+}
+}

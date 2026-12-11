@@ -30,6 +30,7 @@ import CTAMarqueSwipper from '@/Components/CTAMarqueSwipper/CTAMarqueSwipper';
 import BookDirectCallCTA from '@/Components/BookDirectCallCTA/BookDirectCallCTA';
 import OurBrandsSectionHome from '@/Components/OurBrandsSectionHome/OurBrandsSectionHome';
 import BrandIdentityDesignsOurWork from '@/Components/BrandIdentityDesignsOurWork/BrandIdentityDesignsOurWork';
+import BrandAuditSwipperHome from '@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome';
 
 
 
@@ -1024,6 +1025,12 @@ async function page() {
 
       
             <CTAMarqueSwipper/>
+
+             {/* brand audit */}
+        <section className="bids-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+            
+        </section>
 
 
 

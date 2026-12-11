@@ -20,6 +20,7 @@ import HomePageIndustriesSwipper from "@/Components/HomePageIndustriesSwipper/Ho
 import IndustriesSectionNewLayout from "@/Components/IndustriesSectionNewLayout/IndustriesSectionNewLayout";
 import CTAMarqueSwipper from "@/Components/CTAMarqueSwipper/CTAMarqueSwipper";
 import BookDirectCallCTA from "@/Components/BookDirectCallCTA/BookDirectCallCTA";
+import BrandAuditSwipperHome from "@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome";
 
 // meta data
 export async function generateMetadata() {
@@ -1058,6 +1059,12 @@ async function page() {
 
 
               <CTAMarqueSwipper/>
+
+               {/* brand audit */}
+        <section className="brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+            
+        </section>
               
       
 

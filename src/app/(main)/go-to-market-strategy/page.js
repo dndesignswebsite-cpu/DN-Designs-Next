@@ -26,6 +26,7 @@ import { getPageById } from "@/lib/services/pageService.js";
 import BrandIdentityDesignServicesBanner from '@/Components/BrandIdentityDesignServicesBanner/BrandIdentityDesignServicesBanner';
 import CTAMarqueSwipper from '@/Components/CTAMarqueSwipper/CTAMarqueSwipper';
 import BookDirectCallCTA from '@/Components/BookDirectCallCTA/BookDirectCallCTA';
+import BrandAuditSwipperHome from '@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome';
 
 
 
@@ -1023,6 +1024,12 @@ async function page() {
             </div> */}
 
             <CTAMarqueSwipper/>
+
+
+             {/* brand audit */}
+        <section className="gtm-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
 
 
 

@@ -564,3 +564,14 @@ font-family: var(--font-helvetica);
 .solutions-we-craft-img{
   aspect-ratio: 1500 / 1000;
 }
+
+
+/* brand audit css */
+.uiux-brand-audit-for-margin{
+  margin: 40px 0 -60px 0;
+}
+@media(max-width:767px){
+  .uiux-brand-audit-for-margin{
+  margin: 0px 0 -40px 0;
+}
+}

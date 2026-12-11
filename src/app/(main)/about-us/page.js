@@ -19,6 +19,7 @@ import { getPageById } from "@/lib/services/pageService.js";
 import Image from "next/image";
 import CTAMarqueSwipper from '@/Components/CTAMarqueSwipper/CTAMarqueSwipper';
 import BookDirectCallCTA from '@/Components/BookDirectCallCTA/BookDirectCallCTA';
+import BrandAuditSwipperHome from '@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome';
 
 
 
@@ -347,6 +348,11 @@ async function page() {
 
           {/* AboutUsHoverPage */}
         <AboutUsHoverPage/>
+
+         {/* brand audit */}
+        <section className="about-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
 
         <CTAMarqueSwipper/>
        

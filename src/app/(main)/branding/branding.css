@@ -721,3 +721,13 @@ font-family: var(--font-helvetica);
   padding: 0.8rem 0.5rem !important;
 }
 
+/* brand audit css */
+.brand-audit-for-margin{
+  margin: 40px 0 -20px 0;
+}
+@media(max-width:767px){
+  .brand-audit-for-margin{
+  margin: 0px 0 -40px 0;
+}
+}
+

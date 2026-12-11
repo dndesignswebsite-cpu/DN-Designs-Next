@@ -24,6 +24,7 @@ import IndustriesSectionNewLayout from "@/Components/IndustriesSectionNewLayout/
 import CTAMarqueSwipper from "@/Components/CTAMarqueSwipper/CTAMarqueSwipper";
 import BookDirectCallCTA from "@/Components/BookDirectCallCTA/BookDirectCallCTA";
 import HomePageHeroNew from "@/Components/HomePageHeroNew/HomePageHeroNew";
+import BrandAuditSwipperHome from "@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome";
 
 // meta data
 export async function generateMetadata() {
@@ -351,6 +352,11 @@ async function page() {
 
       {/* swipper */}
        <CityPagesSwipper cityPagesSlideData={cityPagesSlideData}/>
+
+       {/* brand audit */}
+        <section className="baia-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
 
        
       

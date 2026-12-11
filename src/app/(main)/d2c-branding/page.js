@@ -21,6 +21,7 @@ import BookDirectCallCTA from '@/Components/BookDirectCallCTA/BookDirectCallCTA'
 import OurBrandsSectionHome from '@/Components/OurBrandsSectionHome/OurBrandsSectionHome';
 import PagesHero from '@/Components/PagesHero/PagesHero';
 import IndustriesSectionNewLayout from '@/Components/IndustriesSectionNewLayout/IndustriesSectionNewLayout';
+import BrandAuditSwipperHome from '@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome';
 
 
 // meta   data
@@ -1013,6 +1014,12 @@ async function page() {
 
    
       <CTAMarqueSwipper/>
+
+
+        {/* brand audit */}
+        <section className="bb-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
 
       {/* faqs */}
       <section className="faqs">

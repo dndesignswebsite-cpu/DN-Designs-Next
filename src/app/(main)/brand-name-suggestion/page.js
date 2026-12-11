@@ -16,6 +16,7 @@ import LPBrandIdentityCategorySwipper from "@/Components/LPBrandIdentityCategory
 import HomePageIndustriesSwipper from "@/Components/HomePageIndustriesSwipper/HomePageIndustriesSwipper";
 import CTAMarqueSwipper from "@/Components/CTAMarqueSwipper/CTAMarqueSwipper";
 import BookDirectCallCTA from "@/Components/BookDirectCallCTA/BookDirectCallCTA";
+import BrandAuditSwipperHome from "@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome";
 
 // meta data
 export async function generateMetadata() {
@@ -557,6 +558,12 @@ async function page() {
             {/* new cta and what brewing in dn */}
                         <CTAMarqueSwipper/>
                         <BookDirectCallCTA/>
+
+                         {/* brand audit */}
+        <section className="bns-brand-audit-for-margin">
+            <BrandAuditSwipperHome/>
+        </section>
+      
                         
          
 

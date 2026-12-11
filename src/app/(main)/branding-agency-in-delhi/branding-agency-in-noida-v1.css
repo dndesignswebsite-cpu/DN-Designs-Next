@@ -659,3 +659,13 @@ padding: 40px 0;
     padding: 0px 0;
 }
 }
+
+/* brand audit css */
+.baic-brand-audit-for-margin{
+  margin: 40px 0 -60px 0;
+}
+@media(max-width:767px){
+  .baic-brand-audit-for-margin{
+  margin: 0px 0 -40px 0;
+}
+}
