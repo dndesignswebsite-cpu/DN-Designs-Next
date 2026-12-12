@@ -11,16 +11,16 @@ const GreatCoffeeDeservesSection = () => {
          <div className="great-coffee-deserves-section">
         <div className="container">
 
-            <h2 className="great-coffee-deserves-section-head">Great Coffee Deserves Great Branding and Packaging</h2>
+            <h2 className="great-coffee-deserves-section-head">OUR SELECTED WORK: COFFEE BRANDING & PACKAGING</h2>
 
     <div className="great-coffee-deserves-section-tabs">
 
 
      <div className="great-coffee-deserves-section-tabs-all-btn">
       <button onClick={() => setActiveTab(1)}
-        className={activeTab === 1 ? "great-coffee-deserves-section-tab-btn great-coffee-deserves-section-tab-btn-active" : "great-coffee-deserves-section-tab-btn"}>POURR</button>
+        className={activeTab === 1 ? "great-coffee-deserves-section-tab-btn great-coffee-deserves-section-tab-btn-active" : "great-coffee-deserves-section-tab-btn"}>1 AM</button>
       <button onClick={() => setActiveTab(2)}
-        className={activeTab === 2 ? "great-coffee-deserves-section-tab-btn great-coffee-deserves-section-tab-btn-active" : "great-coffee-deserves-section-tab-btn"}>1AM</button>
+        className={activeTab === 2 ? "great-coffee-deserves-section-tab-btn great-coffee-deserves-section-tab-btn-active" : "great-coffee-deserves-section-tab-btn"}>Been Green</button>
       {/* <button onClick={() => setActiveTab(3)}
         className={activeTab === 3 ? "great-coffee-deserves-section-tab-btn great-coffee-deserves-section-tab-btn-active" : "great-coffee-deserves-section-tab-btn"}>INVRS</button>
 
@@ -40,46 +40,46 @@ const GreatCoffeeDeservesSection = () => {
          <div className="row great-coffee-deserves-section-tab-row">
             <div className="col-12 col-sm-12 col-md-12 col-lg-7 mt-4">
                 <div className="great-coffee-deserves-section-tab-col">
-                <img src="https://dndesigns.co.in/uploads/pages/Branding_for_Pune_Growing_Business_Landscape.webp" className="img-fluid"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Coffee-Selected-Work-1AM.webp" className="img-fluid"></img>
                 </div>
             </div>
 
             <div className="col-12 col-sm-12 col-md-12 col-lg-5 mt-4">
                 <div className="great-coffee-deserves-section-tab-col">
                     <div>
-                    <h3 className="great-coffee-deserves-section-tab-col-head">1AM SLIDESHOW</h3>
+                    <h3 className="great-coffee-deserves-section-tab-col-head">1AM</h3>
 
 
 
                     <div className="great-coffee-deserves-section-sub-tabs-all-btn">
                     <button onClick={() => setActiveSubTab("a")} className={activeSubTab === "a" ? "great-coffee-deserves-section-sub-tab-btn great-coffee-deserves-section-sub-tab-btn-active" : "great-coffee-deserves-section-sub-tab-btn"}>THE BRIEF</button>
-                    <button onClick={() => setActiveSubTab("b")} className={activeSubTab === "b" ? "great-coffee-deserves-section-sub-tab-btn great-coffee-deserves-section-sub-tab-btn-active" : "great-coffee-deserves-section-sub-tab-btn"}>THE RESULT</button>
+                    <button onClick={() => setActiveSubTab("b")} className={activeSubTab === "b" ? "great-coffee-deserves-section-sub-tab-btn great-coffee-deserves-section-sub-tab-btn-active" : "great-coffee-deserves-section-sub-tab-btn"}>THE DESIGN</button>
                     </div>
 
                     {activeSubTab === "a" && 
                     <ul className="sub-tab-list">
-                        <li className="sub-tab-list-item">Coffee is the medium. Momentum is the mindset. 1AM needed an identity that could capture the spirit of people who work, create and chase ideas long after the day winds down.</li>
+                        <li className="sub-tab-list-item">The Brand: 1 AM is a cold coffee brand for people whose best work begins when the world goes quiet. Coffee is the medium, but the real product is momentum.</li>
 
-                        <li className="sub-tab-list-item">From founders building their next big idea to creators, gamers and thinkers following their own pace, 1AM was created for a generation that doesn't work by the clock.</li>
+                        <li className="sub-tab-list-item">The Idea: 1 AM isn't a time on the clock; it's a state of mind. It speaks to founders, creators, gamers and coders who don't wait for inspiration; they chase it.</li>
 
-                        <li className="sub-tab-list-item">The challenge was to make 1AM more than a name. A clock-inspired wordmark, minimal monochrome palette and distinctive graphic elements came together to turn a timestamp into a brand statement.</li>
+                        <li className="sub-tab-list-item">The Challenge: While other cold coffee brands stayed functional and familiar, 1 AM had to turn an hour into an identity, one that stands out on a crowded chiller shelf.</li>
                     </ul> 
                     }
 
                     {activeSubTab === "b" && 
                     <ul className="sub-tab-list">
 
-                        <li className="sub-tab-list-item">The challenge was to make 1AM more than a name. A clock-inspired wordmark, minimal monochrome palette and distinctive graphic elements came together to turn a timestamp into a brand statement.</li>
+                        <li className="sub-tab-list-item">Logo: A clock-cue wordmark that reads like a timestamp and a statement. Radiating strokes add energy, suggesting a ticking clock, a spark of inspiration and a mind switched on.</li>
 
-                        <li className="sub-tab-list-item">Coffee is the medium. Momentum is the mindset. 1AM needed an identity that could capture the spirit of people who work, create and chase ideas long after the day winds down.</li>
+                        <li className="sub-tab-list-item">Visual Identity: Bold condensed typography, a handwritten "Coffee" accent and a high-impact colour palette, built to be loud, not messy. The same design language runs across the website, social and merchandise.</li>
 
-                        <li className="sub-tab-list-item">From founders building their next big idea to creators, gamers and thinkers following their own pace, 1AM was created for a generation that doesn't work by the clock.</li> 
+                        <li className="sub-tab-list-item">Packaging: We didn't design a can; we designed a mini billboard. Five SKUs follow one system, with the flavour name dominant and one distinct colour per variant. Minimal design, maximum shelf presence.</li> 
                     </ul> 
                     }
 
                     </div>
 
-                   <Link className="view-full-case-study-btn-link" href="/">
+                   <Link className="view-full-case-study-btn-link" href="/case-studies/1am">
                    <span className="view-full-case-study-btn">
                     VIEW FULL CASE STUDY
                    </span>
@@ -101,50 +101,50 @@ const GreatCoffeeDeservesSection = () => {
          <div className="row great-coffee-deserves-section-tab-row">
             <div className="col-12 col-sm-12 col-md-12 col-lg-7 mt-4">
                 <div className="great-coffee-deserves-section-tab-col">
-                <img src="https://dndesigns.co.in/uploads/pages/AStrategicBrandingProcessThatBringsYourVisiontolife.webp" className="img-fluid"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Coffee-Selected-Work-Been-Green.webp" className="img-fluid"></img>
                 </div>
             </div>
 
             <div className="col-12 col-sm-12 col-md-12 col-lg-5 mt-4">
                 <div className="great-coffee-deserves-section-tab-col">
                     <div>
-                    <h3 className="great-coffee-deserves-section-tab-col-head">Pour</h3>
+                    <h3 className="great-coffee-deserves-section-tab-col-head">Been Green</h3>
 
 
 
                     <div className="great-coffee-deserves-section-sub-tabs-all-btn">
                     <button onClick={() => setActiveSubTab("a")} className={activeSubTab === "a" ? "great-coffee-deserves-section-sub-tab-btn great-coffee-deserves-section-sub-tab-btn-active" : "great-coffee-deserves-section-sub-tab-btn"}>THE BRIEF</button>
-                    <button onClick={() => setActiveSubTab("b")} className={activeSubTab === "b" ? "great-coffee-deserves-section-sub-tab-btn great-coffee-deserves-section-sub-tab-btn-active" : "great-coffee-deserves-section-sub-tab-btn"}>THE RESULT</button>
+                    <button onClick={() => setActiveSubTab("b")} className={activeSubTab === "b" ? "great-coffee-deserves-section-sub-tab-btn great-coffee-deserves-section-sub-tab-btn-active" : "great-coffee-deserves-section-sub-tab-btn"}>THE DESIGN </button>
                     </div>
 
                     {activeSubTab === "a" && 
                     <ul className="sub-tab-list">
-                        <li className="sub-tab-list-item">Coffee is the medium. Momentum is the mindset. 1AM needed an identity that could capture the spirit of people who work, create and chase ideas long after the day winds down.</li>
+                        <li className="sub-tab-list-item">The Brand: Been Green is a functional green coffee brand for people who want their daily cup to do more than wake them up. It turns a familiar habit into a healthier choice, one cup at a time. </li>
 
-                        <li className="sub-tab-list-item">From founders building their next big idea to creators, gamers and thinkers following their own pace, 1AM was created for a generation that doesn't work by the clock.</li>
+                        <li className="sub-tab-list-item">The Challenge: Been Green needed an identity that could carry more than one product. It had to feel premium to urban, health-conscious adults, stay affordable for Indian homes, and stretch easily across the future healthy range. </li>
 
-                        <li className="sub-tab-list-item">The challenge was to make 1AM more than a name. A clock-inspired wordmark, minimal monochrome palette and distinctive graphic elements came together to turn a timestamp into a brand statement.</li>
+                        <li className="sub-tab-list-item">The Idea: For Been Green, green is a mindset, not just a colour or an ingredient. The brand stands for choosing better without making a fuss about it, and the name carries that promise into everything it does. </li>
                     </ul> 
                     }
 
                     {activeSubTab === "b" && 
                     <ul className="sub-tab-list">
 
-                        <li className="sub-tab-list-item">The challenge was to make 1AM more than a name. A clock-inspired wordmark, minimal monochrome palette and distinctive graphic elements came together to turn a timestamp into a brand statement.</li>
+                        <li className="sub-tab-list-item">Logo: A stacked serif wordmark paired with a steaming cup with plant stems running through it, plus leaves tucked into the "G" and the "N". It's premium and understated, and it ties coffee to nature at a glance. </li>
 
-                        <li className="sub-tab-list-item">Coffee is the medium. Momentum is the mindset. 1AM needed an identity that could capture the spirit of people who work, create and chase ideas long after the day winds down.</li>
+                        <li className="sub-tab-list-item">Visual Identity: Earthy colours, hand-drawn plantation hills and an illustrated coffee picker give the brand a premium yet approachable feel. That warmth runs through the website and all brand collateral. </li>
 
-                        <li className="sub-tab-list-item">From founders building their next big idea to creators, gamers and thinkers following their own pace, 1AM was created for a generation that doesn't work by the clock.</li> 
+                        <li className="sub-tab-list-item">Packaging: Made for everyday Indian homes, the packaging pairs single-serve sachets with a compact carton, so it's easy to use and kind on the pocket. Three SKUs follow one system, each with its own colour and a benefit grid on the front that reads at a glance. </li> 
                     </ul> 
                     }
 
                     </div>
 
-                   <Link className="view-full-case-study-btn-link" href="/">
+                   {/* <Link className="view-full-case-study-btn-link" href="/">
                    <span className="view-full-case-study-btn">
                     VIEW FULL CASE STUDY
                    </span>
-                   </Link>
+                   </Link> */}
         
 
 
