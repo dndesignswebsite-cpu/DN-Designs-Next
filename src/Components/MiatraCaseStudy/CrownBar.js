@@ -31,8 +31,10 @@ export default function CrownBar({ brand = 'DN Designs', first = 'Miatra' }) {
 
   return (
     <div className="crown" aria-hidden="true">
+      <div className='container d-flex justify-content-between'>
       <b>{brand}</b>
       <span>{label}</span>
+      </div>
     </div>
   );
 }
