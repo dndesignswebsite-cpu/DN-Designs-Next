@@ -178,32 +178,32 @@ const Page = async() => {
         question:
           "What does a coffee branding agency do?",
         answer:
-          "A coffee branding agency helps turn your coffee business into a recognisable brand. We bring together brand strategy, naming, logo design, storytelling and visual identity to create a brand that stands out, connects with the right audience and stays memorable.",
+          (<>A coffee branding agency helps turn your coffee business into a recognisable brand. We bring together <Link className="inter-linking-link" href="/brand-strategy">brand strategy</Link>, naming, logo design, storytelling and visual identity to create a brand that stands out, connects with the right audience and stays memorable.</>),
       },
       {
         question:
           "What does coffee packaging design include?",
         answer:
-          "Coffee packaging design covers everything that goes on your pack: visual identity, label layout, product information hierarchy, and artwork adapted to your pack format, whether pouch, can, jar or sachet. It also includes range design for multiple SKUs and regulatory labelling built into the design, so the pack is ready for print.",
+          (<>Coffee packaging design covers everything that goes on your pack: <Link href="/brand-identity-design-services" className="inter-linking-link">visual identity</Link>, label layout, product information hierarchy, and artwork adapted to your pack format, whether pouch, can, jar or sachet. It also includes range design for multiple SKUs and regulatory labelling built into the design, so the pack is ready for print.</>),
       },
       {
         question: "Can DN Designs help launch a new coffee brand?",
         answer:
-          "Yes. We help build coffee brands from scratch, covering brand strategy, identity and packaging, plus the website, social media creatives and go-to-market plan that help you reach your first customers. ",
+          (<>Yes. We help <Link href="/startup-branding-agency" className="inter-linking-link">build coffee brands from scratch</Link>, covering brand strategy, identity and packaging, plus the website, social media creatives and go-to-market plan that help you reach your first customers. </>),
       },
   
       {
         question:
           "Can you redesign an existing coffee brand?",
         answer:
-          "Yes. We can redesign your brand identity and packaging to create a more distinctive, cohesive presence while retaining the familiarity your existing customers recognise and trust.",
+          (<>Yes. We can <Link className="inter-linking-link" href="/rebranding">redesign your brand identity</Link> and packaging to create a more distinctive, cohesive presence while retaining the familiarity your existing customers recognise and trust.</>),
       },
   
       {
         question:
           "Do you design packaging for different coffee products?",
         answer:
-          "Yes. As a coffee packaging design company, we craft packaging for speciality coffee, ground coffee, ready-to-drink brews and premixes, across formats such as pouches, cans, jars and sachets, with each pack designed around its product, audience and price point. ",
+          (<>Yes. As a <Link href="/packaging-design" className="inter-linking-link">coffee packaging design company</Link>, we craft packaging for speciality coffee, ground coffee, ready-to-drink brews and premixes, across formats such as pouches, cans, jars and sachets, with each pack designed around its product, audience and price point. </>),
       },
 
       {
@@ -231,12 +231,12 @@ const Page = async() => {
         question:
           "Can you help with coffee branding for international markets?",
         answer:
-          (<>Yes. Whether you're a brand in India selling abroad or an international brand building a presence, we shape the positioning, identity and packaging to suit your target market and the way you sell. </>)
+          (<>Yes. Whether you're a brand in India selling abroad or an international brand building a presence, we shape the <Link href="/brand-positioning" className='inter-linking-link'>positioning</Link>, identity and packaging to suit your target market and the way you sell. </>)
       },
       {
         question: "How long does a coffee branding project take?",
         answer:
-          "Timelines depend on your project scope, the number of products and your design requirements. We agree on a schedule with you before we start. As a rough guide, a full coffee branding project usually takes about 8 to 14 weeks. ",
+          (<>Timelines depend on your project scope, the number of products and your design requirements. We agree on a schedule with you before we start. As a rough guide, a full <Link className="inter-linking-link" href="/case-studies/1am">coffee branding project</Link> usually takes about 8 to 14 weeks. </>),
       },
       {
         question:

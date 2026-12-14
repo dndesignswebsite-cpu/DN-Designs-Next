@@ -473,6 +473,10 @@ color: #C8C8C8;
 
 /* img col css */
 
+.your-brand-beyond-bag-section-row{
+    margin: 0;
+}
+
 .your-brand-beyond-bag-section-row-col-img-row-col{
     position: relative;
     cursor: pointer;
@@ -648,5 +652,11 @@ list-style: square;
         .your-brand-beyond-bag-section-row-col-head {
             font-size: 30px;
         }
+}
+
+
+.inter-linking-link{
+  color: #DC2211;
+  text-decoration: none;
 }
 
