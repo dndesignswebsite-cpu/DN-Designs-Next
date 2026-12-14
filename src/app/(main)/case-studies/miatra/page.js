@@ -148,7 +148,7 @@ export default async function Page() {
         </section>
         <div className="wide mrule" aria-hidden="true" />
         <section className="full" data-ch="Mithila">
-          <img src="https://dndesigns.co.in/uploads/pages/miatra-case-studyhero.jpg" alt="Miatra roasted makhana Peri Peri can on a sunlit mud ledge in front of a Madhubani lotus and fish wall painting in Mithila" loading="lazy" />
+          <img src="https://dndesigns.co.in/uploads/pages/miatra-case-studyhero.jpg" alt="Miatra roasted makhana Peri Peri can on a sunlit mud ledge in front of a Madhubani lotus and fish wall painting in Mithila" loading="lazy" className="madhubani-lotus-and-fish-img"/>
         </section>
         <section className="chap" data-ch="Origin story">
           <div className="col">
@@ -776,7 +776,7 @@ export default async function Page() {
         </section>
         <section className="kh" data-ch="Kheer Mix">
           <div className="khhero">
-            <img src="https://dndesigns.co.in/uploads/pages/kheer.jpg" alt="Makhana kheer with saffron, pistachio and almond in a brass bowl, steaming, beside a lotus leaf and a spoon of saffron" />
+            <img src="https://dndesigns.co.in/uploads/pages/kheer.jpg" alt="Makhana kheer with saffron, pistachio and almond in a brass bowl, steaming, beside a lotus leaf and a spoon of saffron" className="madhubani-lotus-and-fish-img" />
           </div>
           <div className="col khin">
             <h2 className="hd">
@@ -794,7 +794,7 @@ export default async function Page() {
             </p>
           </div>
           <div className="wide fig duo khduo">
-            <img className="ph" src="https://dndesigns.co.in/uploads/pages/miatra-case-studyspoon.jpg" alt="Spoon lifting thick saffron makhana kheer with pistachio, a ribbon of kheer dripping back into a brass bowl" loading="lazy" />
+            <img className="ph" src="https://dndesigns.co.in/uploads/pages/miatra-case-studyspoon.jpg" alt="Spoon lifting thick saffron makhana kheer with pistachio, a ribbon of kheer dripping back into a brass bowl" loading="lazy"/>
             <img className="ph lo" src="https://dndesigns.co.in/uploads/pages/coconut.jpg" alt="Coconut makhana kheer with toasted coconut flakes in a brass bowl on a banana leaf, beside a cracked coconut" loading="lazy" />
           </div>
           <div className="col khin">

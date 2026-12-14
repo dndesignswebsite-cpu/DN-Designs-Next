@@ -47,6 +47,16 @@
 }
 
 
+@media(max-width:1400px){
+    .bringing-every-brand-detail-tabs-btn{
+        font-size: 16px;
+    }
+    .bringing-every-brand-detail-tabs {
+    padding: 0px 0;
+}
+}
+
+
 /* Mobile */
 @media (max-width: 767px) {
 

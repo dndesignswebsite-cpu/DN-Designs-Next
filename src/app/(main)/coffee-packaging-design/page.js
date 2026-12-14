@@ -19,6 +19,7 @@ import BookDirectCallCTA from '@/Components/BookDirectCallCTA/BookDirectCallCTA'
 import Faqs from '@/Components/Faqs/Faqs';
 import Form from '@/Components/Form/Form';
 import BrandAuditSwipperHome from '@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome';
+import CTAMarqueSwipper from '@/Components/CTAMarqueSwipper/CTAMarqueSwipper';
 
 
 
@@ -373,7 +374,7 @@ const Page = async() => {
             <div className="col col-12 col-sm-12 col-md-12 col-lg-6 mt-4">
               <div className='the-craft-building-section-col'>
                 <img src="https://dndesigns.co.in/uploads/pages/Coffee-The-Craft-of-Building-Distinctive-Coffee-Brands.webp" className="the-craft-building-section-col-img img-fluid"
-                ></img>
+                alt="Creative branding and visual identity for distinctive coffee brands"></img>
               </div>
             </div>
 
@@ -391,7 +392,7 @@ const Page = async() => {
             <div className="col col-12 col-sm-12 col-md-12 col-lg-6 mt-4 order-2 order-md-1">
               <div className='the-craft-building-section-col'>
                 <img src="https://dndesigns.co.in/uploads/pages/Coffee-Packaging-That-Gives-Every-Blend-Its-Identity.webp" className="the-craft-building-section-col-img img-fluid"
-                ></img>
+                alt="Coffee packaging design for distinctive blends and product ranges"></img>
               </div>
             </div>
             <div className='col-12 col-sm-12 col-md-12 col-lg-6 mt-4 order-1 order-md-2'>
@@ -483,7 +484,7 @@ const Page = async() => {
 
             <div className='col-12 col-sm-12 col-md-12 col-lg-6 mt-4'>
               <div className='bringing-every-brand-detail-together-section-col'>
-                <img src="https://dndesigns.co.in/uploads/pages/Coffee-Brand-Guidelines-Bringing-Every-Detail-Together.webp" className='bringing-every-brand-detail-together-section-col-img img-fluid'></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Coffee-Brand-Guidelines-Bringing-Every-Detail-Together.webp" className='bringing-every-brand-detail-together-section-col-img img-fluid' alt="Coffee brand guidelines covering visual identity and brand elements"></img>
               </div>
             </div>
 
@@ -515,7 +516,7 @@ const Page = async() => {
 
                   <div className='col-4'>
                     <div className="your-brand-beyond-bag-section-row-col-img-row-col">
-                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Cups-and-Sleeves.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Cups-and-Sleeves.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img" alt="Branded coffee cups and cup sleeves design"></img>
                       <div className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay">
                         <p className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay-para">Cups & sleeves</p>
                       </div>
@@ -525,7 +526,7 @@ const Page = async() => {
 
                   <div className='col-4'>
                     <div className="your-brand-beyond-bag-section-row-col-img-row-col">
-                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Menus-and-Brew-Cards.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Menus-and-Brew-Cards.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img" alt="Coffee shop menu and brew card design"></img>
                       <div className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay">
                         <p className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay-para">Menus & brew cards</p>
                       </div>
@@ -535,7 +536,7 @@ const Page = async() => {
 
                   <div className='col-4'>
                     <div className="your-brand-beyond-bag-section-row-col-img-row-col">
-                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Stationery.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Stationery.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img" alt="Branded stationery design for coffee businesses"></img>
                       <div className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay">
                         <p className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay-para">Stationery</p>
                       </div>
@@ -548,7 +549,7 @@ const Page = async() => {
 
                   <div className='col-4'>
                     <div className="your-brand-beyond-bag-section-row-col-img-row-col">
-                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Merchandise.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Merchandise.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img" alt="Branded merchandise design for coffee brands"></img>
                       <div className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay">
                         <p className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay-para">Merchandise</p>
                       </div>
@@ -558,7 +559,7 @@ const Page = async() => {
 
                   <div className='col-4'>
                     <div className="your-brand-beyond-bag-section-row-col-img-row-col">
-                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Store-Signage.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Store-Signage.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img" alt="Coffee shop branding and store signage design"></img>
                       <div className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay">
                         <p className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay-para">Store signage</p>
                       </div>
@@ -568,7 +569,7 @@ const Page = async() => {
 
                   <div className='col-4'>
                     <div className="your-brand-beyond-bag-section-row-col-img-row-col">
-                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-In-Store-Communication.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-In-Store-Communication.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img" alt="In-store brand communication design for coffee shops"></img>
                       <div className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay">
                         <p className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay-para">In-store communication</p>
                       </div>
@@ -608,7 +609,7 @@ const Page = async() => {
 
                   <div className='col-4'>
                     <div className="your-brand-beyond-bag-section-row-col-img-row-col">
-                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Launch-Posts.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Launch-Posts.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img" alt="Social media launch posts for coffee brands"></img>
                       <div className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay">
                         <p className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay-para">Launch posts</p>
                       </div>
@@ -618,7 +619,7 @@ const Page = async() => {
 
                   <div className='col-4'>
                     <div className="your-brand-beyond-bag-section-row-col-img-row-col">
-                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Product-Creatives.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Product-Creatives.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img" alt="Coffee product promotional creatives for social media"></img>
                       <div className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay">
                         <p className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay-para">Product creatives</p>
                       </div>
@@ -628,7 +629,7 @@ const Page = async() => {
 
                   <div className='col-4'>
                     <div className="your-brand-beyond-bag-section-row-col-img-row-col">
-                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Brewing-Guide-Carousels.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Brewing-Guide-Carousels.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img" alt="Coffee brewing guide carousel designs"></img>
                       <div className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay">
                         <p className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay-para">Brewing guide carousels</p>
                       </div>
@@ -641,7 +642,7 @@ const Page = async() => {
 
                   <div className='col-4'>
                     <div className="your-brand-beyond-bag-section-row-col-img-row-col">
-                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Reel-Covers.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Reel-Covers.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img" alt="Social media reel cover designs for coffee brands"></img>
                       <div className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay">
                         <p className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay-para">Reel covers</p>
                       </div>
@@ -651,7 +652,7 @@ const Page = async() => {
 
                   <div className='col-4'>
                     <div className="your-brand-beyond-bag-section-row-col-img-row-col">
-                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Website-Banners.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Website-Banners.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img" alt="Website banner designs for coffee brands"></img>
                       <div className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay">
                         <p className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay-para">Website banners</p>
                       </div>
@@ -661,7 +662,7 @@ const Page = async() => {
 
                   <div className='col-4'>
                     <div className="your-brand-beyond-bag-section-row-col-img-row-col">
-                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Product-Page-and-Marketplace-Visuals.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/Coffee-Product-Page-and-Marketplace-Visuals.webp" className="img-fluid your-brand-beyond-bag-section-row-col-img-row-col-img" alt="Coffee product page and marketplace design visuals"></img>
                       <div className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay">
                         <p className="your-brand-beyond-bag-section-row-col-img-row-col-img-overlay-para">Product page & marketplace visuals </p>
                       </div>
@@ -683,8 +684,8 @@ const Page = async() => {
 
           <div className="row">
             <div className="col-12 col-sm-12 col-md-12 col-lg-6 mt-4">
-              <div className="designing-for-every-market-section-col">
-                <img src="https://dndesigns.co.in/uploads/pages/Coffee-Designing-For-Every-Market.webp" className="designing-for-every-market-section-col-img img-fluid"></img>
+              <div className="designing-for-every-market-section-col designing-for-every-market-section-col-img-div">
+                <img src="https://dndesigns.co.in/uploads/pages/Coffee-Designing-For-Every-Market.webp" className="designing-for-every-market-section-col-img img-fluid" alt="Coffee branding and packaging design for different markets"></img>
               </div>
             </div>
 
@@ -740,7 +741,7 @@ const Page = async() => {
               </div>
 
               <div className="col-12 col-sm-12 col-md-12 col-lg-6 mt-4 order-1 order-lg-2">
-                <img src="https://dndesigns.co.in/uploads/pages/Coffee-Why-DN-Designs.webp" className="img-fluid"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Coffee-Why-DN-Designs.webp" className="img-fluid" alt="DN Designs approach to coffee branding and packaging"></img>
               </div> 
           </div>
         </div>
@@ -749,8 +750,12 @@ const Page = async() => {
 
       {/* book a direct call */}
       <BookDirectCallCTA/>
-
+       
+       <div className="brand-audit-swipper-play-book-top">
       <BrandAuditSwipperHome/>
+      </div>
+
+      <CTAMarqueSwipper/>
 
         {/* faqs */}
       
