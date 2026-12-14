@@ -58,22 +58,22 @@ const GreatCoffeeDeservesSection = () => {
 
                     {activeSubTab === "a" && 
                     <ul className="sub-tab-list">
-                        <li className="sub-tab-list-item">The Brand: 1 AM is a cold coffee brand for people whose best work begins when the world goes quiet. Coffee is the medium, but the real product is momentum.</li>
+                        <li className="sub-tab-list-item"><b>The Brand:</b> 1 AM is a cold coffee brand for people whose best work begins when the world goes quiet. Coffee is the medium, but the real product is momentum.</li>
 
-                        <li className="sub-tab-list-item">The Idea: 1 AM isn't a time on the clock; it's a state of mind. It speaks to founders, creators, gamers and coders who don't wait for inspiration; they chase it.</li>
+                        <li className="sub-tab-list-item"><b>The Idea:</b> 1 AM isn't a time on the clock; it's a state of mind. It speaks to founders, creators, gamers and coders who don't wait for inspiration; they chase it.</li>
 
-                        <li className="sub-tab-list-item">The Challenge: While other cold coffee brands stayed functional and familiar, 1 AM had to turn an hour into an identity, one that stands out on a crowded chiller shelf.</li>
+                        <li className="sub-tab-list-item"><b>The Challenge:</b> While other cold coffee brands stayed functional and familiar, 1 AM had to turn an hour into an identity, one that stands out on a crowded chiller shelf.</li>
                     </ul> 
                     }
 
                     {activeSubTab === "b" && 
                     <ul className="sub-tab-list">
 
-                        <li className="sub-tab-list-item">Logo: A clock-cue wordmark that reads like a timestamp and a statement. Radiating strokes add energy, suggesting a ticking clock, a spark of inspiration and a mind switched on.</li>
+                        <li className="sub-tab-list-item"><b>Logo:</b> A clock-cue wordmark that reads like a timestamp and a statement. Radiating strokes add energy, suggesting a ticking clock, a spark of inspiration and a mind switched on.</li>
 
-                        <li className="sub-tab-list-item">Visual Identity: Bold condensed typography, a handwritten "Coffee" accent and a high-impact colour palette, built to be loud, not messy. The same design language runs across the website, social and merchandise.</li>
+                        <li className="sub-tab-list-item"><b>Visual Identity:</b> Bold condensed typography, a handwritten "Coffee" accent and a high-impact colour palette, built to be loud, not messy. The same design language runs across the website, social and merchandise.</li>
 
-                        <li className="sub-tab-list-item">Packaging: We didn't design a can; we designed a mini billboard. Five SKUs follow one system, with the flavour name dominant and one distinct colour per variant. Minimal design, maximum shelf presence.</li> 
+                        <li className="sub-tab-list-item"><b>Packaging:</b> We didn't design a can; we designed a mini billboard. Five SKUs follow one system, with the flavour name dominant and one distinct colour per variant. Minimal design, maximum shelf presence.</li> 
                     </ul> 
                     }
 
@@ -119,22 +119,22 @@ const GreatCoffeeDeservesSection = () => {
 
                     {activeSubTab === "a" && 
                     <ul className="sub-tab-list">
-                        <li className="sub-tab-list-item">The Brand: Been Green is a functional green coffee brand for people who want their daily cup to do more than wake them up. It turns a familiar habit into a healthier choice, one cup at a time. </li>
+                        <li className="sub-tab-list-item"><b>The Brand:</b> Been Green is a functional green coffee brand for people who want their daily cup to do more than wake them up. It turns a familiar habit into a healthier choice, one cup at a time. </li>
 
-                        <li className="sub-tab-list-item">The Challenge: Been Green needed an identity that could carry more than one product. It had to feel premium to urban, health-conscious adults, stay affordable for Indian homes, and stretch easily across the future healthy range. </li>
+                        <li className="sub-tab-list-item"><b>The Challenge:</b> Been Green needed an identity that could carry more than one product. It had to feel premium to urban, health-conscious adults, stay affordable for Indian homes, and stretch easily across the future healthy range. </li>
 
-                        <li className="sub-tab-list-item">The Idea: For Been Green, green is a mindset, not just a colour or an ingredient. The brand stands for choosing better without making a fuss about it, and the name carries that promise into everything it does. </li>
+                        <li className="sub-tab-list-item"><b>The Idea:</b> For Been Green, green is a mindset, not just a colour or an ingredient. The brand stands for choosing better without making a fuss about it, and the name carries that promise into everything it does. </li>
                     </ul> 
                     }
 
                     {activeSubTab === "b" && 
                     <ul className="sub-tab-list">
 
-                        <li className="sub-tab-list-item">Logo: A stacked serif wordmark paired with a steaming cup with plant stems running through it, plus leaves tucked into the "G" and the "N". It's premium and understated, and it ties coffee to nature at a glance. </li>
+                        <li className="sub-tab-list-item"><b>Logo:</b> A stacked serif wordmark paired with a steaming cup with plant stems running through it, plus leaves tucked into the "G" and the "N". It's premium and understated, and it ties coffee to nature at a glance. </li>
 
-                        <li className="sub-tab-list-item">Visual Identity: Earthy colours, hand-drawn plantation hills and an illustrated coffee picker give the brand a premium yet approachable feel. That warmth runs through the website and all brand collateral. </li>
+                        <li className="sub-tab-list-item"><b>Visual Identity:</b> Earthy colours, hand-drawn plantation hills and an illustrated coffee picker give the brand a premium yet approachable feel. That warmth runs through the website and all brand collateral. </li>
 
-                        <li className="sub-tab-list-item">Packaging: Made for everyday Indian homes, the packaging pairs single-serve sachets with a compact carton, so it's easy to use and kind on the pocket. Three SKUs follow one system, each with its own colour and a benefit grid on the front that reads at a glance. </li> 
+                        <li className="sub-tab-list-item"><b>Packaging:</b> Made for everyday Indian homes, the packaging pairs single-serve sachets with a compact carton, so it's easy to use and kind on the pocket. Three SKUs follow one system, each with its own colour and a benefit grid on the front that reads at a glance. </li> 
                     </ul> 
                     }
 
