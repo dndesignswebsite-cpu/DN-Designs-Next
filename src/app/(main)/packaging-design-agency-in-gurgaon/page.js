@@ -186,7 +186,7 @@ export async function generateMetadata() {
     description: "Packaging that wins attention on crowded, fast-moving shelves.",
     image:
       "https://dndesigns.co.in/uploads/pages/packging-gurgoan-1-FMCG.webp",
-    alt: "Brand strategy for businesses in Calicut",
+    alt: "FMCG product packaging design for brands in Gurgaon",
     theme: "dark",
   },
 
@@ -200,7 +200,7 @@ export async function generateMetadata() {
     description: "Visuals that show flavour, freshness and appetite appeal.",
     image:
       "https://dndesigns.co.in/uploads/pages/packging-gurgoan-2-Food-and-Beverage.webp",
-    alt: "Brand positioning strategy for Calicut businesses",
+    alt: "Food and beverage packaging design for Gurgaon brands",
     theme: "light",
   },
 
@@ -214,7 +214,7 @@ export async function generateMetadata() {
     description: "Clear product communication that builds trust.",
     image:
       "https://dndesigns.co.in/uploads/pages/packging-gurgoan-3-Health-and-Wellness.webp",
-    alt: "Brand naming and messaging strategy for Calicut businesses",
+    alt: "Health and wellness product packaging design",
     theme: "dark",
   },
 
@@ -228,7 +228,7 @@ export async function generateMetadata() {
     description: "A refined look, texture and finish that signal quality.",
     image:
       "https://dndesigns.co.in/uploads/pages/packging-gurgoan-4-Skincare-Cosmetic-and-Beauty.webp",
-    alt: "Brand identity design for Calicut businesses",
+    alt: "Skincare, cosmetic and beauty packaging design",
     theme: "light",
   },
 
@@ -242,7 +242,7 @@ export async function generateMetadata() {
     description: "A premium, gift-worthy first impression.",
     image:
       "https://dndesigns.co.in/uploads/pages/packging-gurgoan-5-Jewellery.webp",
-    alt: "Packaging design for Calicut brands",
+    alt: "Jewellery packaging design for premium brands",
     theme: "dark",
   },
 
@@ -252,7 +252,7 @@ export async function generateMetadata() {
     description: "Styling that reflects the brand's personality.",
     image:
       "https://dndesigns.co.in/uploads/pages/packging-gurgoan-6-Fashion-Lifestyle-and-Clothing.webp",
-    alt: "Go-to-market strategy for Calicut businesses",
+    alt: "Fashion, lifestyle and clothing packaging design",
     theme: "light",
   },
 
@@ -262,7 +262,7 @@ export async function generateMetadata() {
     description: "A clear hierarchy that presents features and product information.",
     image:
       "https://dndesigns.co.in/uploads/pages/packging-gurgoan-7-Electronics-and-Consumer-Durables.webp",
-    alt: "Brand and product photography for Calicut businesses",
+    alt: "Electronics and consumer durables packaging design",
     theme: "dark",
   },
 
@@ -628,7 +628,7 @@ export async function generateMetadata() {
 
                 <div className='col-12 col-sm-12 col-md-12 col-lg-6 mt-4'>
                     <div className='why-you-should-work-section-col'>
-                        <img src="https://dndesigns.co.in/uploads/pages/Gurgaons-Expanding-Commercial-Landscape.webp" className='why-you-should-work-section-img img-fluid' alt="Creative packaging design solutions for brands by DN Designs in Noida"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/Gurgaons-Expanding-Commercial-Landscape.webp" className='why-you-should-work-section-img img-fluid' alt="Gurgaon’s expanding commercial landscape and business environment"></img>
                     </div>
                 </div>
 
@@ -677,7 +677,7 @@ export async function generateMetadata() {
           <div className='row how-we-approach-section-row g-0'>
             <div className='col-12 col-sm-12 col-md-12 col-lg-6'>
               <div className='how-we-approach-section-col'>
-                <img src="https://dndesigns.co.in/uploads/pages/Key-Considerations-in-Packaging-Design.webp" className='img-fluid' alt="DN Designs strategic approach to product packaging design"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Key-Considerations-in-Packaging-Design.webp" className='img-fluid' alt="Key considerations for effective product packaging design"></img>
               </div>
             </div>
 
@@ -732,7 +732,7 @@ export async function generateMetadata() {
 
             <div className='col-12 col-sm-12 col-md-12 col-lg-6 order-1 order-lg-2'>
               <div className='how-we-approach-section-col'>
-                <img src="https://dndesigns.co.in/uploads/pages/How-We-Take-a-Packaging-Project-Forward.webp" className='img-fluid' alt="DN Designs strategic approach to product packaging design"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/How-We-Take-a-Packaging-Project-Forward.webp" className='img-fluid' alt="Packaging design process from concept to final execution"></img>
               </div>
             </div>
 
@@ -757,7 +757,7 @@ export async function generateMetadata() {
 
             <div className='col-12 cl-sm-12 col-md-12 col-lg-6'>
               <div className='packaging-design-india-consumers-section-col'>
-                   <img src="https://dndesigns.co.in/uploads/pages/Packaging-Design-for-Shelf-Screen-and-Events.webp" className='packaging-design-india-consumers-section-col-img img-fluid' alt="Indian product packaging design and brand identity portfolio"></img>
+                   <img src="https://dndesigns.co.in/uploads/pages/Packaging-Design-for-Shelf-Screen-and-Events.webp" className='packaging-design-india-consumers-section-col-img img-fluid' alt="Packaging design for retail shelves, digital platforms and events"></img>
               </div>
             </div>
 
@@ -800,7 +800,7 @@ export async function generateMetadata() {
 
             <div className='col-12 col-sm-12 col-md-12 col-lg-6'>
               <div className='image-col'>
-                <img src="https://dndesigns.co.in/uploads/pages/Building-a-Consistent-Brand-Identity-Through-Packaging.webp" className='img-fluid' alt="Packaging design projects and creative product branding by DN Designs"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Building-a-Consistent-Brand-Identity-Through-Packaging.webp" className='img-fluid' alt="Building a consistent brand identity through packaging design"></img>
               </div>
             </div>
 
@@ -815,7 +815,7 @@ export async function generateMetadata() {
           <div className='row'>
             <div className='col-12 col-sm-12 col-md-12 col-lg-6 order-2 order-lg-1'>
               <div className='image-col'>
-                <img src="https://dndesigns.co.in/uploads/pages/Designing-Packaging-for-Indian-and-International-Markets.webp" className='img-fluid' alt="Packaging design projects and creative product branding by DN Designs"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Designing-Packaging-for-Indian-and-International-Markets.webp" className='img-fluid' alt="Packaging design for Indian and international markets"></img>
               </div>
             </div>
 
@@ -861,7 +861,7 @@ export async function generateMetadata() {
                    <div className='row'>
                   <div className='col-12 col-sm-12 col-md-12 col-lg-5 mt-4'>
                     <div className='your-packaging-design-noida-section-img-col'>
-                    <img src="https://dndesigns.co.in/uploads/pages/What-Makes-DN-Designs-the-Right-Packaging-Design-Partner.webp" className='your-packaging-design-noida-section-img img-fluid' alt="Creative packaging design collaboration between DN Designs and brands"></img>
+                    <img src="https://dndesigns.co.in/uploads/pages/What-Makes-DN-Designs-the-Right-Packaging-Design-Partner.webp" className='your-packaging-design-noida-section-img img-fluid' alt="DN Designs team collaborating on strategic packaging design"></img>
                     </div>
                   </div>
 
@@ -871,7 +871,7 @@ export async function generateMetadata() {
                       <p className='your-packaging-design-noida-section-content-col'>Finding the right packaging design company in Gurugram means working with a team that understands both the creative and practical sides of packaging. <Link href="/" className='inter-linking-link'>DN Designs</Link> brings 8+ years of experience across food and beverage, FMCG, healthcare, beauty and lifestyle, with expert designers who put strategy before visuals, so every pack has a clear idea behind it.</p>
                       <p className='your-packaging-design-noida-section-content-col'>We work collaboratively and offer unlimited revisions until the design feels right. We take a considered approach to texture, finish and feel, so premium and distinctive packs leave the right tactile impression. Whether you're launching a new product or updating an existing range, you get a dedicated partner from first concept to final artwork.</p>
                       </div>
-                      <img src="https://dndesigns.co.in/uploads/pages/What-Makes-DN-Designs-the-Right-Packaging-Design-Partner-Banner.webp" className='your-packaging-design-noida-section-content-col-img img-fluid' alt="DN Designs partnering with businesses for strategic packaging design"></img>
+                      <img src="https://dndesigns.co.in/uploads/pages/What-Makes-DN-Designs-the-Right-Packaging-Design-Partner-Banner.webp" className='your-packaging-design-noida-section-content-col-img img-fluid' alt="DN Designs packaging design solutions for growing businesses"></img>
                     </div>
                   </div>
                 </div>

@@ -75,6 +75,7 @@ const BringingEveryBrandDetailTabs = () => {
 
                 </div>
 
+
             </div>
         </div>
     );

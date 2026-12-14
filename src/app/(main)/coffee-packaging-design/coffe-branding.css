@@ -440,6 +440,12 @@ color: #C8C8C8;
     font-weight: 400;
 }
 
+@media(max-width:1399.68px){
+    .bringing-every-brand-detail-together-section-col-head{
+        font-size: 40px;
+    }
+}
+
 @media(max-width:767px){
     .bringing-every-brand-detail-together-section-col-head{
     font-family: var(--font-helvetica);
@@ -570,6 +576,13 @@ color: #C8C8C8;
     background: #202020;
     margin: 60px 0;
 }
+
+.designing-for-every-market-section-col-img-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
 .designing-for-every-market-section-col-head{
     color: #F5F5F5;
     font-family: var(--font-helvetica);
@@ -620,7 +633,16 @@ list-style: square;
 }
 
 
+
+.brand-audit-swipper-play-book-top{
+    margin-top: 20px;
+}
+
 @media(max-width:767px){
+    
+.brand-audit-swipper-play-book-top{
+    margin-top: 0px;
+}
     .designing-for-every-market-section-col-head{
         font-size: 30px;
     }
@@ -659,4 +681,5 @@ list-style: square;
   color: #DC2211;
   text-decoration: none;
 }
+
 

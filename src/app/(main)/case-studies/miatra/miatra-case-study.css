@@ -319,3 +319,10 @@ html:has(.mt){scroll-padding-top:72px}
 .inter-linking-link{
   color: #DC2211 !important;
 }
+
+@media(max-width:767px){
+  .madhubani-lotus-and-fish-img{
+    /* width: 100%; */
+    aspect-ratio:auto !important;
+  }
+}

@@ -40,7 +40,7 @@ const GreatCoffeeDeservesSection = () => {
          <div className="row great-coffee-deserves-section-tab-row">
             <div className="col-12 col-sm-12 col-md-12 col-lg-7 mt-4">
                 <div className="great-coffee-deserves-section-tab-col">
-                <img src="https://dndesigns.co.in/uploads/pages/Coffee-Selected-Work-1AM.webp" className="img-fluid"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Coffee-Selected-Work-1AM.webp" className="img-fluid" alt="	1AM coffee brand identity and packaging design"></img>
                 </div>
             </div>
 
@@ -101,7 +101,7 @@ const GreatCoffeeDeservesSection = () => {
          <div className="row great-coffee-deserves-section-tab-row">
             <div className="col-12 col-sm-12 col-md-12 col-lg-7 mt-4">
                 <div className="great-coffee-deserves-section-tab-col">
-                <img src="https://dndesigns.co.in/uploads/pages/Coffee-Selected-Work-Been-Green.webp" className="img-fluid"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Coffee-Selected-Work-Been-Green.webp" className="img-fluid" alt="Been Green coffee brand identity and packaging design"></img>
                 </div>
             </div>
 
