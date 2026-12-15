@@ -46,6 +46,13 @@
   color: white;
 }
 
+@media(max-width:1399.67px){
+  .hero button,
+.hero a{
+    padding: 12px 40px;
+  }
+}
+
 @media (max-width: 992px) {
   .hero {
     /* flex-direction: column; */
