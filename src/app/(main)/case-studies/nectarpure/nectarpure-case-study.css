@@ -17,7 +17,7 @@ html:has(.nc){scroll-behavior:smooth}
 .nc .cv span{position:relative;z-index:1;opacity:calc(1 - var(--c,0)*2)}
 .nc .col{width:min(640px,100% - 48px);margin:0 auto}
 .nc .wide{width:min(1300px,100% - 48px);margin:0 auto}
-.nc .open{padding:clamp(120px,16vw,220px) 0 clamp(80px,10vw,140px)}
+/* .nc .open{padding:clamp(120px,16vw,220px) 0 clamp(80px,10vw,140px)} */
 .nc .base{margin-top:36px;padding-top:14px;border-top:3px solid var(--ink);font:400 13px/1.6 Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#45484D;display:flex;flex-wrap:wrap;gap:4px 0}
 .nc .base span:not(:last-child)::after{content:"|";margin:0 12px;color:#B5B8BD}
 .nc .base a{color:inherit;text-decoration:none;border-bottom:1px solid #B5B8BD}
@@ -290,4 +290,33 @@ html:has(.nc){scroll-behavior:smooth}
 
 .inter-linikng-nectarpure{
     color: #DC2211;
+}
+
+
+  .youtube-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  position: relative;
+  overflow: hidden;
+  margin-left: 40px;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.youtube-video .nectarpure-case-study-hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  /* height: 100%; */
+  border: 0;
+}
+
+@media(max-width:767px){
+   .youtube-video {
+  width: 100%;
+  /* aspect-ratio: 16 / 9; */
+  position: relative;
+  overflow: hidden;
+  margin-left: 0px;
+}
 }

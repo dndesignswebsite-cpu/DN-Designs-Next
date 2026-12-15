@@ -196,11 +196,33 @@ const SHOOT_GROUPS = [
       {/* client: left rail (chapter name + progress) */}
       <ChapterRail />
 
-      <div className="page">
+      
 
         <main>
+
           {/* ---------- opening ---------- */}
-          <section className="open col" data-ch="Nectarpure">
+          <section className="open" data-ch="FILM">
+           <div class="youtube-video">
+  {/* <iframe
+    src="https://www.youtube.com/embed/s-PQhgPFPjE?autoplay=1&mute=1&controls=0&loop=1&playlist=s-PQhgPFPjE&modestbranding=1&rel=0&iv_load_policy=3"
+    title="Video"
+    frameborder="0"
+    allow="autoplay; encrypted-media; picture-in-picture"
+    allowfullscreen
+  ></iframe> */}
+  <video className="nectarpure-case-study-hero-video" autoPlay muted playsInline loop>
+    <source src="https://dndesigns.co.in/uploads/videos/nectarpure-new-case-study-hero-banner-video-new.mp4"></source>
+  </video>
+</div>
+          </section>
+
+
+          <div className="page">
+
+
+          
+          {/* ---------- opening ---------- */}
+          <section className="chap col" data-ch="Nectarpure">
             <h1 className="kick">Whey protein branding and packaging design</h1>
             <div>
               <div className="lk big"><b>NECTAR</b><i>PURE</i></div>
@@ -645,8 +667,10 @@ const SHOOT_GROUPS = [
               <a href="https://dndesigns.co.in/case-studies/1am">1 AM</a>
             </div>
           </section>
+          </div>
         </main>
-      </div>
+      
+
     </div>
   );
 }

@@ -74,6 +74,13 @@ const nextConfig = {
       },
 
 
+      
+      {
+        source: "/blog/packaging-design-agency-in-mumbai-to-get-a-wow-packaging",
+        destination: "/packaging-design-agency-in-mumbai",
+        permanent: true, // true = 301, false = 302
+      },
+
       {
         source: "/letssupp-case-study",
         destination: "/case-studies/letssupp",
