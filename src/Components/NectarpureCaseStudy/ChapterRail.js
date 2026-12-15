@@ -5,10 +5,10 @@ import { useEffect, useRef, useState } from 'react';
 // Fixed black rail on the left: chapter name + scroll progress.
 // It reads every element that has a data-ch="..." attribute on the page.
 export default function ChapterRail() {
-  const [label, setLabel] = useState('Nectarpure');
+  const [label, setLabel] = useState('FILM');
   const [swapping, setSwapping] = useState(false);
   const [progress, setProgress] = useState(0);
-  const last = useRef('Nectarpure');
+  const last = useRef('FILM');
   const timer = useRef(null);
   const railRef = useRef(null);
 
