@@ -13,6 +13,35 @@ import Script from "next/script";
 
 
 
+// fonts for bratt case study
+
+const barlow = localFont({
+   src: "../../public/fonts/barlow.woff2",
+  variable: "--font-barlow",
+  display: "swap",
+  preload: true,
+  adjustFontFallback: false,
+});
+
+const blare = localFont({
+   src: "../../public/fonts/blare.woff2",
+  variable: "--font-blare",
+  display: "swap",
+  preload: true,
+  adjustFontFallback: false,
+});
+
+const montserrat = localFont({
+   src: "../../public/fonts/montserrat.woff2",
+  variable: "--font-montserrat",
+  display: "swap",
+  preload: true,
+  adjustFontFallback: false,
+});
+
+
+
+
 const neutronicBold = localFont({
   // src: "../../public/fonts/Corbert-Medium.woff2",
   //  src: "../../public/fonts/HelveticaNowDisplayMedium.woff2",
@@ -113,7 +142,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${roboto.variable}  ${letsupfont.variable}  ${OutfitRegular.variable} ${OutfitLight.variable} ${helvetica.variable} ${neutronicBold.variable}`}
+      className={`${roboto.variable}  ${letsupfont.variable}  ${OutfitRegular.variable} ${OutfitLight.variable} ${helvetica.variable} ${neutronicBold.variable} ${montserrat.variable} ${blare.variable} ${barlow.variable}`}
     >
       <body suppressHydrationWarning>
         {/* =========================
