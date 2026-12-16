@@ -419,8 +419,8 @@ export default function PageForm({ initialData, isEditing }) {
                 onChange={handleChange}
                 className="admin-form-textarea"
                 rows="2"
-                placeholder="SEO description (max 160 chars)"
-                maxLength="160"
+                placeholder="SEO description (max 180 chars)"
+                maxLength="180"
               />
             </div>
 
