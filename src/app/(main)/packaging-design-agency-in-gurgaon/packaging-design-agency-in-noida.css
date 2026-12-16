@@ -286,6 +286,13 @@ font-family: var(--font-helvetica);
   padding: 60px 0;
 }
 
+.packaging-design-across-section-col{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  height: 100%;
+}
+
 .packaging-design-across-section-col-points-div{
   display: flex;
   flex-wrap: wrap;
