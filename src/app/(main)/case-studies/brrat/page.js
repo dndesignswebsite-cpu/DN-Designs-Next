@@ -137,10 +137,10 @@ export default async function Page() {
 
       <HeroBanner />
 
-      {/* <div className="wrap pt">
-        <video autoPlay muted loop playsInline src="https://dndesigns.co.in/uploads/videos/brrat-case-study-3d-video.mp4" className="img-fluid">
+      <div className="wrap pt">
+        <video autoPlay muted loop playsInline src="https://dndesigns.co.in/uploads/videos/brrat-case-study-3d-video.mp4" className="img-fluid brrat-case-study-3d-video-class">
 </video>
-      </div> */}
+      </div>
 
       <section className="pad">
         <div className="wrap">

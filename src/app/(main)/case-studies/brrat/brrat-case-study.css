@@ -4,7 +4,9 @@
    If your main header is sticky/fixed, set --bar-top on .brrat to its height, e.g. .brrat{--bar-top:72px} */
 .brrat{--ink:#231f20;--asp:#171415;--bone:#ece8e1;--mut:#77706f;--line:#e7e3df;--soft:#f6f4f1;
 --blue:#73d2f0;--pink:#ee1f86;--yel:#fab70b;--vio:#6f40a3;--lime:#b5dc18;--red:#dc1c2c;
---w:1320px;--pad:clamp(20px,4vw,56px)}
+--w:1320px;
+--pad:clamp(20px,4vw,0px)
+}
 .brrat *{box-sizing:border-box;margin:0;padding:0}
 html:has(.brrat){scroll-behavior:smooth}
 .brrat{font-family:var(--font-montserrat),system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;line-height:1.6;overflow-x:clip}
@@ -336,3 +338,7 @@ html:has(.brrat){scroll-behavior:smooth}
 .brrat .brfaq-a>div{overflow:hidden;min-height:0}
 .brrat .brfaq-a p{margin:0;padding:0 0 22px;font-size:15px;color:#433d3e;max-width:78ch}
 @media(prefers-reduced-motion:reduce){.brrat .brfaq-a,.brrat .brfaq-ic::after{transition:none}}
+
+.brrat-case-study-3d-video-class{
+  width: 100%;
+}
