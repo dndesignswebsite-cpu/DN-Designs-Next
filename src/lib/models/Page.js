@@ -128,7 +128,7 @@ const pageSchema = new mongoose.Schema(
     metaDescription: {
       type: String,
       trim: true,
-      maxlength: [160, "Meta description cannot be more than 160 characters"],
+      maxlength: [180, "Meta description cannot be more than 160 characters"],
     },
 
     // Focus keywords for SEO
