@@ -353,7 +353,7 @@ const Page = async() => {
       </section>
 
 
-      {/* The Craft of Building Distinctive Coffee Brands  section 1*/}
+      {/* The  Craft of Building Distinctive Coffee Brands  section 1*/}
       <section className='the-craft-building-section'>
         <div className='container'>
           <div className="row">

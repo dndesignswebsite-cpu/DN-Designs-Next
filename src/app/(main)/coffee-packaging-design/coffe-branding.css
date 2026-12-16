@@ -186,6 +186,10 @@
     padding: 60px 0;
 }
 
+.the-craft-building-section-col{
+    padding: 10px;
+}
+
 .the-craft-building-section-col-head{
     font-family: var(--font-helvetica);
     font-size: 50px;
@@ -352,7 +356,7 @@ color: #C8C8C8;
     font-family: var(--font-helvetica);
     font-weight: 500;
     font-size: 16px;
-    color: rgba(245, 245, 245, 0.2);
+    color: rgba(245, 245, 245, 0.5);
 }
 
 .from-first-brew-final-row-col-head{
@@ -595,19 +599,20 @@ color: #C8C8C8;
     font-family: var(--font-helvetica);
     font-weight: 400;
     font-size: 18px;
+    padding-bottom: 10px;
 }
 
 .indian-coffe-brands-div{
     background: rgba(255, 255, 255, 0.06);
     padding: 15px;
-    margin: 15px 0;
+    margin: 20px 0;
 }
 
 
 .indian-coffe-brands-div-head{
     color: #F5F5F5;
     font-family: var(--font-helvetica);
-    font-size: 28px;
+    font-size: 25px;
     font-weight: 500;
 }
 
@@ -621,6 +626,13 @@ color: #C8C8C8;
 
 .why-dn-designs-row{
     margin-top: 40px;
+}
+
+.why-dn-designs-row-col{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
 }
 
 .why-dn-designs-row-col-list{
