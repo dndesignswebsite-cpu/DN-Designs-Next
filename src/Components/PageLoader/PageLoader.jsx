@@ -123,7 +123,7 @@ export default function PageLoader({ children }) {
 
     const exitTimer = setTimeout(() => {
       setExit(true);
-    }, 2400);
+    }, 2000);
 
 
     /*
@@ -138,7 +138,7 @@ export default function PageLoader({ children }) {
 
     const removeTimer = setTimeout(() => {
       setRemove(true);
-    }, 3800);
+    }, 2400);
 
 
     return () => {

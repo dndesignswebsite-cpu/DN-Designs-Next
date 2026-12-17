@@ -20,6 +20,7 @@ import Faqs from '@/Components/Faqs/Faqs';
 import Form from '@/Components/Form/Form';
 import BrandAuditSwipperHome from '@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome';
 import CTAMarqueSwipper from '@/Components/CTAMarqueSwipper/CTAMarqueSwipper';
+import SocialMediaPageHero from '@/Components/SocialMediaPageHero/SocialMediaPageHero';
 
 
 
@@ -115,7 +116,14 @@ const Page = async() => {
   let heroHead = "Coffee Branding & Packaging Design Agency";
   let heroParaDesc =
     "A crowded coffee aisle calls for a brand with character. We build that character into every detail, from the logo to the packaging, so your brand is unmistakable on the shelf. ";
-  let pageHeroimgurl = "https://dndesigns.co.in/uploads/pages/Coffee-Branding-and-Packaging-Design-Agency.webp";
+  let pageHeroimgurl = [
+    "https://dndesigns.co.in/uploads/pages/coffee-A-1AM-Classic-Cold.jpg",
+    "https://dndesigns.co.in/uploads/pages/coffee-C-Been-Green-Classic.jpg",
+    "https://dndesigns.co.in/uploads/pages/coffee-B-POURR-Original.jpg",
+    "https://dndesigns.co.in/uploads/pages/coffee-E-1AM-Range.jpg",
+     "https://dndesigns.co.in/uploads/pages/coffee-F-Been-Green-Range.jpg",
+    "https://dndesigns.co.in/uploads/pages/coffee-D-POURR-Range.jpg",
+  ]
 
 
     const accordionData = [
@@ -290,12 +298,19 @@ const Page = async() => {
 
 
       {/* fnb page hero */}
-      <IndustriesPageHero
+      {/* <IndustriesPageHero
         heroLabel={heroLabel}
         heroHead={heroHead}
         heroParaDesc={heroParaDesc}
         pageHeroimgurl={pageHeroimgurl}
-      />
+      /> */}
+
+      <SocialMediaPageHero heroLabel={heroLabel}
+              heroHead={heroHead}
+              heroParaDesc={heroParaDesc}
+              pageHeroimgurl={pageHeroimgurl} 
+              />
+    
 
 
       {/* Great  Coffee Deserves Great Branding and Packaging */}
