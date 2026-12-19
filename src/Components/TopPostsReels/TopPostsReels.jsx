@@ -17,70 +17,85 @@ import "./TopPostsReels.css";
 const instagramPosts = [
   {
     id: 1,
-    username: "doodh...",
+    username: "doodhsoda.in",
     profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
     audio: "Original audio",
-    profileLink: "https://www.instagram.com/",
-    instagramLink: "https://www.instagram.com/",
+    profileLink: "https://www.instagram.com/doodhsoda.in",
+    instagramLink: "https://www.instagram.com/doodhsoda.in/reels/",
     media: [
       {
         type: "video",
-        src: "https://dndesigns.co.in/uploads/videos/Can-2-1.mp4",
+        src: "https://dndesigns.co.in/uploads/videos/dodh-soda-social-media-bottle-opeig-video.mp4",
         poster: "/instagram/post-poster-1.jpg",
       },
     ],
   },
   {
     id: 2,
-    username: "brand_name",
+    username: "doodhsoda.in",
       profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
     audio: "Original audio",
-    profileLink: "https://www.instagram.com/",
-    instagramLink: "https://www.instagram.com/",
+     profileLink: "https://www.instagram.com/doodhsoda.in",
+    instagramLink: "https://www.instagram.com/doodhsoda.in/reels/",
     media: [
-      { type: "image", src: "https://dndesigns.co.in/uploads/pages/02_naming-and-messaging.webp" },
-      { type: "image", src: "https://dndesigns.co.in/uploads/pages/01_brand-positioning.webp" },
-      { type: "image", src: "https://dndesigns.co.in/uploads/pages/04_packaging-design.webp" },
+      { type: "image", src: "https://dndesigns.co.in/uploads/pages/doodh-soda-social-media-post-uno-banana.jpg" },
+      // { type: "image", src: "https://dndesigns.co.in/uploads/pages/01_brand-positioning.webp" },
+      // { type: "image", src: "https://dndesigns.co.in/uploads/pages/04_packaging-design.webp" },
     ],
   },
   {
     id: 3,
-    username: "another_brand",
+    username: "doodhsoda.in",
       profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
     audio: "Original audio",
-    profileLink: "https://www.instagram.com/",
-    instagramLink: "https://www.instagram.com/",
+     profileLink: "https://www.instagram.com/doodhsoda.in",
+    instagramLink: "https://www.instagram.com/doodhsoda.in/reels/",
     media: [
       {
         type: "video",
-        src: "/instagram/post-video-2.mp4",
+        src: "https://dndesigns.co.in/uploads/videos/doodh-soda-video-breakups-are-temporary.mp4",
         poster: "/instagram/post-poster-2.jpg",
       },
     ],
   },
   {
     id: 4,
-    username: "creative_brand",
+    username: "doodhsoda.in",
     profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
     audio: "Original audio",
-    profileLink: "https://www.instagram.com/",
-    instagramLink: "https://www.instagram.com/",
+     profileLink: "https://www.instagram.com/doodhsoda.in",
+    instagramLink: "https://www.instagram.com/doodhsoda.in/reels/",
     media: [
-      { type: "image", src: "/instagram/post-image-4.jpg" },
-      { type: "image", src: "/instagram/post-image-5.jpg" },
+      { type: "image", src: "https://dndesigns.co.in/uploads/pages/doodh-sooda-painting-on-wall.jpg" },
+      // { type: "image", src: "/instagram/post-image-5.jpg" },
     ],
   },
   {
     id: 5,
-    username: "brand_five",
+    username: "doodhsoda.in",
       profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
     audio: "Original audio",
-    profileLink: "https://www.instagram.com/",
-    instagramLink: "https://www.instagram.com/",
+    profileLink: "https://www.instagram.com/doodhsoda.in",
+    instagramLink: "https://www.instagram.com/doodhsoda.in/reels/",
     media: [
       {
         type: "video",
-        src: "/instagram/post-video-3.mp4",
+        src: "https://dndesigns.co.in/uploads/videos/doodh-soda-reel-videofresh-fizzzy-creamyy (2).mp4",
+      },
+    ],
+  },
+
+{
+    id: 6,
+    username: "doodhsoda.in",
+      profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
+    audio: "Original audio",
+    profileLink: "https://www.instagram.com/doodhsoda.in",
+    instagramLink: "https://www.instagram.com/doodhsoda.in/reels/",
+    media: [
+      {
+        type: "video",
+        src: "https://dndesigns.co.in/uploads/videos/same-bachcha-doodh-soda-changes-mind.mp4",
       },
     ],
   },
@@ -212,7 +227,7 @@ const TopPostsReels = () => {
 
                   <div className="instagram-profile-info">
                     <h4>{post.username}</h4>
-                    <span>{post.audio}</span>
+                    {/* <span>{post.audio}</span> */}
                   </div>
                 </div>
 
