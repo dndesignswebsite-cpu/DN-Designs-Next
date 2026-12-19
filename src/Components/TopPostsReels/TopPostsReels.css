@@ -1,0 +1,376 @@
+
+/* ======================================
+   MAIN SECTION
+====================================== */
+
+.top-posts-section {
+  width: 100%;
+  position: relative;
+  padding: 20px 0;
+  overflow: hidden;
+}
+
+.top-posts-swiper {
+  width: 100%;
+  padding: 0 2px 5px !important;
+}
+
+.top-posts-swiper .swiper-slide {
+  height: auto;
+  display: flex;
+}
+
+/* ======================================
+   INSTAGRAM CARD
+====================================== */
+
+.instagram-post-card {
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  border-radius: 5px;
+  overflow: hidden;
+  color: #262626;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ======================================
+   HEADER
+====================================== */
+
+.instagram-post-header {
+  width: 100%;
+  min-height: 68px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: #fff;
+}
+
+.instagram-profile {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.instagram-profile-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.instagram-profile-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.instagram-profile-info h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #171717;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.instagram-profile-info span {
+  font-size: 13px;
+  color: #777;
+  white-space: nowrap;
+}
+
+.instagram-profile-btn {
+  flex-shrink: 0;
+  background: #4c5de7;
+  color: #fff;
+  padding: 9px 13px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.instagram-profile-btn:hover {
+  background: #3949c9;
+  color: #fff;
+}
+
+/* ======================================
+   POST MEDIA
+====================================== */
+
+.instagram-post-media {
+  width: 100%;
+  position: relative;
+  background: #000;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+}
+
+.instagram-media-item {
+  width: 100%;
+  height: 100%;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.instagram-media-item img,
+.instagram-media-item video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #000;
+}
+
+/* ======================================
+   INNER MEDIA CAROUSEL
+   DEFAULT SWIPER PAGINATION
+====================================== */
+
+.top-posts-media-swiper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.top-posts-media-swiper .swiper-slide {
+  height: 100%;
+}
+
+/* ======================================
+   VIEW MORE INSTAGRAM
+====================================== */
+
+.instagram-more-link {
+  display: block;
+  width: 100%;
+  padding: 17px 14px;
+  color: #4c5de7;
+  background: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  border-top: 1px solid #dedede;
+  transition: color 0.2s ease;
+}
+
+.instagram-more-link:hover {
+  text-decoration: underline;
+  color: #3949c9;
+}
+
+/* ======================================
+   MAIN SLIDER PAGINATION
+====================================== */
+
+.top-posts-pagination {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  padding-top: 22px;
+}
+
+.top-posts-pagination-dot {
+  width: 9px;
+  height: 9px;
+  min-width: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 50px;
+  background: #202020;
+  opacity: 0.5;
+  cursor: pointer;
+
+  transition:
+    width 0.4s ease,
+    opacity 0.4s ease,
+    background 0.4s ease,
+    transform 0.4s ease;
+}
+
+.top-posts-pagination-dot:hover {
+  opacity: 0.8;
+}
+
+.top-posts-pagination-dot.active {
+  width: 26px;
+  background: #101010;
+  opacity: 1;
+  transform: scale(1.02);
+}
+
+/* ======================================
+   TABLET RESPONSIVE
+====================================== */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+  .top-posts-section {
+    padding: 15px 0;
+  }
+
+  .instagram-post-header {
+    padding: 10px;
+    min-height: 62px;
+  }
+
+  .instagram-profile-image {
+    width: 36px;
+    height: 36px;
+  }
+
+  .instagram-profile-info h4 {
+    font-size: 14px;
+  }
+
+  .instagram-profile-info span {
+    font-size: 12px;
+  }
+
+  .instagram-profile-btn {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .instagram-more-link {
+    font-size: 14px;
+    padding: 14px 10px;
+  }
+
+}
+
+/* ======================================
+   MOBILE RESPONSIVE
+====================================== */
+
+@media (max-width: 767px) {
+
+  .top-posts-section {
+    padding: 10px 0;
+  }
+
+  .top-posts-swiper {
+    padding: 0 12px 5px !important;
+  }
+
+  .top-posts-swiper .swiper-slide {
+    width: 100%;
+  }
+
+  .instagram-post-card {
+    width: 100%;
+  }
+
+  .instagram-post-header {
+    min-height: 65px;
+    padding: 10px 12px;
+  }
+
+  .instagram-profile-image {
+    width: 38px;
+    height: 38px;
+  }
+
+  .instagram-profile-info h4 {
+    font-size: 15px;
+  }
+
+  .instagram-profile-info span {
+    font-size: 12px;
+  }
+
+  .instagram-profile-btn {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .instagram-post-media {
+    aspect-ratio: 4 / 5;
+  }
+
+  .instagram-more-link {
+    padding: 15px 12px;
+    font-size: 15px;
+  }
+
+  .top-posts-pagination {
+    padding-top: 18px;
+    gap: 8px;
+  }
+
+  .top-posts-pagination-dot {
+    width: 8px;
+    height: 8px;
+    min-width: 8px;
+  }
+
+  .top-posts-pagination-dot.active {
+    width: 23px;
+  }
+
+}
+
+
+.top-posts-pagination {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  padding-top: 22px;
+}
+
+.top-posts-pagination-dot {
+  width: 9px;
+  height: 9px;
+  min-width: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 50px;
+  background: #202020;
+  opacity: 0.5;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.top-posts-pagination-dot.active {
+  width: 26px;
+  background: #101010;
+  opacity: 1;
+}
+
+
+/* Inner images carousel pagination */
+
+.top-posts-media-swiper .swiper-pagination-bullet {
+  background: #ffffff !important;
+  opacity: 1 !important;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+/* Active pagination dot */
+
+.top-posts-media-swiper .swiper-pagination-bullet-active {
+  background: #007aff !important;
+  opacity: 1 !important;
+}

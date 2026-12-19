@@ -86,17 +86,18 @@ export default function OurWorkHomeSection() {
           <div className="row our-work-row">
             <div className="col-sm-12 col-md-3">
               <div className="imag-cont">
-                <video className="img-fluid" autoPlay muted loop playsInline>
+                {/* <video className="img-fluid" autoPlay muted loop playsInline>
                   <source
                     src="https://dndesigns.co.in/uploads/videos/the bobalist video.mp4"
                     type="video/mp4"
                   />
                   Your browser does not support the video tag.
-                </video>
+                </video> */}
+                <img src="https://dndesigns.co.in/uploads/pages/fecchi-protien-in-jelly-form.jpg.jpeg" className="img-fluid"></img>
                 <div className="overlay"></div>
                 <div className="overlay-box">
-                  <div className="overlay-title">The Bobalist</div>
-                  <p className="Pras">Pop the boba, feel the Fun</p>
+                  <div className="overlay-title">Feechi</div>
+                  <p className="Pras">Rip. Squeeze. Eat.</p>
                 </div>
               </div>
             </div>

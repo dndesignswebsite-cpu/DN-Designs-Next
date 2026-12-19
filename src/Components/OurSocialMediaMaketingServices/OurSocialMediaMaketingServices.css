@@ -1,0 +1,138 @@
+/* Businesses We Brand For */
+
+.bussiness-we-brand-section-head{
+  font-family: var(--font-helvetica);
+  font-size: 40px;
+  font-weight: 400;
+  color: #000;
+}
+
+.bussiness-we-brand-section{
+  padding: 80px 0;
+}
+
+.bussiness-we-brand-section-col-div-black{
+  background-color: #202020;
+  display: flex;
+  justify-content: space-between;
+  height: 100%;
+  flex-direction: column;
+   gap: 50px;
+   overflow: hidden;
+   position: relative;
+}
+
+.bussiness-we-brand-section-col-div-black-white{
+  background-color: rgba(32, 32, 32, 0.08);
+  display: flex;
+  justify-content: space-between;
+  height: 100%;
+  flex-direction: column;
+  gap: 50px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ewdj */
+.bussiness-we-brand-section-col-div-number-black{
+  color: #4C4C4C;
+  font-family: var(--font-helvetica);
+  font-size: 120px;
+  margin-left: -35px;
+  font-weight: 400;
+  z-index: 5;
+}
+
+.bussiness-we-brand-section-col-div-bottom-black{
+  padding: 20px;
+  position: relative;
+}
+
+.bussiness-we-brand-section-col-div-bottom-head-black{
+  font-family: var(--font-helvetica);
+  font-size: 24px;
+  color: #F5F5F5;
+  font-weight: 400;
+  z-index: 5;
+}
+
+.bussiness-we-brand-section-col-div-bottom-para-black{
+  font-family: var(--font-helvetica);
+  font-size: 16px;
+  font-weight: 400;
+  color: #C8C8C8;
+  margin-bottom: 0;
+  z-index: 5;
+  position: relative;
+}
+
+
+.bussiness-we-brand-section-col-div-bottom-white{
+  padding: 20px;
+  position: relative;
+}
+
+
+.bussiness-we-brand-section-col-div-bottom-head-white{
+   font-family: var(--font-helvetica);
+  font-size: 24px;
+  color: #000000;
+  font-weight: 400;
+  z-index: 5;
+}
+
+.bussiness-we-brand-section-col-div-bottom-para-white{
+  font-family: var(--font-helvetica);
+  font-size: 16px;
+  font-weight: 400;
+  color: #707070;
+  margin-bottom: 0;
+  z-index: 5;
+}
+
+
+.bussiness-we-brand-section-col-div-number-white{
+  color: #D1D1D1;
+  font-family: var(--font-helvetica);
+  font-size: 120px;
+  margin-left: -35px;
+  font-weight: 400;
+  z-index: 5;
+}
+
+.foodandbevaragesevenimage{
+  position: absolute;
+  /* top: 0; */
+  width: 80%;
+  left: 20%;
+  z-index: 3;
+}
+
+.foodandbevaragesoddimage{
+  position: absolute;
+  bottom: 0;
+  width: 80%;
+  left: 20%;
+  z-index: 3;
+}
+
+
+.BookADirectCallNewCTASection-padding{
+  padding: 60px 0;
+}
+
+
+@media(max-width:767px){
+  .bussiness-we-brand-section-col-div-black-white{
+   flex-direction: column-reverse;
+  }
+
+  .bussiness-we-brand-section-head{
+    font-size: 30px;
+  }
+
+  .BookADirectCallNewCTASection-padding{
+  padding: 0px 0;
+}
+
+}

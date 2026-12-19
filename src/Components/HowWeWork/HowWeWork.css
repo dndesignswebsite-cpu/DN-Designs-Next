@@ -1,0 +1,271 @@
+/* ============================================================
+   HowWeWork
+   Font: set --font-helvetica in your layout (see notes)
+   ============================================================ */
+
+.hww {
+  --ink: #111111;
+  --ink-soft: #4d4d4d;
+  --muted: #c6c6c6;
+  --line: #e7e7e7;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  font-family: var(--font-helvetica), "Helvetica Neue", Helvetica, Arial,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+
+  background: #fff;
+  color: var(--ink);
+  padding: 48px 40px 96px;
+}
+
+.hww *,
+.hww *::before,
+.hww *::after {
+  box-sizing: border-box;
+}
+
+.hww h2,
+.hww h3,
+.hww p,
+.hww ol {
+  margin: 0;
+  padding: 0;
+}
+
+.hww ol {
+  list-style: none;
+}
+
+/* ---------- layout ---------- */
+.hww__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  /* no align-items:start here: the left column must be as tall as the
+     right one, otherwise sticky has nothing to travel through */
+}
+
+/* ---------- LEFT ---------- */
+.hww__sticky {
+  position: sticky;
+  top: 40px;
+  padding-right: 56px;
+  /* height = content only, so it scrolls away together with the last step */
+}
+
+.hww__heading {
+ font-size: 50px;
+  font-weight: 500;
+  color: #202020;
+  font-family: var(--font-helvetica);
+}
+
+.hww__intro {
+  max-width: 100%;
+  font-size: 18px;
+  font-weight: 400;
+  color: #44474C;
+  font-family: var(--font-helvetica);
+}
+
+.hww__btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 20px;
+  background: #202020;
+  color: #fff;
+  font-size:18px ;
+  text-decoration: none;
+  transition: background-color 0.3s var(--ease);
+  margin-top: 40px;
+}
+
+.hww__btn:hover {
+  background: #DC2211;
+}
+
+.hww__btn:hover .fontAwesomeIcon-right-arrow{
+  transform: rotate(0);
+}
+
+.hww__arrow {
+  transition: transform 0.35s var(--ease);
+}
+
+.hww__btn:hover .hww__arrow {
+  transform: translate(2px, -2px);
+}
+
+.hww__btn:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* ---------- RIGHT ---------- */
+.hww__right {
+  position: relative;
+  padding-left: 56px;
+}
+
+/* divider: full height of the steps list */
+.hww__track {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 2px;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+/* dark segment: sits next to the active step.
+   position + grow animation are driven from JSX (inline styles) */
+.hww__bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background: #000;
+  transform: translateY(0);
+  will-change: transform, height;
+}
+
+.hww__item {
+  display: flex;
+  gap: 35px;
+  min-height: 150px;
+  padding-bottom: 44px;
+  margin-bottom: 44px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.12);
+}
+
+.hww__item:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.hww__num {
+  flex: 0 0 56px;
+  font-size:50px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: rgba(0, 0, 0, 0.12);
+  transition: color 0.55s var(--ease);
+}
+
+.hww__title {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 10px;
+  color: #BEBEBE;
+  transition: color 0.55s var(--ease);
+}
+
+.hww__text {
+  max-width: 360px;
+  font-size: 18px;
+  color: #BEBEBE;
+  transition: color 0.55s var(--ease);
+  margin-top: 10px !important;
+}
+
+/* active step: grey → black */
+.hww__item.is-active .hww__num,
+.hww__item.is-active .hww__title {
+  color: var(--ink);
+}
+
+.hww__item.is-active .hww__text {
+  color: var(--ink-soft);
+}
+
+/* ---------- tablet ---------- */
+@media (max-width: 1024px) {
+  .hww {
+    padding: 40px 28px 80px;
+  }
+  .hww__sticky {
+    padding-right: 32px;
+  }
+  .hww__right {
+    padding-left: 32px;
+  }
+  .hww__item {
+    gap: 20px;
+  }
+}
+
+/* ---------- mobile: normal flow ---------- */
+@media (max-width: 767px) {
+  .hww__btn{
+    margin-top: 10px;
+  }
+  .hww {
+    padding: 32px 20px 64px;
+  }
+
+  .hww__inner {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .hww__sticky {
+    position: static;
+    padding-right: 0;
+  }
+
+  .hww__track {
+    display: none;
+  }
+
+  .hww__intro {
+    max-width: none;
+  }
+
+  .hww__right {
+    padding-left: 0;
+  }
+
+  .hww__item {
+    gap: 16px;
+    min-height: 0;
+    padding-bottom: 28px;
+    margin-bottom: 28px;
+  }
+
+  .hww__num {
+    flex-basis: 40px;
+    font-size: 1.625rem;
+  }
+  .hww__heading{
+    font-size: 35px;
+    padding-bottom: 10px !important;
+  }
+
+  /* everything dark on mobile */
+  .hww__num,
+  .hww__title {
+    color: var(--ink);
+  }
+  .hww__text {
+    max-width: none;
+    color: var(--ink-soft);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hww__num,
+  .hww__title,
+  .hww__text,
+  .hww__btn,
+  .hww__arrow {
+    transition: none;
+  }
+}
