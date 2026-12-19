@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
 
@@ -11,15 +11,34 @@ import "swiper/css/pagination";
 import "./TopPostsReels.css";
 
 const reels = [
-  { id: 1, url: "https://www.instagram.com/reel/Dc_JmkMz9ll/" },
-  { id: 2, url: "https://www.instagram.com/reel/Dc_JmkMz9ll/" },
-  { id: 3, url: "https://www.instagram.com/reel/Dc_JmkMz9ll/" },
-  { id: 4, url: "https://www.instagram.com/reel/Dc_JmkMz9ll/" },
-  { id: 5, url: "https://www.instagram.com/reel/Dc_JmkMz9ll/" },
-  { id: 6, url: "https://www.instagram.com/reel/Dc_JmkMz9ll/" },
+  {
+    id: 1,
+    url: "https://www.instagram.com/reel/Dc_JmkMz9ll/",
+  },
+  {
+    id: 2,
+    url: "https://www.instagram.com/reel/Dej5hj2TvMH/",
+  },
+  {
+    id: 3,
+    url: "https://www.instagram.com/reel/Dd6cHbwTsPB/",
+  },
+  {
+    id: 4,
+    url: "https://www.instagram.com/reel/DgXkVcezlqa/",
+  },
+  {
+    id: 5,
+    url: "https://www.instagram.com/p/DbqLSH2z3Dy/",
+  },
+  {
+    id: 6,
+    url: "https://www.instagram.com/p/DbYJzt_z5zn/",
+  },
 ];
 
 export default function TopPostsReels() {
+  const swiperRef = useRef(null);
 
   useEffect(() => {
     const scriptId = "instagram-embed-script";
@@ -32,95 +51,94 @@ export default function TopPostsReels() {
       script.async = true;
 
       document.body.appendChild(script);
+
+      script.onload = () => {
+        window.instgrm?.Embeds?.process();
+      };
     } else {
       window.instgrm?.Embeds?.process();
     }
   }, []);
 
+  // Stop autoplay when Instagram iframe receives focus
+  const stopSlider = () => {
+    const swiper = swiperRef.current;
+
+    if (swiper?.autoplay?.running) {
+      swiper.autoplay.stop();
+    }
+  };
+
   return (
     <section className="top-reels-section">
-
       <div className="top-reels-container">
 
-        {/* HEADER */}
-
         <div className="top-reels-header">
-          <div>
-            <h2 className="top-reels-title">
-              Our Top Posts & Reels
-            </h2>
-          </div>
+          <h2 className="top-reels-title">
+            Our Top Posts & Reels
+          </h2>
         </div>
-
-        {/* SWIPER */}
 
         <Swiper
           modules={[Pagination, Autoplay]}
-
+          onSwiper={(swiper) => {
+            swiperRef.current = swiper;
+          }}
           slidesPerView={4}
           slidesPerGroup={1}
           spaceBetween={20}
-
           loop={true}
           speed={800}
-          initialSlide={0}
-
+          grabCursor={true}
+          allowTouchMove={true}
+          simulateTouch={true}
+          touchStartPreventDefault={false}
+          preventInteractionOnTransition={false}
           autoplay={{
             delay: 3000,
             disableOnInteraction: false,
             pauseOnMouseEnter: true,
           }}
-
           pagination={{
             clickable: true,
             dynamicBullets: false,
           }}
-
           breakpoints={{
             0: {
               slidesPerView: 1,
               slidesPerGroup: 1,
               spaceBetween: 14,
             },
-
             600: {
               slidesPerView: 2,
               slidesPerGroup: 1,
               spaceBetween: 18,
             },
-
             1024: {
               slidesPerView: 4,
               slidesPerGroup: 1,
               spaceBetween: 20,
             },
           }}
-
           className="top-reels-swiper"
         >
-
           {reels.map((reel) => (
-
             <SwiperSlide key={reel.id}>
-
-              <div className="top-reel-card">
-
+              <div
+                className="top-reel-card"
+                onFocusCapture={stopSlider}
+              >
                 <blockquote
                   className="instagram-media"
                   data-instgrm-permalink={reel.url}
                   data-instgrm-version="14"
                 />
-
               </div>
-
             </SwiperSlide>
-
           ))}
-
         </Swiper>
 
       </div>
-
     </section>
   );
 }

@@ -1,243 +1,170 @@
 
 "use client";
 
-import React, { useRef } from "react";
+import { useEffect, useRef } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Pagination, Autoplay } from "swiper/modules";
+import { Pagination, Autoplay, Navigation } from "swiper/modules";
 
 import "swiper/css";
 import "swiper/css/pagination";
+import "swiper/css/navigation";
 
 import "./MoreTopPostsReels.css";
 
-
-// ======================================
-// POST MEDIA COMPONENT
-// ======================================
-
-const MorePostMedia = ({ media, username }) => {
-
-  const renderMedia = (item, index) => (
-    <div className="more-instagram-media-item" key={index}>
-
-      {item.type === "video" ? (
-        <video
-          src={item.src}
-          poster={item.poster}
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="metadata"
-        />
-      ) : (
-        <img
-          src={item.src}
-          alt={`${username} post ${index + 1}`}
-        />
-      )}
-
-    </div>
-  );
-
-  if (media.length > 1) {
-    return (
-      <Swiper
-        className="more-posts-media-swiper"
-        modules={[Pagination]}
-        slidesPerView={1}
-        nested={true}
-        touchStartPreventDefault={false}
-        pagination={{ clickable: true }}
-      >
-
-        {media.map((item, index) => (
-          <SwiperSlide key={index}>
-            {renderMedia(item, index)}
-          </SwiperSlide>
-        ))}
-
-      </Swiper>
-    );
-  }
-
-  return renderMedia(media[0], 0);
-};
-
-
-// ======================================
-// MAIN COMPONENT
-// ======================================
-
-const MoreTopPostsReels = ({ reels = [] }) => {
-
+export default function MoreTopPostsReels({ reels = [] }) {
   const swiperRef = useRef(null);
+  const prevRef = useRef(null);
+  const nextRef = useRef(null);
+
+  useEffect(() => {
+    const scriptId = "instagram-embed-script";
+
+    const processEmbeds = () => {
+      window.instgrm?.Embeds?.process();
+    };
+
+    if (!document.getElementById(scriptId)) {
+      const script = document.createElement("script");
+
+      script.id = scriptId;
+      script.src = "https://www.instagram.com/embed.js";
+      script.async = true;
+      script.onload = processEmbeds;
+
+      document.body.appendChild(script);
+    } else {
+      processEmbeds();
+    }
+  }, [reels]);
+
+  const stopSlider = () => {
+    const swiper = swiperRef.current;
+
+    if (swiper?.autoplay?.running) {
+      swiper.autoplay.stop();
+    }
+  };
+
+  const initializeNavigation = (swiper) => {
+    swiperRef.current = swiper;
+
+    swiper.params.navigation.prevEl = prevRef.current;
+    swiper.params.navigation.nextEl = nextRef.current;
+
+    swiper.navigation.destroy();
+    swiper.navigation.init();
+    swiper.navigation.update();
+  };
+
+  if (!reels.length) return null;
 
   return (
+    <section className="more-top-reels-section">
+      <div className="more-top-reels-container">
 
-    <section className="more-top-posts-section">
+        <div className="more-top-reels-slider-wrap">
 
-      {/* MAIN SWIPER */}
+          {/* Previous Arrow */}
+          <button
+            ref={prevRef}
+            type="button"
+            className="more-top-reels-arrow more-top-reels-prev"
+            aria-label="Previous slide"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="28"
+              height="28"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M15 18l-6-6 6-6" />
+            </svg>
+          </button>
 
-      <Swiper
-        className="more-top-posts-swiper"
-
-        modules={[Autoplay]}
-
-        slidesPerView={1}
-        slidesPerGroup={1}
-
-        loop={true}
-        speed={900}
-
-        autoplay={{
-          delay: 3500,
-          disableOnInteraction: false,
-          pauseOnMouseEnter: false,
-          waitForTransition: true,
-        }}
-
-        breakpoints={{
-          0: {
-            slidesPerView: 1,
-            slidesPerGroup: 1,
-            spaceBetween: 15,
-          },
-
-          768: {
-            slidesPerView: 2,
-            slidesPerGroup: 1,
-            spaceBetween: 20,
-          },
-
-          1024: {
-            slidesPerView: 3,
-            slidesPerGroup: 1,
-            spaceBetween: 20,
-          },
-        }}
-
-        initialSlide={0}
-        grabCursor={true}
-        watchOverflow={true}
-
-        onSwiper={(swiper) => {
-          swiperRef.current = swiper;
-        }}
-
-      >
-
-        {reels.map((post) => (
-
-          <SwiperSlide key={post.id}>
-
-            <div className="more-instagram-post-card">
-
-              {/* HEADER */}
-
-              <div className="more-instagram-post-header">
-
-                <div className="more-instagram-profile">
-
-                  <img
-                    src={post.profileImage}
-                    alt={post.username}
-                    className="more-instagram-profile-image"
-                  />
-
-                  <div className="more-instagram-profile-info">
-
-                    <h4>{post.username}</h4>
-
-                    {/* <span>{post.audio}</span> */}
-
-                  </div>
-
-                </div>
-
-                <a
-                  href={post.profileLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="more-instagram-profile-btn"
+          <Swiper
+            modules={[Pagination, Autoplay, Navigation]}
+            onSwiper={initializeNavigation}
+            slidesPerView={3}
+            slidesPerGroup={1}
+            spaceBetween={20}
+            loop={reels.length > 3}
+            speed={800}
+            grabCursor={true}
+            allowTouchMove={true}
+            simulateTouch={true}
+            touchStartPreventDefault={false}
+            autoplay={{
+              delay: 3000,
+              disableOnInteraction: false,
+              pauseOnMouseEnter: true,
+            }}
+            pagination={{
+              clickable: true,
+              dynamicBullets: false,
+            }}
+            breakpoints={{
+              0: {
+                slidesPerView: 1,
+                slidesPerGroup: 1,
+                spaceBetween: 14,
+              },
+              600: {
+                slidesPerView: 2,
+                slidesPerGroup: 1,
+                spaceBetween: 18,
+              },
+              1024: {
+                slidesPerView: 3,
+                slidesPerGroup: 1,
+                spaceBetween: 20,
+              },
+            }}
+            className="more-top-reels-swiper"
+          >
+            {reels.map((reel, index) => (
+              <SwiperSlide key={reel.id ?? index}>
+                <div
+                  className="more-top-reel-card"
+                  onFocusCapture={stopSlider}
                 >
-                  View profile
-                </a>
-
-              </div>
-
-
-              {/* MEDIA */}
-
-              <div className="more-instagram-post-media">
-
-                {post.media?.length > 0 && (
-
-                  <MorePostMedia
-                    media={post.media}
-                    username={post.username}
+                  <blockquote
+                    className="instagram-media"
+                    data-instgrm-permalink={reel.url}
+                    data-instgrm-version="14"
                   />
+                </div>
+              </SwiperSlide>
+            ))}
+          </Swiper>
 
-                )}
+          {/* Next Arrow */}
+          <button
+            ref={nextRef}
+            type="button"
+            className="more-top-reels-arrow more-top-reels-next"
+            aria-label="Next slide"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="28"
+              height="28"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M9 18l6-6-6-6" />
+            </svg>
+          </button>
 
-              </div>
+        </div>
 
-
-              {/* INSTAGRAM LINK */}
-
-              <a
-                href={post.instagramLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="more-instagram-more-link"
-              >
-                View more on Instagram
-              </a>
-
-            </div>
-
-          </SwiperSlide>
-
-        ))}
-
-      </Swiper>
-
-
-      {/* PREVIOUS BUTTON */}
-
-      {reels.length > 1 && (
-
-        <button
-          type="button"
-          className="more-posts-nav more-posts-prev"
-          onClick={() => swiperRef.current?.slidePrev()}
-          aria-label="Previous slide"
-        >
-          &#10094;
-        </button>
-
-      )}
-
-
-      {/* NEXT BUTTON */}
-
-      {reels.length > 1 && (
-
-        <button
-          type="button"
-          className="more-posts-nav more-posts-next"
-          onClick={() => swiperRef.current?.slideNext()}
-          aria-label="Next slide"
-        >
-          &#10095;
-        </button>
-
-      )}
-
+      </div>
     </section>
-
   );
-
-};
-
-export default MoreTopPostsReels;
+}

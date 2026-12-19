@@ -82,3 +82,41 @@
 .what-we-do-cta-div-link-span:hover .fontAwesomeIcon-right-arrow{
     transform: rotate(0);
 }
+
+.more-social-media-button{
+    background-color: rgba(32, 32, 32, 0.08);
+    font-family: var(--font-helvetica);
+    font-weight: 500;
+    font-size:18px;
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    color: rgba(255, 255, 255, 0.32);
+    padding: 10px 24px;
+}
+
+.more-social-media-button-div{
+    display: flex;
+    gap: 10px;
+}
+
+.more-social-media-button-active{
+    background-color: #fff;
+    color: #202020;
+    border: 1px solid #fff;
+}
+
+@media(max-width:767px){
+    .more-social-media-button-div{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.more-social-media-button{
+    background-color: rgba(32, 32, 32, 0.08);
+    font-family: var(--font-helvetica);
+    font-weight: 500;
+    font-size:16px;
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    color: rgba(255, 255, 255, 0.32);
+    padding: 8px 20px;
+}
+}
