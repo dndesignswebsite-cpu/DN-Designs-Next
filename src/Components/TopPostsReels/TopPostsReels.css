@@ -8,125 +8,99 @@
 .top-reels-container {
   width: 100%;
   max-width: 1440px;
-  padding: 0 40px;
   margin: 0 auto;
+  padding: 0 30px;
 }
 
-/* HEADER */
-
 .top-reels-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   margin-bottom: 30px;
 }
 
-.top-reels-subtitle {
-  display: inline-block;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  color: #ca2734;
-  margin-bottom: 10px;
-}
-
 .top-reels-title {
-  font-size: 35px;
-  font-weight: 500;
-  margin: 0;
+  font-size: 36px;
+  font-weight: 600;
   color: #202020;
-  font-family: var(--font-helvetica);
+  margin: 0;
 }
 
-/* SWIPER */
+/* Swiper */
 
 .top-reels-swiper {
   width: 100%;
   overflow: hidden;
-  padding-bottom: 5px;
+  padding-bottom: 35px;
+  cursor: grab;
 }
+
+.top-reels-swiper:active {
+  cursor: grabbing;
+}
+
+.top-reels-swiper .swiper-slide {
+  height: auto;
+  display: flex;
+  align-items: stretch;
+}
+
+/* Instagram card */
 
 .top-reel-card {
   width: 100%;
-  min-width: 0;
-  overflow: hidden;
-
+  height: 100%;
   border: 1px solid #202020;
   border-radius: 0;
-
+  overflow: hidden;
   background: #fff;
+  box-sizing: border-box;
 }
-
-/* INSTAGRAM EMBED */
 
 .top-reel-card .instagram-media {
   width: 100% !important;
-  min-width: 0 !important;
+  min-width: 100% !important;
   max-width: 100% !important;
-
   margin: 0 !important;
-
-  border: none !important;
+  border: 0 !important;
   border-radius: 0 !important;
-  box-shadow: none !important;
 }
 
-.top-reel-card iframe {
-  width: 100% !important;
-  max-width: 100% !important;
-}
-
-/* PAGINATION */
+/* Pagination */
 
 .top-reels-swiper .swiper-pagination {
-  position: relative;
-  bottom: auto !important;
-
+  bottom: 0 !important;
   display: flex;
-  justify-content: center;
   align-items: center;
-
-  gap: 9px;
-  margin-top: 25px;
+  justify-content: center;
+  gap: 7px;
 }
 
 .top-reels-swiper .swiper-pagination-bullet {
   width: 10px;
   height: 10px;
-
-  margin: 0 !important;
-
   background: #202020;
   opacity: 0.35;
-
   border-radius: 0;
-
+  margin: 0 !important;
   transition: all 0.3s ease;
 }
 
 .top-reels-swiper .swiper-pagination-bullet-active {
   width: 26px;
-  height: 10px;
-
-  background: #202020;
   opacity: 1;
-
-  border-radius: 0;
 }
 
-/* TABLET */
+/* Tablet */
 
 @media (max-width: 1023px) {
   .top-reels-container {
-    padding: 0 25px;
+    padding: 0 24px;
   }
 
   .top-reels-title {
-    font-size: 28px;
+    font-size: 30px;
   }
 }
 
-/* MOBILE */
+/* Mobile */
 
 @media (max-width: 599px) {
   .top-reels-section {
@@ -142,10 +116,48 @@
   }
 
   .top-reels-title {
-    font-size: 30px;
+    font-size: 26px;
   }
 
-  .top-reels-swiper .swiper-pagination {
-    margin-top: 18px;
+  .top-reels-swiper {
+    padding-bottom: 30px;
   }
+}
+
+
+
+
+.top-reels-swiper {
+  width: 100%;
+  overflow: hidden;
+  padding: 2px 2px 35px;
+  box-sizing: border-box;
+  cursor: grab;
+}
+
+.top-reels-swiper .swiper-slide {
+  height: auto;
+  display: flex;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.top-reel-card {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  box-sizing: border-box;
+  border: 1px solid #202020 !important;
+  border-radius: 0;
+  overflow: hidden;
+  background: #fff;
+}
+
+.top-reel-card .instagram-media {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
 }

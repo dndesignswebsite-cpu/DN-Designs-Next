@@ -1,362 +1,184 @@
 
-/* ======================================
-   MAIN SECTION
-====================================== */
+.more-top-reels-section {
+  width: 100%;
+  padding: 0px 0;
+  overflow: hidden;
+  margin-top: -15px;
+}
 
-.more-top-posts-section {
+.more-top-reels-container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 30px;
+  box-sizing: border-box;
+}
+
+/* Slider Wrapper */
+
+.more-top-reels-slider-wrap {
   width: 100%;
   position: relative;
-  padding: 20px 0;
-  overflow: hidden;
 }
 
-.more-top-posts-swiper {
+/* Swiper */
+
+.more-top-reels-swiper {
   width: 100%;
-  padding: 0 2px 5px !important;
+  overflow: hidden;
+  padding: 2px 2px 35px;
+  box-sizing: border-box;
+  cursor: grab;
 }
 
-.more-top-posts-swiper .swiper-slide {
+.more-top-reels-swiper:active {
+  cursor: grabbing;
+}
+
+.more-top-reels-swiper .swiper-slide {
   height: auto;
   display: flex;
-}
-
-
-/* ======================================
-   INSTAGRAM CARD
-====================================== */
-
-.more-instagram-post-card {
-  width: 100%;
-  height: 100%;
-  background: #fff;
-  border: 1px solid #dbdbdb;
-  border-radius: 5px;
-  overflow: hidden;
-  color: #262626;
-  display: flex;
-  flex-direction: column;
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-
-/* ======================================
-   HEADER
-====================================== */
-
-.more-instagram-post-header {
-  width: 100%;
-  min-height: 68px;
-  padding: 10px 12px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  background: #fff;
-}
-
-.more-instagram-profile {
   min-width: 0;
-  display: flex;
-  align-items: center;
-  gap: 10px;
+  box-sizing: border-box;
 }
 
-.more-instagram-profile-image {
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  object-fit: contain;
-  flex-shrink: 0;
-}
+/* Instagram Card */
 
-.more-instagram-profile-info {
+.more-top-reel-card {
+  width: 100%;
   min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.more-instagram-profile-info h4 {
-  font-size: 16px;
-  font-weight: 600;
-  color: #171717;
-  margin: 0;
-  white-space: nowrap;
+  height: 100%;
+  box-sizing: border-box;
+  border: 1px solid #202020 !important;
+  border-radius: 0;
   overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.more-instagram-profile-info span {
-  font-size: 13px;
-  color: #777;
-  white-space: nowrap;
-}
-
-.more-instagram-profile-btn {
-  flex-shrink: 0;
-  background: #4c5de7;
-  color: #fff;
-  padding: 9px 13px;
-  border-radius: 4px;
-  font-size: 14px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background 0.2s ease;
-}
-
-.more-instagram-profile-btn:hover {
-  background: #3949c9;
-  color: #fff;
-}
-
-
-/* ======================================
-   POST MEDIA
-====================================== */
-
-.more-instagram-post-media {
-  width: 100%;
-  position: relative;
-  background: #000;
-  overflow: hidden;
-  aspect-ratio: 4 / 5;
-}
-
-.more-instagram-media-item {
-  width: 100%;
-  height: 100%;
-  background: #000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-}
-
-.more-instagram-media-item img,
-.more-instagram-media-item video {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  background: #000;
-}
-
-
-/* ======================================
-   INNER MEDIA CAROUSEL
-====================================== */
-
-.more-posts-media-swiper {
-  width: 100%;
-  height: 100%;
-  position: relative;
-}
-
-.more-posts-media-swiper .swiper-slide {
-  height: 100%;
-}
-
-
-/* ======================================
-   INNER MEDIA PAGINATION
-====================================== */
-
-.more-posts-media-swiper .swiper-pagination-bullet {
-  background: #fff !important;
-  opacity: 1 !important;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-}
-
-.more-posts-media-swiper .swiper-pagination-bullet-active {
-  background: #007aff !important;
-  opacity: 1 !important;
-}
-
-
-/* ======================================
-   VIEW MORE INSTAGRAM
-====================================== */
-
-.more-instagram-more-link {
-  display: block;
-  width: 100%;
-  padding: 17px 14px;
-  color: #4c5de7;
   background: #fff;
-  font-size: 16px;
-  font-weight: 500;
-  text-decoration: none;
-  border-top: 1px solid #dedede;
-  transition: color 0.2s ease;
 }
 
-.more-instagram-more-link:hover {
-  text-decoration: underline;
-  color: #3949c9;
+.more-top-reel-card .instagram-media {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
 }
 
+/* Navigation Arrows */
 
-/* ======================================
-   MAIN NAVIGATION ARROWS
-====================================== */
-
-.more-posts-nav {
+.more-top-reels-arrow {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  z-index: 10;
+  z-index: 20;
 
-  width: 38px;
-  height: 38px;
+  width: 52px;
+  height: 54px;
 
   display: flex;
   align-items: center;
   justify-content: center;
 
-  border: none;
-  border-radius: 3px;
-
   background: #fff;
-  color: #111;
-
-  font-size: 19px;
-  font-weight: 600;
+  color: #000;
+  border: none;
+  border-radius: 0;
 
   cursor: pointer;
+  padding: 0;
 
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
-
-  transition: background 0.2s ease;
+  transition: background 0.3s ease, color 0.3s ease;
 }
 
-.more-posts-nav:hover {
-  background: #eaeaea;
+.more-top-reels-prev {
+  left: -25px;
 }
 
-.more-posts-prev {
-  left: 5px;
+.more-top-reels-next {
+  right: -25px;
 }
 
-.more-posts-next {
-  right: 5px;
+.more-top-reels-arrow:hover {
+  background: #DC2211;
+  color: #fff;
 }
 
-
-/* ======================================
-   TABLET RESPONSIVE
-====================================== */
-
-@media (min-width: 768px) and (max-width: 1023px) {
-
-  .more-top-posts-section {
-    padding: 15px 0;
-  }
-
-  .more-instagram-post-header {
-    padding: 10px;
-    min-height: 62px;
-  }
-
-  .more-instagram-profile-image {
-    width: 36px;
-    height: 36px;
-  }
-
-  .more-instagram-profile-info h4 {
-    font-size: 14px;
-  }
-
-  .more-instagram-profile-info span {
-    font-size: 12px;
-  }
-
-  .more-instagram-profile-btn {
-    padding: 8px 10px;
-    font-size: 12px;
-  }
-
-  .more-instagram-more-link {
-    font-size: 14px;
-    padding: 14px 10px;
-  }
-
-  .more-posts-nav {
-    width: 34px;
-    height: 34px;
-    font-size: 16px;
-  }
-
+.more-top-reels-arrow:disabled,
+.more-top-reels-arrow.swiper-button-disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
+/* Pagination */
 
-/* ======================================
-   MOBILE RESPONSIVE
-====================================== */
+.more-top-reels-swiper .swiper-pagination {
+  bottom: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
 
-@media (max-width: 767px) {
+.more-top-reels-swiper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: #202020;
+  opacity: 0.35;
+  border-radius: 0;
+  margin: 0 !important;
+  transition: all 0.3s ease;
+}
 
-  .more-top-posts-section {
-    padding: 10px 0;
+.more-top-reels-swiper .swiper-pagination-bullet-active {
+  width: 26px;
+  opacity: 1;
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+  .more-top-reels-container {
+    padding: 0 24px;
   }
 
-  .more-top-posts-swiper {
-    padding: 0 12px 5px !important;
+  .more-top-reels-prev {
+    left: -20px;
   }
 
-  .more-top-posts-swiper .swiper-slide {
-    width: 100%;
+  .more-top-reels-next {
+    right: -20px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 599px) {
+  .more-top-reels-section {
+    padding: 30px 0;
   }
 
-  .more-instagram-post-card {
-    width: 100%;
+  .more-top-reels-container {
+    padding: 0 16px;
   }
 
-  .more-instagram-post-header {
-    min-height: 65px;
-    padding: 10px 12px;
+  .more-top-reels-swiper {
+    padding-bottom: 30px;
   }
 
-  .more-instagram-profile-image {
-    width: 38px;
-    height: 38px;
+  .more-top-reels-arrow {
+    width: 40px;
+    height: 44px;
   }
 
-  .more-instagram-profile-info h4 {
-    font-size: 15px;
+  .more-top-reels-arrow svg {
+    width: 23px;
+    height: 23px;
   }
 
-  .more-instagram-profile-info span {
-    font-size: 12px;
+  .more-top-reels-prev {
+    left: -12px;
   }
 
-  .more-instagram-profile-btn {
-    padding: 9px 12px;
-    font-size: 13px;
+  .more-top-reels-next {
+    right: -12px;
   }
-
-  .more-instagram-post-media {
-    aspect-ratio: 4 / 5;
-  }
-
-  .more-instagram-more-link {
-    padding: 15px 12px;
-    font-size: 15px;
-  }
-
-  .more-posts-nav {
-    width: 32px;
-    height: 32px;
-    font-size: 15px;
-  }
-
-  .more-posts-prev {
-    left: 4px;
-  }
-
-  .more-posts-next {
-    right: 4px;
-  }
-
 }
