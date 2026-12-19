@@ -21,7 +21,6 @@ import Form from '@/Components/Form/Form';
 import connectDB from "@/lib/config/database.js";
 import { getPageById } from "@/lib/services/pageService.js";
 
-import NewTestSocialMediaPost from '@/Components/NewTestSocialMediaPost/NewTestSocialMediaPost';
 
 
 
@@ -551,7 +550,6 @@ const Page = async() => {
               </section>
 
 
-        <NewTestSocialMediaPost/>
 
               {/* book a call */}
               <BookDirectCallCTA/>
