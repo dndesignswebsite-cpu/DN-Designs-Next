@@ -11,14 +11,116 @@ const MoreSocialMediaWork = () => {
      const [activeTab, setActiveTab] = useState(1);
 
     
-const moreReels = [
+const moreReelsOneAm = [
   {
     id: 1,
-    username: "brand_name",
+    username: "drink1am",
     profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
     audio: "Original audio",
-    profileLink: "https://www.instagram.com/",
-    instagramLink: "https://www.instagram.com/",
+    profileLink: "https://www.instagram.com/drink1am",
+    instagramLink: "https://www.instagram.com/drink1am/reels/",
+
+    media: [
+      {
+        type: "video",
+        src: "https://dndesigns.co.in/uploads/videos/one-am-social-media-end-the-trend.mp4",
+        poster: "/instagram/post-poster-1.jpg",
+      },
+    ],
+  },
+
+
+   {
+    id: 2,
+    username: "drink1am",
+    profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
+    audio: "Original audio",
+    profileLink: "https://www.instagram.com/drink1am",
+    instagramLink: "https://www.instagram.com/drink1am/reels/",
+
+    media: [
+      {
+        type: "video",
+        src: "https://dndesigns.co.in/uploads/videos/one-am-video-social-meida-kashmir-hills.mp4",
+        poster: "/instagram/post-poster-1.jpg",
+      },
+    ],
+  },
+
+   {
+    id: 3,
+    username: "drink1am",
+    profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
+    audio: "Original audio",
+    profileLink: "https://www.instagram.com/drink1am",
+    instagramLink: "https://www.instagram.com/drink1am/reels/",
+
+    media: [
+      {
+        type: "image",
+        src: "https://dndesigns.co.in/uploads/pages/one-am-social-media--ice-kashmir-img-1.jpg",
+      },
+      {
+        type: "image",
+        src: "https://dndesigns.co.in/uploads/pages/one-am-social-media--ice-kashmir-img-2.jpg",
+      },
+        {
+        type: "image",
+        src: "https://dndesigns.co.in/uploads/pages/one-am-social-media--ice-kashmir-img-3.jpg",
+      },
+      {
+        type: "image",
+        src: "https://dndesigns.co.in/uploads/pages/one-am-social-media--ice-kashmir-img-4.jpg",
+      },
+        {
+        type: "image",
+        src: "https://dndesigns.co.in/uploads/pages/one-am-social-media--ice-kashmir-img-5.jpg",
+      },
+      {
+        type: "image",
+        src: "https://dndesigns.co.in/uploads/pages/01_brand-positioning.webp",
+      },
+     
+    ],
+  },
+
+
+   {
+    id: 4,
+    username: "drink1am",
+    profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
+    audio: "Original audio",
+    profileLink: "https://www.instagram.com/drink1am",
+    instagramLink: "https://www.instagram.com/drink1am/reels/",
+
+    media: [
+      {
+        type: "image",
+        src: "https://dndesigns.co.in/uploads/pages/02_naming-and-messaging.webp",
+      },
+      {
+        type: "image",
+        src: "https://dndesigns.co.in/uploads/pages/01_brand-positioning.webp",
+      },
+      {
+        type: "video",
+        src: "https://dndesigns.co.in/uploads/videos/Can-2-1.mp4",
+        poster: "/instagram/post-poster-1.jpg",
+      },
+    ],
+  },
+  // Add more posts here
+];
+
+
+const moreReelsNeuzen = [
+  {
+    id: 1,
+    username: "drink1am",
+    profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
+    audio: "Original audio",
+    profileLink: "https://www.instagram.com/drink1am",
+    instagramLink: "https://www.instagram.com/drink1am/reels/",
 
     media: [
       {
@@ -40,24 +142,16 @@ const moreReels = [
 
    {
     id: 2,
-    username: "brand_name",
+    username: "drink1am",
     profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
     audio: "Original audio",
-    profileLink: "https://www.instagram.com/",
-    instagramLink: "https://www.instagram.com/",
+    profileLink: "https://www.instagram.com/drink1am",
+    instagramLink: "https://www.instagram.com/drink1am/reels/",
 
     media: [
       {
-        type: "image",
-        src: "https://dndesigns.co.in/uploads/pages/02_naming-and-messaging.webp",
-      },
-      {
-        type: "image",
-        src: "https://dndesigns.co.in/uploads/pages/01_brand-positioning.webp",
-      },
-      {
         type: "video",
-        src: "https://dndesigns.co.in/uploads/videos/Can-2-1.mp4",
+        src: "https://dndesigns.co.in/uploads/videos/one-am-video-social-meida-kashmir-hills.mp4",
         poster: "/instagram/post-poster-1.jpg",
       },
     ],
@@ -65,11 +159,11 @@ const moreReels = [
 
    {
     id: 3,
-    username: "brand_name",
+    username: "drink1am",
     profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
     audio: "Original audio",
-    profileLink: "https://www.instagram.com/",
-    instagramLink: "https://www.instagram.com/",
+    profileLink: "https://www.instagram.com/drink1am",
+    instagramLink: "https://www.instagram.com/drink1am/reels/",
 
     media: [
       {
@@ -91,37 +185,11 @@ const moreReels = [
 
    {
     id: 4,
-    username: "brand_name",
+    username: "drink1am",
     profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
     audio: "Original audio",
-    profileLink: "https://www.instagram.com/",
-    instagramLink: "https://www.instagram.com/",
-
-    media: [
-      {
-        type: "image",
-        src: "https://dndesigns.co.in/uploads/pages/02_naming-and-messaging.webp",
-      },
-      {
-        type: "image",
-        src: "https://dndesigns.co.in/uploads/pages/01_brand-positioning.webp",
-      },
-      {
-        type: "video",
-        src: "https://dndesigns.co.in/uploads/videos/Can-2-1.mp4",
-        poster: "/instagram/post-poster-1.jpg",
-      },
-    ],
-  },
-
-
-   {
-    id: 5,
-    username: "brand_name",
-    profileImage: "https://dndesigns.co.in/uploads/misc/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d-250x250.jpeg",
-    audio: "Original audio",
-    profileLink: "https://www.instagram.com/",
-    instagramLink: "https://www.instagram.com/",
+    profileLink: "https://www.instagram.com/drink1am",
+    instagramLink: "https://www.instagram.com/drink1am/reels/",
 
     media: [
       {
@@ -181,7 +249,7 @@ const moreReels = [
             </div>
 
             <div className="col-12 col-sm-12 col-md-12 col-lg-8 mt-4">
-                  <MoreTopPostsReels reels={moreReels} />
+                  <MoreTopPostsReels reels={moreReelsOneAm} />
             </div>
          </div>
          }
@@ -214,7 +282,7 @@ const moreReels = [
             </div>
 
             <div className="col-12 col-sm-12 col-md-12 col-lg-8 mt-4">
-                  <MoreTopPostsReels reels={moreReels} />
+                    <MoreTopPostsReels reels={moreReelsOneAm} />
             </div>
          </div>
          }

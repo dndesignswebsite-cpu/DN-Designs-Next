@@ -149,7 +149,7 @@ const MoreTopPostsReels = ({ reels = [] }) => {
 
                     <h4>{post.username}</h4>
 
-                    <span>{post.audio}</span>
+                    {/* <span>{post.audio}</span> */}
 
                   </div>
 
