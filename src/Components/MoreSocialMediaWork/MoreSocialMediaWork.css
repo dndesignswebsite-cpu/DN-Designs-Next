@@ -1,0 +1,84 @@
+.more-social-media-row{
+    margin-top: 40px;
+}
+
+.more-social-media-row-col-logo-div{
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    gap: 15px;
+}
+
+.more-social-media-row-col-logo{
+    width: 80px;
+    background-color: #EFF6E8;
+    padding: 8px;
+}
+
+.more-social-media-row-col-logo-div-para{
+    color: #F5F5F5;
+    font-family: var(--font-helvetica);
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 0.7em;
+    margin-bottom: 0;
+}
+
+.more-social-media-row-col-logo-div-para-span{
+    color: #C8C8C8;
+    font-family: var(--font-helvetica);
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.what-we-do-head{
+    font-family: var(--font-helvetica);
+    font-size: 20px;
+    font-weight: 500;
+    color: #F5F5F5;
+    padding-top: 40px;
+}
+
+.what-we-do-para{
+    color: #C8C8C8;
+    font-family: var(--font-helvetica);
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.what-we-do-points-div{
+    display: flex;
+    gap: 10px;
+}
+
+.what-we-do-point{
+    font-family: var(--font-helvetica);
+    font-size: 18px;
+    color: #F5F5F5;
+    font-weight: 400;
+    background-color: rgba(255, 255, 255, 0.08);
+    padding: 10px 16px;
+}
+
+.what-we-do-cta-div-link-span{
+    padding: 10px 16px;
+    background-color: #fff;
+    font-family: var(--font-helvetica);
+    font-weight: 400;
+    font-size: 18px;
+    color: #202020;
+    display: inline-block;
+    margin-top: 20px;
+    text-align: center;
+    margin-bottom: 0;
+    transition: all 0.4s ease;
+}
+
+.what-we-do-cta-div-link-span:hover{
+    background-color: #DC2211;
+    color: #fff;
+}
+
+.what-we-do-cta-div-link-span:hover .fontAwesomeIcon-right-arrow{
+    transform: rotate(0);
+}
