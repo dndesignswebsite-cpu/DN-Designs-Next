@@ -178,7 +178,7 @@ const moreReelsLetsSupp = [
             <div className="col-12 col-sm-12 col-md-12 col-lg-4 mt-4">
                 <div className="more-social-media-row-col">
                     <div className="more-social-media-row-col-logo-div">
-                        <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="img-fluid more-social-media-row-col-logo"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/1am.webp" className="img-fluid more-social-media-row-col-logo"></img>
                         <p className="more-social-media-row-col-logo-div-para">1 AM<br></br><span className="more-social-media-row-col-logo-div-para-span">Canned Cold Coffee</span></p>
                     </div>
                     <h3 className="what-we-do-head"> For Late-Night Creators </h3>
@@ -189,7 +189,7 @@ const moreReelsLetsSupp = [
                         <span className="what-we-do-point">Storytelling </span>
                     </div>
                     <div className="what-we-do-cta-div">
-                        <Link className="what-we-do-cta-div-link" href="/">
+                        <Link className="what-we-do-cta-div-link" href="https://www.instagram.com/drink1am">
                         <span className="what-we-do-cta-div-link-span">View on Instagram <FontAwesomeIcon
                             icon={faArrowRight}
                             className="fontAwesomeIcon-right-arrow"
@@ -211,7 +211,7 @@ const moreReelsLetsSupp = [
             <div className="col-12 col-sm-12 col-md-12 col-lg-4 mt-4">
                 <div className="more-social-media-row-col">
                     <div className="more-social-media-row-col-logo-div">
-                        <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="img-fluid more-social-media-row-col-logo"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/social-media-page-neuzen-site-icon.png" className="img-fluid more-social-media-row-col-logo"></img>
                         <p className="more-social-media-row-col-logo-div-para">Neuzen<br></br><span className="more-social-media-row-col-logo-div-para-span">Functional Beverage </span></p>
                     </div>
                     <h3 className="what-we-do-head">For Focus & Mental Clarity </h3>
@@ -222,7 +222,7 @@ const moreReelsLetsSupp = [
                         <span className="what-we-do-point">Creatives</span>
                     </div>
                     <div className="what-we-do-cta-div">
-                        <Link className="what-we-do-cta-div-link" href="/">
+                        <Link className="what-we-do-cta-div-link" href="https://www.instagram.com/neuzenclub/">
                         <span className="what-we-do-cta-div-link-span">View on Instagram <FontAwesomeIcon
                             icon={faArrowRight}
                             className="fontAwesomeIcon-right-arrow"
@@ -245,7 +245,7 @@ const moreReelsLetsSupp = [
             <div className="col-12 col-sm-12 col-md-12 col-lg-4 mt-4">
                 <div className="more-social-media-row-col">
                     <div className="more-social-media-row-col-logo-div">
-                        <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="img-fluid more-social-media-row-col-logo"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/social-mia-pagewjednfskeven_logo_transparent.png" className="img-fluid more-social-media-row-col-logo"></img>
                         <p className="more-social-media-row-col-logo-div-para">Even<br></br><span className="more-social-media-row-col-logo-div-para-span">Food Brand</span></p>
                     </div>
                     <h3 className="what-we-do-head">Better-for-You Spreads & Ketchups </h3>
@@ -256,7 +256,7 @@ const moreReelsLetsSupp = [
                         <span className="what-we-do-point">Teasers</span>
                     </div>
                     <div className="what-we-do-cta-div">
-                        <Link className="what-we-do-cta-div-link" href="/">
+                        <Link className="what-we-do-cta-div-link" href="https://www.instagram.com/eat.even/">
                         <span className="what-we-do-cta-div-link-span">View on Instagram <FontAwesomeIcon
                             icon={faArrowRight}
                             className="fontAwesomeIcon-right-arrow"
@@ -280,7 +280,7 @@ const moreReelsLetsSupp = [
             <div className="col-12 col-sm-12 col-md-12 col-lg-4 mt-4">
                 <div className="more-social-media-row-col">
                     <div className="more-social-media-row-col-logo-div">
-                        <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="img-fluid more-social-media-row-col-logo"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/social-media-page-Oxpiz-Logo-Black-shiprockety.png" className="img-fluid more-social-media-row-col-logo"></img>
                         <p className="more-social-media-row-col-logo-div-para">Oxpiz<br></br><span className="more-social-media-row-col-logo-div-para-span">Wellness Brand</span></p>
                     </div>
                     <h3 className="what-we-do-head">Purposeful Nutrition  </h3>
@@ -291,7 +291,7 @@ const moreReelsLetsSupp = [
                         <span className="what-we-do-point">Concepts</span>
                     </div>
                     <div className="what-we-do-cta-div">
-                        <Link className="what-we-do-cta-div-link" href="/">
+                        <Link className="what-we-do-cta-div-link" href="https://www.instagram.com/oxpiz.in/">
                         <span className="what-we-do-cta-div-link-span">View on Instagram <FontAwesomeIcon
                             icon={faArrowRight}
                             className="fontAwesomeIcon-right-arrow"
@@ -314,7 +314,7 @@ const moreReelsLetsSupp = [
             <div className="col-12 col-sm-12 col-md-12 col-lg-4 mt-4">
                 <div className="more-social-media-row-col">
                     <div className="more-social-media-row-col-logo-div">
-                        <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="img-fluid more-social-media-row-col-logo"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/logoconstLet's-Supp.webp" className="img-fluid more-social-media-row-col-logo"></img>
                         <p className="more-social-media-row-col-logo-div-para">Let’s Supp <br></br><span className="more-social-media-row-col-logo-div-para-span">Nutraceutical Brand</span></p>
                     </div>
                     <h3 className="what-we-do-head">Wellness Made Simple</h3>
@@ -325,7 +325,7 @@ const moreReelsLetsSupp = [
                         <span className="what-we-do-point">Engagement </span>
                     </div>
                     <div className="what-we-do-cta-div">
-                        <Link className="what-we-do-cta-div-link" href="/">
+                        <Link className="what-we-do-cta-div-link" href="https://www.instagram.com/letssupp.in">
                         <span className="what-we-do-cta-div-link-span">View on Instagram <FontAwesomeIcon
                             icon={faArrowRight}
                             className="fontAwesomeIcon-right-arrow"

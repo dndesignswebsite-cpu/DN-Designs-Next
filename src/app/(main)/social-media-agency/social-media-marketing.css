@@ -36,7 +36,7 @@
 
 @media(max-width:767px){
     .from-first-post-lasting-section{
-    padding: 40px 0;
+    padding: 20px 0 30px 0;
 }
 .from-first-post-lasting-section-content-col-head{
     font-size: 30px;
@@ -172,6 +172,9 @@
     .dodh-soda-the-new-sip-section-head{
         font-size: 30px;
     }
+    .dodh-soda-the-new-sip-section{
+        padding: 40px 0;
+    }
 }
 
 
@@ -299,6 +302,7 @@ padding-bottom: 30px;
     justify-content: center;
     gap: 20px;
     flex-wrap: wrap;
+    align-items: stretch;
 }
 
 .total-roas-four-section-col{
@@ -436,6 +440,9 @@ flex-direction: column;
 .like-what-you-see-section{
     padding: 30px 0;
 }
+.dodh-soda-viral-reel-stats{
+    margin-bottom: 5px;
+}
 }
 
 
@@ -488,7 +495,7 @@ flex-direction: column;
 
 .our-social-media-stregety-section-row-head{
     font-family: var(--font-helvetica);
-    font-size: 50px;
+    font-size: 45px;
     font-weight: 500;
     color: #000;
 }
@@ -519,6 +526,15 @@ flex-direction: column;
 }
 .our-social-media-stregety-section-row{
     padding-bottom: 30px;
+}
+.more-social-media-work-section-head {
+    font-size: 30px;
+}
+.more-social-media-work-section{
+    margin: 40px 0 30px 0;
+}
+.our-social-media-stregety-section{
+    padding: 30px 0 30px 0;
 }
 }
 
@@ -573,7 +589,7 @@ flex-direction: column;
         font-size: 16px;
     }
     .the-craft-building-section{
-    padding: 0px 0 60px 0;
+    padding: 0px 0 0px 0;
 }
 }
 
@@ -600,6 +616,7 @@ flex-direction: column;
     justify-content: space-between;
     transition: all 0.5s ease;
     cursor: pointer;
+    height: 100%;
 }
 
 .find-the-right-started-section-row-col-white-label-white{
@@ -634,6 +651,7 @@ flex-direction: column;
     justify-content: space-between;
     transition: all 0.5s ease;
     cursor: pointer;
+    height: 100%;
 }
 
 .find-the-right-started-section-row-col-white-label-black{
@@ -691,4 +709,15 @@ flex-direction: column;
         .find-the-right-started-section-head{
             font-size: 30px;
         }
+        .the-craft-building-section-col-image-section-col{
+            margin-top: -30px;
+        }
+
+        .book-a-direct-call-social-media{
+            margin: -45px 0 -30px 0;
+        }
+        .find-the-right-started-section{
+            padding-top: 0;
+        }
     }
+

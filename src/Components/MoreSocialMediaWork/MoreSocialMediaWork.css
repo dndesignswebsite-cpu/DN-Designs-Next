@@ -49,6 +49,7 @@
 .what-we-do-points-div{
     display: flex;
     gap: 10px;
+    flex-wrap: wrap;
 }
 
 .what-we-do-point{
