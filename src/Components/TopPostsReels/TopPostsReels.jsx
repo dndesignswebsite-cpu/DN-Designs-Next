@@ -75,7 +75,7 @@ export default function TopPostsReels() {
 
         <div className="top-reels-header">
           <h2 className="top-reels-title">
-            Top posts and reels
+            Top Posts and Reels
           </h2>
         </div>
 
