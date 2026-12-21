@@ -35,7 +35,28 @@ const SocialMediaPageHero = ({heroLabel,heroHead, heroParaDesc, pageHeroimgurl})
                         <img src={pageHeroimgurl[1]} className="img-fluid mt-2" alt="DN Designs served industries"></img>
                     </div>
                     <div className="col">
-                        <img src={pageHeroimgurl[2]} className="img-fluid" alt="DN Designs served industries"></img>
+                        {/* <img src={pageHeroimgurl[2]} className="img-fluid" alt="DN Designs served industries"></img> */}
+
+                         {pageHeroimgurl[2][0] === "video" ? (
+        <video
+            src={pageHeroimgurl[2][1]}
+            className="img-fluid"
+            autoPlay
+            muted
+            loop
+            playsInline
+        />
+    ) : pageHeroimgurl[2][0] === "img" ? (
+        <img
+            src={pageHeroimgurl[2][1]}
+            className="img-fluid"
+            alt="DN Designs served industries"
+        />
+    ) : null}
+
+
+
+
                         <img src={pageHeroimgurl[3]} className="img-fluid mt-2" alt="DN Designs served industries"></img>
                     </div>
                     <div className="col">

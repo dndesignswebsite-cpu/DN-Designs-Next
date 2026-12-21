@@ -120,4 +120,10 @@
     color: rgba(255, 255, 255, 0.32);
     padding: 8px 20px;
 }
+
+.more-social-media-button-active{
+    background-color: #fff;
+    color: #202020;
+    border: 1px solid #fff;
+}
 }
