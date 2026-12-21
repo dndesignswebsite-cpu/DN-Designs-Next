@@ -6,21 +6,26 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 
 const TEXT =
-  ["As a social media marketing agency for small businesses and scaling brands, we develop strategies around your business goals, audience behaviour and brand positioning. From choosing the right platforms to defining content pillars, we create a roadmap that gives your social presence direction. ",
-    "Good content gives people a reason to pause. From short-form videos and AI-powered reels to creative posts and carousels, we develop platform-ready content that communicates your brand personality and keeps your feed interesting.",
-    "Social media works both ways. We manage comments, direct messages and audience interactions to keep conversations going, respond to your community and build stronger relationships between your brand and its consumers.",
-    "Reaching the right demographic takes more than organic visibility. Our social media marketing agency services include planning and managing targeted campaigns that expand reach, generate interest and drive meaningful actions. ",
-    "The right collaboration can introduce your brand to a new audience. As a social media influencer marketing agency, we find relevant creators, plan collaborations and run campaigns that bring your products into conversations people trust. ",
-    "Good decisions start with understanding what works. We track key metrics, review content and campaign performance, and use these insights to refine your social media strategy and identify opportunities for improvement.",
+  ["Every project begins with understanding your business objectives, marketing priorities and what you want social media to achieve.",
+
+    "We study your audience, their interests and online behaviour to understand what they connect with and where your brand fits into their feed.",
+
+    "Content pillars, platform selection, brand voice and creative direction come together to shape a focused social media strategy.",
+
+    "A structured content calendar maps out upcoming posts, reels and campaigns, keeping your communication planned and consistent.",
+
+    "Ideas move into execution through content creation, scheduled publishing and active audience engagement across selected platforms.",
+
+    "We review performance across reach, engagement and campaign metrics, using the findings to refine the strategy and improve future content.",
   ];
 
 const STEPS = [
-  { id: "01", title: "Social Media Strategy", text: TEXT[0] },
-  { id: "02", title: "Reels and Content", text: TEXT[1] },
-  { id: "03", title: "Community Management", text: TEXT[2] },
-  { id: "04", title: "Paid Campaigns", text: TEXT[3] },
-  { id: "05", title: "Influencer Marketing", text: TEXT[4] },
-  { id: "06", title: "Analytics and Reporting", text: TEXT[5] },
+  { id: "01", title: "Goals", text: TEXT[0] },
+  { id: "02", title: "Audience", text: TEXT[1] },
+  { id: "03", title: "Strategy", text: TEXT[2] },
+  { id: "04", title: "Calendar", text: TEXT[3] },
+  { id: "05", title: "Launch", text: TEXT[4] },
+  { id: "06", title: "Report", text: TEXT[5] },
 ];
 
 /* where (fraction of viewport height, from the top) a step becomes "active".
@@ -113,12 +118,12 @@ export default function HowWeWork() {
         {/* LEFT: sticky on desktop */}
         <div className="hww__left">
           <div className="hww__sticky">
-            <h2 className="hww__heading">Our Social Media Marketing Services</h2>
+            <h2 className="hww__heading">Our Process, Your Growth</h2>
             <p className="hww__intro">
-              Social media works best when every piece works together. Our social media marketing services cover the full journey, from the first strategy to the final report, giving your brand one connected approach instead of a set of disconnected posts. 
+              Our social media marketing process follows a structured approach that connects business goals with creative strategy. From audience research and content planning to campaign execution and performance tracking, every step is designed to build visibility and meaningful engagement.
             </p>
 
-            <a href="#contact" className="hww__btn">
+            <a href="/contact" className="hww__btn">
               <span>Start Your Project <FontAwesomeIcon
           icon={faArrowRight}
           className="fontAwesomeIcon-right-arrow"

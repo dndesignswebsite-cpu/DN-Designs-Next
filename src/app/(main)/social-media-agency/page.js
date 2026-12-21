@@ -29,11 +29,11 @@ export async function generateMetadata() {
   await connectDB();
   let seo;
   try {
-    seo = await getPageById("skincare-branding", null, false);
+    seo = await getPageById("social-media-marketing", null, false);
   } catch (error) {
-    console.log("Skincare Branding", error);
+    console.log("Social Media Marketing", error);
     return {
-      title: "Skincare Branding",
+      title: "Social Media Marketing",
       robots: "noindex, nofollow",
     };
   }
@@ -83,7 +83,7 @@ const Page = async() => {
               await connectDB();
               let pageData;
               try {
-                pageData = await getPageById("skincare-branding", null, true);
+                pageData = await getPageById("social-media-marketing", null, true);
               } catch (error) {
                 notFound();
               }
@@ -115,103 +115,116 @@ const Page = async() => {
 //   let pageHeroimgurl = "https://dndesigns.co.in/uploads/pages/Coffee-Branding-and-Packaging-Design-Agency.webp";
 
     let pageHeroimgurl = [
-    "https://dndesigns.co.in/uploads/misc/sunset_lake_350x550.png",
-    "https://dndesigns.co.in/uploads/misc/sunset_lake_350x550.png",
-    "https://dndesigns.co.in/uploads/misc/sunset_lake_350x700.png",
-    "https://dndesigns.co.in/uploads/misc/sunset_lake_350x400.png",
-    "https://dndesigns.co.in/uploads/misc/sunset_lake_350x550.png",
-    "https://dndesigns.co.in/uploads/misc/sunset_lake_350x550.png"
+    "https://dndesigns.co.in/uploads/pages/social-media-01-Hero-Social-Media-Marketing-Agency-Filming-a-Reel.jpg",
+    "https://dndesigns.co.in/uploads/pages/social-media-03-Hero-Social-Media-Marketing-Agency-Tag-a-Friend.jpg",
+    "https://dndesigns.co.in/uploads/pages/social-media-02-Hero-Social-Media-Marketing-Agency-The-Scroll-That-Stops.jpg",
+    "https://dndesigns.co.in/uploads/pages/social-media-05-Hero-Social-Media-Marketing-Agency-Community.jpg",
+    "https://dndesigns.co.in/uploads/pages/social-media-06-Hero-Social-Media-Marketing-Agency-Analytics.jpg",
+    "https://dndesigns.co.in/uploads/pages/social-media-04-Hero-Social-Media-Marketing-Agency-Creator-Unboxing.jpg"
   ];
 
 
   const accordionData = [
     {
-      title: "Brand Strategy & Positioning",
-      content: "We start with the big questions: who your coffee brand is for, where it fits in the market and what makes it different from the one next to it."
+      title: "Social Media Strategy",
+      content: "As a social media marketing agency for small businesses and scaling brands, we develop strategies around your business goals, audience behaviour and brand positioning. From choosing the right platforms to defining content pillars, we create a roadmap that gives your social presence direction. "
     },
     {
-      title: "Brand Identity Design",
-      content: "From memorable names and meaningful taglines to distinctive logos, typography and colours, we build a cohesive identity that captures your coffee brand's personality. "
+      title: "Reels and Content",
+      content: "Good content gives people a reason to pause. From short-form videos and AI-powered reels to creative posts and carousels, we develop platform-ready content that communicates your brand personality and keeps your feed interesting."
     },
     {
-      title: "Brand Messaging & Tone of Voice",
-      content: "How you speak to your customers matters as much as how you look. We craft the messaging and tone behind your brand, so every caption, label and conversation sounds like the same person. "
+      title: "Community Management",
+      content: "Social media works both ways. We manage comments, direct messages and audience interactions to keep conversations going, respond to your community and build stronger relationships between your brand and its consumers."
     },
     {
-      title: "Brand Guidelines",
-      content: "Your brand will have many hands on it. We build one practical rulebook that holds every visual and verbal detail together, so your brand stays consistent as it grows. "
+      title: " Paid Campaigns",
+      content: "Reaching the right demographic takes more than organic visibility. Our social media marketing agency services include planning and managing targeted campaigns that expand reach, generate interest and drive meaningful actions. "
     },
      {
-      title: "Brand Collateral & Environment Design ",
-      content: "From menus and takeaway cups to signage and interiors, we carry your coffee brand into every space and touchpoint, so customers feel it long before they taste it.  "
+      title: "Influencer Marketing",
+      content: "The right collaboration can introduce your brand to a new audience. As a social media influencer marketing agency, we find relevant creators, plan collaborations and run campaigns that bring your products into conversations people trust. "
     },
      {
-      title: "Go-to-Market Strategy",
-      content: "We help you plan your brand's market entry, from identifying the right audience and positioning your offerings to choosing channels that connect with potential customers. "
+      title: "Analytics and Reporting",
+      content: "Good decisions start with understanding what works. We track key metrics, review content and campaign performance, and use these insights to refine your social media strategy and identify opportunities for improvement."
     },
   ];
 
 
   const leftFaqs = [
     {
-      question: "What does a skincare branding agency actually do? ",
+      question: "What does a social media marketing agency do?",
       answer:
-        "A skincare branding agency shapes everything a customer sees and feels before they even open the product: the name, the visual identity (logo, colour, typography), the verbal identity (messaging, voice, brand story) and packaging design. The process also folds in brand strategy and positioning so the visuals actually do a job, and aren’t there for just decoration.",
+        "A social media marketing agency manages your brand's online presence through strategy, content creation, community management and paid campaigns to build awareness and engagement.",
     },
     {
       question:
-        "What's the difference between skincare branding and skincare packaging design? ",
+        "Why should I hire a social media marketing company for my business?",
       answer:
-        "Branding is the whole identity, the name, the strategy, the visual system. Skincare product packaging design is one output of that system, the physical container a customer actually holds.",
+        "An agency brings creative expertise, strategic planning skills and consistent execution to help your brand connect with the right audience and grow online.",
     },
     {
       question:
-        "Does DN Designs work with luxury skincare brands? ",
+        "Which social media platforms should my brand focus on?",
       answer: 
-          "Yes. DN Designs works with every kind of skincare brand, whether they need luxury skincare branding, premium skincare branding or minimal skincare branding."
+          "The right platforms depend on your industry, audience and goals. Instagram, Facebook and LinkedIn each offer different ways to reach and engage potential customers."
         
     },
 
     {
       question:
-        "What makes skincare packaging design harder than regular product packaging design?",
+        "Do you provide social media marketing services for small businesses and e-commerce brands?",
       answer:
-        "Skincare product packaging design has to win the battle of trust, differentiation, and desirability all at once. If it fails to accomplish the job, customers simply walk past it, which means no sales. Moreover, when compared to other product categories, there's noticeably less room for error because of the nature of the products.",
+        "Yes. We tailor our social media marketing services to startups, small businesses, and e-commerce brands based on their goals and requirements.",
+    },
+
+       {
+      question:
+        "What is included in your social media marketing services?",
+      answer:
+        "Our services include social media strategy, content creation, reels, community management, paid campaigns, influencer marketing and performance reporting.",
     },
 
   ];
 
   const rightFaqs = [
     {
-      question: "How does DN Designs land on names and colours for a new skincare brand?",
+      question: "Should my business focus on organic social media or paid advertising?",
       answer:
-        "Plenty of research, rounds of discussion, an understanding of the product, its positioning and the market - a whole list of things is considered before deciding every brand and design element. Everything, including final name and colour, has to earn its place.",
+        "Both have their benefits. Organic content builds brand recognition and engagement, while paid campaigns help expand reach and target specific audiences.",
     },
     {
       question:
-        "Can DN Designs rebrand an existing skincare line instead of building a new one?",
+        " How long does it take to see results from social media marketing?",
       answer:
-        "Yes. Our range of branding services also includes rebranding. Rebrands need extra care because there's usually an existing customer base that recognises the old look, so a transition gets built in wherever the brand can afford one.",
+        "Results depend on your industry, audience, content and consistency. Building a recognisable social presence requires ongoing strategy, monitoring and optimisation.",
     },
 
     {
-      question: "How soon can work actually begin?",
+      question: "How do I choose the best social media marketing agency in India?",
       answer:
-        "Usually within a week or two of a proper first conversation, once scope is clear. Beauty and skincare timelines move fast in this market, and DN's onboarding is built to keep pace rather than slow founders down.",
+        "Choose an agency that understands your industry, audience and business goals, with a strong creative and strategic approach. Review its previous work and ability to deliver consistent content and measurable results.",
     },
 
     {
       question:
-        "How much does skincare branding cost?",
+        "How much does it cost to work with a social media marketing agency?",
       answer:
-        "It depends heavily on the scope of work. We give a cost estimate once we have understood this. Get in touch with us to discuss your project, so that we can give a proper quote to you.",
-    }
+        "It depends on your goals and the kind of support you need. Launch campaigns, monthly management and paid ads with creators are priced differently. Tell us about your brand, and we'll share a clear, tailored quote.",
+    },
+       {
+      question:
+        "How do I get started with DN Designs?",
+      answer:
+        "Share your brand details and marketing goals with our team. Based on your requirements, we'll suggest a suitable social media marketing plan.",
+    },
   ];
 
   // form section content
-  const FormHead = "Let's Talk Over a Cup of Coffee";
+  const FormHead = "Your Audience Is Already Scrolling";
   const FormPara =
-    "Somewhere right now, a beauty buyer is choosing between two skincare products purely on how the packaging and brand identity feel in hand. If you’re launching a skincare brand, that's a decision worth influencing before the shelf makes the choice instead. At DN Designs, we build skincare and beauty brands that earn shelf space and repeat buyers, not just compliments. Interested? A cup of coffee, actual or virtual, is usually where that conversation starts.";
+    "Whether you're launching a brand, refreshing a feed or turning an idea into content, we'll help you give people a reason to stop, follow and come back. From creative posts and AI-powered reels to complete social media management, we handle the strategy, the content and the conversation. Let's build a presence your audience looks forward to seeing. ";
 
 
     return (
@@ -220,7 +233,7 @@ const Page = async() => {
               {/* schema */}
       {cleanSchema && (
         <script
-          key={`schema-page-${pageData._id || "skincare-branding"}`}
+          key={`schema-page-${pageData._id || "social-media-marketing"}`}
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: cleanSchema }}
         />
@@ -240,7 +253,7 @@ const Page = async() => {
                 <div className="row">
                     <div className="col-12 col-sm-12 col-md-12 col-lg-4 mt-4 order-2 order-lg-1">
                         <div className="from-first-post-lasting-section-img-col">
-                            <img src="https://dndesigns.co.in/uploads/pages/Coffee-Branding-and-Packaging-Design-Agency.webp" className="img-fluid from-first-post-lasting-section-col-img"></img>
+                            <img src="https://dndesigns.co.in/uploads/pages/social-media-07-From-First-Post-to-Lasting-Presence.jpg" className="img-fluid from-first-post-lasting-section-col-img"></img>
                         </div>
                     </div>
 
@@ -263,27 +276,27 @@ const Page = async() => {
                 <h2 className="clients-logos-section-head">Brands That Trust Us </h2>
                 <div className="clients-logos-section-logo-div">
                     <div className="clients-logos-section-logo-div-child">
-                        <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="clients-logos-section-logo-div-child-image img-fluid"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/social-media-page-Oxpiz-Logo-Black-shiprockety.png" className="clients-logos-section-logo-div-child-image img-fluid"></img>
                     </div>
 
                     <div className="clients-logos-section-logo-div-child">
-                        <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="clients-logos-section-logo-div-child-image img-fluid"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/social-media-page-neuzen-site-icon.png" className="clients-logos-section-logo-div-child-image img-fluid"></img>
                     </div>
 
                     <div className="clients-logos-section-logo-div-child">
-                        <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="clients-logos-section-logo-div-child-image img-fluid"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/logoconstLet's-Supp.webp" className="clients-logos-section-logo-div-child-image img-fluid"></img>
                     </div>
 
                     <div className="clients-logos-section-logo-div-child">
-                        <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="clients-logos-section-logo-div-child-image img-fluid"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/1am.webp" className="clients-logos-section-logo-div-child-image img-fluid"></img>
                     </div>
 
                     <div className="clients-logos-section-logo-div-child">
-                        <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="clients-logos-section-logo-div-child-image img-fluid"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/social-mia-pagewjednfskeven_logo_transparent.png" className="clients-logos-section-logo-div-child-image img-fluid"></img>
                     </div>
 
                     <div className="clients-logos-section-logo-div-child">
-                        <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="clients-logos-section-logo-div-child-image img-fluid"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/social-media-page-doodh-soda-logo-Doodh-soda.png" className="clients-logos-section-logo-div-child-image img-fluid"></img>
                     </div>
                 </div>
             </div>
@@ -353,14 +366,14 @@ const Page = async() => {
                             <div className="the-brand-story-row-reel-col-sub-div">
                                 <div className="the-brand-story-row-reel-col-conetnt-div">
                                     <p className="the-brand-story-row-reel-col-sub-div-the-viral">THE VIRAL REEL</p>
-                                    <span className="the-brand-story-row-reel-col-sub-div-number-view">14.7 M</span>
+                                    <span className="the-brand-story-row-reel-col-sub-div-number-view">166k+</span>
                                     <p className="the-brand-story-row-reel-col-sub-div-view-text">views</p>
                                 </div>
                                 <div>
-                                    <p className="dodh-soda-viral-reel-stats">TOTAL ROAS: 4X</p>
-                                    <p className="dodh-soda-viral-reel-stats">AVERAGE ENGAGEMENT RATE: 4.24%</p>
-                                    <p className="dodh-soda-viral-reel-stats">IMPRESSIONS: 86,967</p>
-                                    <p className="dodh-soda-viral-reel-stats">CTR: 4.41%</p>
+                                    <p className="dodh-soda-viral-reel-stats">Shares: 2725+</p>
+                                    <p className="dodh-soda-viral-reel-stats"></p>
+                                    <p className="dodh-soda-viral-reel-stats">Comments: 90+</p>
+                                    {/* <p className="dodh-soda-viral-reel-stats">CTR: 4.41%</p> */}
                                     <p className="dodh-soda-viral-reel-stats">FOLLOWERS: 2,254</p>
                                 </div>
                             </div>
@@ -406,9 +419,10 @@ const Page = async() => {
         <section className="like-what-you-see-section">
             <div className="container">
                 <div className="like-what-you-see-section-container">
-                    <h2 className="like-what-you-see-section-container-head">Like what you see? Let’s design packaging that gets your product picked.</h2>
+                    <h2 className="like-what-you-see-section-container-head">Like What You See? Let’s Make Your Social Presence Work Harder.  
+We’ll turn your goals into content and campaigns your audience connects with.</h2>
                     <div className="like-what-you-see-section-container-cta-div">
-                        <Link href="/" className="like-what-you-see-section-container-cta-div-link">
+                        <Link href="/contact-us" className="like-what-you-see-section-container-cta-div-link">
                         <span className="like-what-you-see-section-container-cta-div-black">
                             Start Your Project
                             <FontAwesomeIcon
@@ -418,7 +432,7 @@ const Page = async() => {
                         </span>
                         </Link>
 
-                        <Link href="/" className="like-what-you-see-section-container-cta-div-link">
+                        <Link href="/case-studies" className="like-what-you-see-section-container-cta-div-link">
                         <span className="like-what-you-see-section-container-cta-div-white">
                             Explore More Case Studies
                             <FontAwesomeIcon
@@ -445,8 +459,39 @@ const Page = async() => {
         </section>
 
 
-        {/* how we work */}
-        <HowWeWork/>
+        {/* Why New Brands Choose Us as Their Social Media Marketing Agency */}
+          {/* The  Craft of Building Distinctive Coffee Brands  section 1*/}
+              <section className='the-craft-building-section'>
+                <div className='container'>
+                  <div className="row">
+        
+                    <div className='col-12 col-sm-12 col-md-12 col-lg-6 mt-4'>
+                      <div className='the-craft-building-section-col'>
+                      <h2 className='the-craft-building-section-col-head'>Our Social Media Marketing Services</h2>
+                      <p className='the-craft-building-section-col-para'>Social media works best when every piece works together. Our social media marketing services cover the full journey, from the first strategy to the final report, giving your brand one connected approach instead of a set of disconnected posts. </p>
+                      {/* <h3 className='the-craft-building-section-col-label'>Our Coffee Branding Services</h3> */}
+                      <OurCoffeeBranding accordionData={accordionData}/>
+                      
+                      
+                      <Link className="like-what-you-see-cta-section-container-cta like-what-you-see-cta-section-container-cta-craft" href="/contact-us"> <span className="like-what-you-see-cta-section-container-cta-black like-what-you-see-cta-section-container-cta-craft">Start Your Branding Project <FontAwesomeIcon icon={faArrowRight} size="18px" className="fontAwesomeIcon-right-arrow" /></span>
+                     </Link>
+        
+                      </div>
+                    </div>
+        
+                    <div className="col col-12 col-sm-12 col-md-12 col-lg-6 mt-4">
+                      <div className='the-craft-building-section-col the-craft-building-section-col-image-section-col'>
+                        <img src="https://dndesigns.co.in/uploads/pages/Why-New-Brands-Choose-Us-As-Their-Social-Media-Marketing-Agency.webp" className="the-craft-building-section-col-img img-fluid"
+                        alt="Creative branding and visual identity for distinctive coffee brands"></img>
+                      </div>
+                    </div>
+        
+                  </div>
+                </div>
+              </section>
+
+
+        
 
         {/* Our Social Media Marketing Services */}
         <section className="our-social-media-stregety-section">
@@ -461,7 +506,7 @@ const Page = async() => {
                     </div>
                     <div className="col-12 col-sm-12 col-md-12 col-lg-3">
                         <div className="our-social-media-stregety-section-row-col-btn">
-                        <Link href="/" className="like-what-you-see-section-container-cta-div-link">
+                        <Link href="/contact-us" className="like-what-you-see-section-container-cta-div-link">
                         <span className="like-what-you-see-section-container-cta-div-black">
                             Start Your Project
                             <FontAwesomeIcon
@@ -477,36 +522,10 @@ const Page = async() => {
             </div>
         </section>
 
-        {/* Why New Brands Choose Us as Their Social Media Marketing Agency */}
-          {/* The  Craft of Building Distinctive Coffee Brands  section 1*/}
-              <section className='the-craft-building-section'>
-                <div className='container'>
-                  <div className="row">
+        {/* how we work */}
+        <HowWeWork/>
+
         
-                    <div className='col-12 col-sm-12 col-md-12 col-lg-6 mt-4'>
-                      <div className='the-craft-building-section-col'>
-                      <h2 className='the-craft-building-section-col-head'>The Craft of Building Distinctive Coffee Brands</h2>
-                      <p className='the-craft-building-section-col-para'>A coffee brand is shaped by more than its flavour. It's the story you tell, the voice you speak in and the details people see at every turn. We help you shape each of those, from first strategy to final launch, so your coffee becomes a brand people choose. </p>
-                      <h3 className='the-craft-building-section-col-label'>Our Coffee Branding Services</h3>
-                      <OurCoffeeBranding accordionData={accordionData}/>
-                      
-                      
-                      <Link className="like-what-you-see-cta-section-container-cta like-what-you-see-cta-section-container-cta-craft" href="/contact-us"> <span className="like-what-you-see-cta-section-container-cta-black like-what-you-see-cta-section-container-cta-craft">Start Your Branding Project <FontAwesomeIcon icon={faArrowRight} size="18px" className="fontAwesomeIcon-right-arrow" /></span>
-                     </Link>
-        
-                      </div>
-                    </div>
-        
-                    <div className="col col-12 col-sm-12 col-md-12 col-lg-6 mt-4">
-                      <div className='the-craft-building-section-col'>
-                        <img src="https://dndesigns.co.in/uploads/pages/Coffee-The-Craft-of-Building-Distinctive-Coffee-Brands.webp" className="the-craft-building-section-col-img img-fluid"
-                        alt="Creative branding and visual identity for distinctive coffee brands"></img>
-                      </div>
-                    </div>
-        
-                  </div>
-                </div>
-              </section>
 
 
               {/* Find the Right Way to Get Started */}
@@ -522,27 +541,27 @@ const Page = async() => {
                                 <p className="find-the-right-started-section-row-col-white-label-white">LAUNCH</p>
                                 <div className="find-the-right-started-section-row-col-white-bottom-div">
                                     <h3 className="find-the-right-started-section-row-col-white-head-white">One-Time Launch Campaign</h3>
-                                    <p className="find-the-right-started-section-row-col-white-para-white">Making a new brand debut? Get started with a focused social media campaign that builds awareness, creates excitement & introduces your brand to the right audience.</p>
+                                    <p className="find-the-right-started-section-row-col-white-para-white">Making a brand debut? Get started with a focused social media launch campaign that introduces your brand to the right audience and creates excitement. </p>
                                 </div>
                             </div>
                         </div>
 
                             <div className="col-12 col-sm-12 col-md-12 col-lg-4 mt-4">
                             <div className='find-the-right-started-section-row-col-black'>
-                                <p className="find-the-right-started-section-row-col-white-label-black">LAUNCH</p>
+                                <p className="find-the-right-started-section-row-col-white-label-black">BUILD</p>
                                 <div className="find-the-right-started-section-row-col-black-bottom-div">
-                                    <h3 className="find-the-right-started-section-row-col-black-head-black">One-Time Launch Campaign</h3>
-                                    <p className="find-the-right-started-section-row-col-black-para-black">Making a new brand debut? Get started with a focused social media campaign that builds awareness, creates excitement & introduces your brand to the right audience.</p>
+                                    <h3 className="find-the-right-started-section-row-col-black-head-black">Monthly Social Media Management</h3>
+                                    <p className="find-the-right-started-section-row-col-black-para-black">Keep your brand active and engaging with planned content, creative reels, community management and regular performance tracking.</p>
                                 </div>
                             </div>
                         </div>
 
                             <div className="col-12 col-sm-12 col-md-12 col-lg-4 mt-4">
                             <div className='find-the-right-started-section-row-col-white'>
-                                <p className="find-the-right-started-section-row-col-white-label-white">LAUNCH</p>
+                                <p className="find-the-right-started-section-row-col-white-label-white">ACCELERATE </p>
                                 <div className="find-the-right-started-section-row-col-white-bottom-div">
-                                    <h3 className="find-the-right-started-section-row-col-white-head-white">One-Time Launch Campaign</h3>
-                                    <p className="find-the-right-started-section-row-col-white-para-white">Making a new brand debut? Get started with a focused social media campaign that builds awareness, creates excitement & introduces your brand to the right audience.</p>
+                                    <h3 className="find-the-right-started-section-row-col-white-head-white">Social Media, Paid Ads and Creators</h3>
+                                    <p className="find-the-right-started-section-row-col-white-para-white">Take your existing social presence further with targeted advertising, relevant creator collaborations and campaigns designed to expand your reach.</p>
                                 </div>
                             </div>
                         </div>
@@ -553,7 +572,9 @@ const Page = async() => {
 
 
               {/* book a call */}
+              <section className="book-a-direct-call-social-media">
               <BookDirectCallCTA/>
+              </section>
 
 
                  {/* faqs */}
