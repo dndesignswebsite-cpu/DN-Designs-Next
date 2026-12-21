@@ -179,14 +179,14 @@ const moreReelsLetsSupp = [
                 <div className="more-social-media-row-col">
                     <div className="more-social-media-row-col-logo-div">
                         <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="img-fluid more-social-media-row-col-logo"></img>
-                        <p className="more-social-media-row-col-logo-div-para">1AM <br></br><span className="more-social-media-row-col-logo-div-para-span">wellness drink  |  since 2021</span></p>
+                        <p className="more-social-media-row-col-logo-div-para">1 AM<br></br><span className="more-social-media-row-col-logo-div-para-span">Canned Cold Coffee</span></p>
                     </div>
-                    <h3 className="what-we-do-head">What we did</h3>
-                    <p className="what-we-do-para">Bringing a fresh perspective to functional drinks, focus and mental clarity.</p>
+                    <h3 className="what-we-do-head"> For Late-Night Creators </h3>
+                    <p className="what-we-do-para">Developing a recognisable identity through strong creative direction, cohesive design and purposeful storytelling.</p>
                     <div className="what-we-do-points-div">
-                        <span className="what-we-do-point">Reels</span>
-                        <span className="what-we-do-point">Creative</span>
                         <span className="what-we-do-point">Strategy</span>
+                        <span className="what-we-do-point">Scheduling</span>
+                        <span className="what-we-do-point">Storytelling </span>
                     </div>
                     <div className="what-we-do-cta-div">
                         <Link className="what-we-do-cta-div-link" href="/">
@@ -212,14 +212,14 @@ const moreReelsLetsSupp = [
                 <div className="more-social-media-row-col">
                     <div className="more-social-media-row-col-logo-div">
                         <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="img-fluid more-social-media-row-col-logo"></img>
-                        <p className="more-social-media-row-col-logo-div-para">NEUZEN <br></br><span className="more-social-media-row-col-logo-div-para-span">wellness drink  |  since 2021</span></p>
+                        <p className="more-social-media-row-col-logo-div-para">Neuzen<br></br><span className="more-social-media-row-col-logo-div-para-span">Functional Beverage </span></p>
                     </div>
-                    <h3 className="what-we-do-head">What we did</h3>
-                    <p className="what-we-do-para">Bringing a fresh perspective to functional drinks, focus and mental clarity.</p>
+                    <h3 className="what-we-do-head">For Focus & Mental Clarity </h3>
+                    <p className="what-we-do-para">Content that informs, educates and promotes, with transparency about what's in every can. </p>
                     <div className="what-we-do-points-div">
-                        <span className="what-we-do-point">Reels</span>
-                        <span className="what-we-do-point">Creative</span>
                         <span className="what-we-do-point">Strategy</span>
+                        <span className="what-we-do-point">Reels</span>
+                        <span className="what-we-do-point">Creatives</span>
                     </div>
                     <div className="what-we-do-cta-div">
                         <Link className="what-we-do-cta-div-link" href="/">
@@ -246,14 +246,14 @@ const moreReelsLetsSupp = [
                 <div className="more-social-media-row-col">
                     <div className="more-social-media-row-col-logo-div">
                         <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="img-fluid more-social-media-row-col-logo"></img>
-                        <p className="more-social-media-row-col-logo-div-para">EVEN<br></br><span className="more-social-media-row-col-logo-div-para-span">wellness drink  |  since 2021</span></p>
+                        <p className="more-social-media-row-col-logo-div-para">Even<br></br><span className="more-social-media-row-col-logo-div-para-span">Food Brand</span></p>
                     </div>
-                    <h3 className="what-we-do-head">What we did</h3>
-                    <p className="what-we-do-para">Bringing a fresh perspective to functional drinks, focus and mental clarity.</p>
+                    <h3 className="what-we-do-head">Better-for-You Spreads & Ketchups </h3>
+                    <p className="what-we-do-para">Making everyday chocolate cravings and fruity favourites more engaging through creative social storytelling.</p>
                     <div className="what-we-do-points-div">
-                        <span className="what-we-do-point">Reels</span>
-                        <span className="what-we-do-point">Creative</span>
-                        <span className="what-we-do-point">Strategy</span>
+                        <span className="what-we-do-point">Pre-launch</span>
+                        <span className="what-we-do-point">Concepts</span>
+                        <span className="what-we-do-point">Teasers</span>
                     </div>
                     <div className="what-we-do-cta-div">
                         <Link className="what-we-do-cta-div-link" href="/">
@@ -281,14 +281,14 @@ const moreReelsLetsSupp = [
                 <div className="more-social-media-row-col">
                     <div className="more-social-media-row-col-logo-div">
                         <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="img-fluid more-social-media-row-col-logo"></img>
-                        <p className="more-social-media-row-col-logo-div-para">OXPIZ <br></br><span className="more-social-media-row-col-logo-div-para-span">wellness drink  |  since 2021</span></p>
+                        <p className="more-social-media-row-col-logo-div-para">Oxpiz<br></br><span className="more-social-media-row-col-logo-div-para-span">Wellness Brand</span></p>
                     </div>
-                    <h3 className="what-we-do-head">What we did</h3>
-                    <p className="what-we-do-para">Bringing a fresh perspective to functional drinks, focus and mental clarity.</p>
+                    <h3 className="what-we-do-head">Purposeful Nutrition  </h3>
+                    <p className="what-we-do-para">Building awareness around nutrition and supplementation through insightful content, creative storytelling and informative design.</p>
                     <div className="what-we-do-points-div">
-                        <span className="what-we-do-point">Reels</span>
-                        <span className="what-we-do-point">Creative</span>
-                        <span className="what-we-do-point">Strategy</span>
+                        <span className="what-we-do-point">Creative Strategy</span>
+                        <span className="what-we-do-point">Informative Content</span>
+                        <span className="what-we-do-point">Concepts</span>
                     </div>
                     <div className="what-we-do-cta-div">
                         <Link className="what-we-do-cta-div-link" href="/">
@@ -315,14 +315,14 @@ const moreReelsLetsSupp = [
                 <div className="more-social-media-row-col">
                     <div className="more-social-media-row-col-logo-div">
                         <img src="https://doodhsoda.in/cdn/shop/files/doodh-soda-logo_06758987-5e2a-4dc8-a082-ccb28b18046d.png?v=1786959608&width=200" className="img-fluid more-social-media-row-col-logo"></img>
-                        <p className="more-social-media-row-col-logo-div-para">Let's Supp <br></br><span className="more-social-media-row-col-logo-div-para-span">wellness drink  |  since 2021</span></p>
+                        <p className="more-social-media-row-col-logo-div-para">Let’s Supp <br></br><span className="more-social-media-row-col-logo-div-para-span">Nutraceutical Brand</span></p>
                     </div>
-                    <h3 className="what-we-do-head">What we did</h3>
-                    <p className="what-we-do-para">Bringing a fresh perspective to functional drinks, focus and mental clarity.</p>
+                    <h3 className="what-we-do-head">Wellness Made Simple</h3>
+                    <p className="what-we-do-para">Turning supplement science into approachable social content through thoughtful planning, educational storytelling and purposeful design.</p>
                     <div className="what-we-do-points-div">
-                        <span className="what-we-do-point">Reels</span>
-                        <span className="what-we-do-point">Creative</span>
-                        <span className="what-we-do-point">Strategy</span>
+                        <span className="what-we-do-point">Design</span>
+                        <span className="what-we-do-point">Creatives </span>
+                        <span className="what-we-do-point">Engagement </span>
                     </div>
                     <div className="what-we-do-cta-div">
                         <Link className="what-we-do-cta-div-link" href="/">
