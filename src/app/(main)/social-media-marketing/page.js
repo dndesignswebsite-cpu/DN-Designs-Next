@@ -118,9 +118,10 @@ const Page = async() => {
 //   let pageHeroimgurl = "https://dndesigns.co.in/uploads/pages/Coffee-Branding-and-Packaging-Design-Agency.webp";
 
     let pageHeroimgurl = [
+      "https://dndesigns.co.in/uploads/pages/social-media-03-Hero-Social-Media-Marketing-Agency-Tag-a-Friend.jpg",
     "https://dndesigns.co.in/uploads/pages/social-media-01-Hero-Social-Media-Marketing-Agency-Filming-a-Reel.jpg",
 
-    "https://dndesigns.co.in/uploads/pages/social-media-03-Hero-Social-Media-Marketing-Agency-Tag-a-Friend.jpg",
+    
 
     // "https://dndesigns.co.in/uploads/pages/social-media-02-Hero-Social-Media-Marketing-Agency-The-Scroll-That-Stops.jpg",
     ["video","https://dndesigns.co.in/uploads/videos/doodhsodasocialmediavideoherobanner.mp4"],
@@ -399,7 +400,7 @@ const Page = async() => {
 
                     <div className="total-roas-four-section-col">
                         <span className="total-roas-four-section-col-number">4.24%</span>
-                        <p className="total-roas-four-section-col-para">AVERAGE ENGAGEMENT RATE</p>
+                        <p className="total-roas-four-section-col-para">AVG ENGAGEMENT RATE</p>
                     </div>
 
                     <div className="total-roas-four-section-col">
@@ -428,8 +429,7 @@ const Page = async() => {
         <section className="like-what-you-see-section">
             <div className="container">
                 <div className="like-what-you-see-section-container">
-                    <h2 className="like-what-you-see-section-container-head">Like What You See? Let’s Make Your Social Presence Work Harder.  
-We’ll turn your goals into content and campaigns your audience connects with.</h2>
+                    <h2 className="like-what-you-see-section-container-head">Like What You See? Let’s Make Your Social Presence Work Harder.  </h2>
                     <div className="like-what-you-see-section-container-cta-div">
                         <Link href="/contact-us" className="like-what-you-see-section-container-cta-div-link">
                         <span className="like-what-you-see-section-container-cta-div-black">
