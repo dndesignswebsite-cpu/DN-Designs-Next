@@ -20,6 +20,9 @@ import Form from '@/Components/Form/Form';
 // import Script from "next/script";
 import connectDB from "@/lib/config/database.js";
 import { getPageById } from "@/lib/services/pageService.js";
+import CTAMarqueSwipper from '@/Components/CTAMarqueSwipper/CTAMarqueSwipper';
+import DNPlayBookSlider from '@/Components/DNPlayBookSlider/DNPlayBookSlider';
+import BrandAuditSwipperHome from '@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome';
 
 
 
@@ -575,12 +578,16 @@ We’ll turn your goals into content and campaigns your audience connects with.<
                 </div>
               </section>
 
+              <CTAMarqueSwipper/>
+
 
 
               {/* book a call */}
               <section className="book-a-direct-call-social-media">
               <BookDirectCallCTA/>
               </section>
+
+            <BrandAuditSwipperHome/>
 
 
                  {/* faqs */}
