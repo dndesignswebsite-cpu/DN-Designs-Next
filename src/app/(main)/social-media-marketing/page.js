@@ -1,36 +1,43 @@
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
-import React from "react";
-import "./social-media-marketing.css";
-import TalkToUs from "@/Components/TalkToUs/TalkToUs";
-import Breadcrumb from "@/Components/BreadCrumb/BreadCrumb";
-import Form from "@/Components/Form/Form";
-import Faqs from "@/Components/Faqs/Faqs";
-import AutoCounter from "@/Components/AutoCounter/AutoCounter";
-import PagesHero from "@/Components/PagesHero/PagesHero";
+import SocialMediaPageHero from '@/Components/SocialMediaPageHero/SocialMediaPageHero';
+import React from 'react';
+import "./social-media-marketing.css"
+import TopPostsReels from '@/Components/TopPostsReels/TopPostsReels';
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
+import Link from 'next/link';
+import MoreSocialMediaWork from '@/Components/MoreSocialMediaWork/MoreSocialMediaWork';
+import HowWeWork from '@/Components/HowWeWork/HowWeWork';
+import OurSocialMediaMaketingServices from '@/Components/OurSocialMediaMaketingServices/OurSocialMediaMaketingServices';
+import OurCoffeeBranding from '@/Components/OurCoffeeBranding/OurCoffeeBranding';
+import BookDirectCallCTA from '@/Components/BookDirectCallCTA/BookDirectCallCTA';
+import Faqs from '@/Components/Faqs/Faqs';
+import Form from '@/Components/Form/Form';
+
+
+// import Script from "next/script";
 import connectDB from "@/lib/config/database.js";
 import { getPageById } from "@/lib/services/pageService.js";
-import Image from "next/image";
-import Link from "next/link";
-import LPBrandIdentityCategorySwipper from "@/Components/LPBrandIdentityCategorySwipper/LPBrandIdentityCategorySwipper";
-import HomePageIndustriesSwipper from "@/Components/HomePageIndustriesSwipper/HomePageIndustriesSwipper";
-import CTAMarqueSwipper from "@/Components/CTAMarqueSwipper/CTAMarqueSwipper";
-import BookDirectCallCTA from "@/Components/BookDirectCallCTA/BookDirectCallCTA";
-import BrandAuditSwipperHome from "@/Components/BrandAuditSwipperHome/BrandAuditSwipperHome";
 
-// meta tags
+
+
+
+// meta   data
 export async function generateMetadata() {
   await connectDB();
   let seo;
   try {
     seo = await getPageById("social-media-marketing", null, false);
   } catch (error) {
+    console.log("Social Media Marketing", error);
     return {
       title: "Social Media Marketing",
       robots: "noindex, nofollow",
     };
   }
+  // console.log(seo.content)
 
   return {
     title: seo.metaTitle || seo.title,
@@ -69,151 +76,167 @@ export async function generateMetadata() {
 }
 // ends here
 
-async function page() {
-  let imageUrl = "https://dndesigns.co.in/uploads/pages/";
-  // ---
-  await connectDB();
-  let pageData;
-  try {
-    pageData = await getPageById("social-media-marketing", null, true);
-  } catch (error) {
-    notFound();
-  }
 
-  if (!pageData) {
-    notFound();
-  }
+const Page = async() => {
 
-  // ---  SCHEMA CLEANING LOGIC START ---
-  let cleanSchema = "";
-  if (pageData.headCode) {
-    // Script tags remove karke raw JSON nikalna
-    cleanSchema = pageData.headCode
-      .replace(/<script.*?>/gi, "")
-      .replace(/<\/script>/gi, "")
-      .trim();
-    if (cleanSchema.includes('""')) {
-      cleanSchema = cleanSchema.replace(/""/g, '"');
-    }
-  }
-  // --- SCHEMA CLEANING LOGIC END ---
+     // ---
+              await connectDB();
+              let pageData;
+              try {
+                pageData = await getPageById("social-media-marketing", null, true);
+              } catch (error) {
+                notFound();
+              }
+            
+              if (!pageData) {
+                notFound();
+              }
+            
+              // ---  SCHEMA CLEANING LOGIC START ---
+              let cleanSchema = "";
+              if (pageData.headCode) {
+                // Script tags remove karke raw JSON nikalna
+                cleanSchema = pageData.headCode
+                  .replace(/<script.*?>/gi, "")
+                  .replace(/<\/script>/gi, "")
+                  .trim();
+                if (cleanSchema.includes('""')) {
+                  cleanSchema = cleanSchema.replace(/""/g, '"');
+                }
+              }
+              // --- SCHEMA CLEANING LOGIC END ---
 
-  // hero page
-  const heading = "Social Media Marketing Agency in Noida";
-  const subHeading =
-    "Leverage the Influence of Social Media - Maximise Business Growth";
-  const para =
-    "Gone are the days when social media was simply meant to interact with people. It has now transformed into something bigger and far more important. For brands, it is a valuable asset. Curious to know why? Get ready to explore with us, a social media marketing agency in India. Discover the importance of social media marketing and the most popular social media platforms. Also, familiarise yourself with our services, processes and success stories. Scroll through our FAQs section to gain further insights.";
+
+         // hero banner data
+  let heroLabel = "MAKING BRANDS MATTER TO PEOPLE";
+  let heroHead = "Social Media Marketing Agency";
+  let heroParaDesc =
+    "Behind every scroll is a person looking for something that feels real. We create content people stop for, conversations they join and brands they come to trust. Because the best social strategies start with your audience, not your algorithm.";
+//   let pageHeroimgurl = "https://dndesigns.co.in/uploads/pages/Coffee-Branding-and-Packaging-Design-Agency.webp";
+
+    let pageHeroimgurl = [
+    "https://dndesigns.co.in/uploads/pages/social-media-01-Hero-Social-Media-Marketing-Agency-Filming-a-Reel.jpg",
+
+    "https://dndesigns.co.in/uploads/pages/social-media-03-Hero-Social-Media-Marketing-Agency-Tag-a-Friend.jpg",
+
+    // "https://dndesigns.co.in/uploads/pages/social-media-02-Hero-Social-Media-Marketing-Agency-The-Scroll-That-Stops.jpg",
+    ["video","https://dndesigns.co.in/uploads/videos/doodhsodasocialmediavideoherobanner.mp4"],
+
+    "https://dndesigns.co.in/uploads/pages/social-media-05-Hero-Social-Media-Marketing-Agency-Community.jpg",
+
+    "https://dndesigns.co.in/uploads/pages/social-media-06-Hero-Social-Media-Marketing-Agency-Analytics.jpg",
+
+    "https://dndesigns.co.in/uploads/pages/social-media-04-Hero-Social-Media-Marketing-Agency-Creator-Unboxing.jpg"
+  ];
+
+
+  const accordionData = [
+    {
+      title: "Social Media Strategy",
+      content: (<>As a social media marketing agency for small businesses and scaling brands, we develop strategies around your business goals, audience behaviour and <Link href="/brand-positioning" className="inter-linking-link">brand positioning</Link>. From choosing the right platforms to defining content pillars, we create a roadmap that gives your social presence direction. </>)
+    },
+    {
+      title: "Reels and Content",
+      content: (<>Good content gives people a reason to pause. From <Link href="/brand-video-shoots" className="inter-linking-link">short-form videos</Link> and AI-powered reels to creative posts and carousels, we develop platform-ready content that communicates your brand personality and keeps your feed interesting.</>)
+    },
+    {
+      title: "Community Management",
+      content: "Social media works both ways. We manage comments, direct messages and audience interactions to keep conversations going, respond to your community and build stronger relationships between your brand and its consumers."
+    },
+    {
+      title: " Paid Campaigns",
+      content: "Reaching the right demographic takes more than organic visibility. Our social media marketing agency services include planning and managing targeted campaigns that expand reach, generate interest and drive meaningful actions. "
+    },
+     {
+      title: "Influencer Marketing",
+      content: (<>The right collaboration can introduce your brand to a new audience. As a <Link href="/influencer-marketing" className="inter-linking-link">social media influencer marketing agency</Link>, we find relevant creators, plan collaborations and run campaigns that bring your products into conversations people trust. </>)
+    },
+     {
+      title: "Analytics and Reporting",
+      content: "Good decisions start with understanding what works. We track key metrics, review content and campaign performance, and use these insights to refine your social media strategy and identify opportunities for improvement."
+    },
+  ];
+
 
   const leftFaqs = [
     {
-      question:
-        "How do I know whether I need social media marketing for my business?",
+      question: "What does a social media marketing agency do?",
       answer:
-        "You need social media marketing if you want to gain more online recognition for your brand or sell your product online. Also, if your intended audience is on social media, you cannot miss out on social media marketing from your overall marketing plan. The same goes for competitors. If they are there, you too, need to leverage the benefits of social media for your business.",
-    },
-    {
-      question: "How does social media marketing benefit my business?",
-      answer:
-        "Social media marketing can boost your company’s visibility in the market, send back traffic to your website and help generate business leads. It is a great way to build a strong brand-user interaction and can therefore make customer relations and support more effective. Moreover, these interactions also provide significant insights into customer behaviour and preferences - extremely crucial data for businesses to succeed.",
+        "A social media marketing agency manages your brand's online presence through strategy, content creation, community management and paid campaigns to build awareness and engagement.",
     },
     {
       question:
-        "What type of services does a social media marketing agency in India provide?",
+        "Why should I hire a social media marketing company for my business?",
       answer:
-        (<>A social media marketing agency in India offers a comprehensive range of services, right from developing a data-driven strategy to creating and publishing relevant content, interacting with and managing the community and monitoring performance. Apart from these, agencies may also offer services like paid advertising, <Link href="/influencer-marketing" className="faq-link">influencer marketing</Link>, social listening & brand monitoring, reputation management, as well as social media training and consulting.</>)
+        "An agency brings creative expertise, strategic planning skills and consistent execution to help your brand connect with the right audience and grow online.",
+    },
+    {
+      question:
+        "Which social media platforms should my brand focus on?",
+      answer: 
+          "The right platforms depend on your industry, audience and goals. Instagram, Facebook and LinkedIn each offer different ways to reach and engage potential customers."
+        
     },
 
     {
       question:
-        "How do I identify the best social media marketing agency for my brand?",
+        "Do you provide social media marketing services for small businesses and e-commerce brands?",
       answer:
-        "To begin with, you should outline your business objectives and identify your target audience. You should also understand your resources, budget and time.  Thereafter, research and shortlist agencies whose work experience, services, communication style, and pricing match yours. Further, check what other clients in the industry have to say about them. Also, confirm if they are transparent in communication and reporting. The agency, which fulfils all the criteria, is the one best suited for your business.",
+        (<>Yes. We tailor our social media marketing services to <Link href="/startup-branding-agency" className="inter-linking-link">startups</Link>, small businesses, and e-commerce brands based on their goals and requirements.</>),
     },
 
-    {
+       {
       question:
-        "How are you different from other agencies offering social media marketing services in India?",
+        "What is included in your social media marketing services?",
       answer:
-        "At DN Designs, we have spent over 8 years building brands. We know that every project is unique; therefore, we try to understand your brand, business goals, industry and audience first. Our experts use this insight to create a customised social media marketing plan for your business. We also actively participate in community interactions and promptly respond to customers’ queries. In addition, we regularly share the progress of the project with our clients.",
+        "Our services include social media strategy, content creation, reels, community management, paid campaigns, influencer marketing and performance reporting.",
     },
 
-    {
-      question: "What is included in your social media strategy?",
-      answer:
-        "Our social media strategy includes identification of business goals, research of the target audience, setting of KPIs, selection of suitable social media channels, content creation & publishing, community engagement, paid advertisement (if needed) and tracking and sharing of results.",
-    },
-
-    {
-      question:
-        "What kinds of social media marketing services do you offer - organic or paid, or both?",
-      answer:
-        "As the best social media marketing agency in India, we offer comprehensive social media marketing services, be it organic or paid.",
-    },
-
-    {
-      question:
-        "What type of industries and business verticals do you work for",
-      answer:
-        "We work across industries, be it food & beverages, real estate, pharmaceuticals, or nutraceuticals. We also work with startups as well as well-established companies, local businesses and personal brands. ",
-    },
   ];
 
   const rightFaqs = [
     {
-      question:
-        "Which social media platforms do you work with? How do you decide which platform is best for my business?",
+      question: "Should my business focus on organic social media or paid advertising?",
       answer:
-        "We work with multiple social media platforms. To decide which of these platforms is best for your business, we understand your business goals and determine where your target audience is spending their time. For example, if your target audience is a fashion brand and you want to generate awareness about your business, we may choose to go for Instagram.",
+        "Both have their benefits. Organic content builds brand recognition and engagement, while paid campaigns help expand reach and target specific audiences.",
     },
     {
       question:
-        "Do you provide the content for various social media platforms? Can I review them before they are posted/published?",
+        " How long does it take to see results from social media marketing?",
       answer:
-        "Yes, we can provide content for various social media platforms. It could be in the form of creative text, videos and images. And yes, we do share the content with you in advance and seek your approval on it.",
+        "Results depend on your industry, audience, content and consistency. Building a recognisable social presence requires ongoing strategy, monitoring and optimisation.",
     },
 
     {
-      question: "Do I have access to my social media accounts?",
+      question: "How do I choose the best social media marketing agency in India?",
       answer:
-        "Yes, you have complete access to all your social media accounts at all times. We only need admin permission so that we can work (publish content, respond to comments, etc) on your behalf.",
-    },
-
-    {
-      question:
-        "How long does it take for results to show and how do you measure them?",
-      answer:
-        "The time required for results to reflect depends on whether you decide to promote your business through organic means or paid advertising. The latter will, no doubt, yield results in a much shorter time than the former. Organic methods may take up to 3-6 months to show results. ",
-    },
-
-    {
-      question: "Do you provide monthly plans? What does it typically include?",
-      answer:
-        "Yes, we have monthly plans for your project. This monthly plan involves creating the content calendar as well as the content itself. It also includes scheduling and posting of content, engagement with the community and performance tracking and reporting.",
+        "Choose an agency that understands your industry, audience and business goals, with a strong creative and strategic approach. Review its previous work and ability to deliver consistent content and measurable results.",
     },
 
     {
       question:
-        "What about one-time campaigns? Do you provide social media marketing services for it?",
+        "How much does it cost to work with a social media marketing agency?",
       answer:
-        "New product launches (or relaunch of existing product) and special events require a one-time campaign. And as the best social media marketing agency in India, we certainly work on one-time campaigns.",
+        "It depends on your goals and the kind of support you need. Launch campaigns, monthly management and paid ads with creators are priced differently. Tell us about your brand, and we'll share a clear, tailored quote.",
     },
-
-    {
-      question: "Is the contract term flexible?",
+       {
+      question:
+        "How do I get started with DN Designs?",
       answer:
-        "To begin with, you can opt for monthly contracts. If you are satisfied with our services and wish to continue our association for a longer time, we can convert this into a six-month contract. In case you wish to continue with the earlier monthly option, we will be glad to do so, too.",
+        "Share your brand details and marketing goals with our team. Based on your requirements, we'll suggest a suitable social media marketing plan.",
     },
   ];
 
   // form section content
-  const FormHead = "Let’s Discuss Over a Cup of Coffee";
+  const FormHead = "Your Audience Is Already Scrolling";
   const FormPara =
-    "Social media is a rich and powerful arena. And we, as a social media marketing company in Noida, make the most of it to ensure your business success. We craft custom strategies, reach out to your target audience, engage with them creatively, build brand awareness and maximise your revenue. Plenty of advantages, right? So, are you ready to take your brand into the social spotlight? Shall we get in touch and discuss how to scale your business with social media marketing? ";
+    "Whether you're launching a brand, refreshing a feed or turning an idea into content, we'll help you give people a reason to stop, follow and come back. From creative posts and AI-powered reels to complete social media management, we handle the strategy, the content and the conversation. Let's build a presence your audience looks forward to seeing. ";
 
-  return (
-    <div>
-      {/* schema */}
+
+    return (
+        <div>
+
+              {/* schema */}
       {cleanSchema && (
         <script
           key={`schema-page-${pageData._id || "social-media-marketing"}`}
@@ -223,666 +246,360 @@ async function page() {
       )}
       {/*schema ends here */}
 
-      {/*Breadcrumb*/}
-      <section>
-        <Breadcrumb />
-      </section>
 
-      {/* social media marketing */}
-      <section className="branding-hero">
-        <PagesHero heading={heading} subHeading={subHeading} para={para} />
-      </section>
+            <SocialMediaPageHero heroLabel={heroLabel}
+        heroHead={heroHead}
+        heroParaDesc={heroParaDesc}
+        pageHeroimgurl={pageHeroimgurl}/>
 
-      {/* What is Social Media Marketing? */}
-      <section className="social-media">
-        <div className="container">
-          <div className="row social-media-row">
-            <div className="social-media-main-div">
-              <div className="wrapper-content">
-                <div className="social-media-content">
-                  <h2>An Introduction to Social Media Marketing</h2>
-                  <p>
-                    There are billions of active social media users globally.
-                    Businesses are aware of this. Therefore, they leverage the
-                    power of social media to connect with their target
-                    customers, build brand awareness, increase website traffic,
-                    and generate leads.
-                  </p>
-                  <p>
-                    This is exactly what social media marketing is all about. It
-                    includes developing a social media strategy, crafting
-                    content, engaging with the community, running targeted ad
-                    campaigns and analysing the performance of all the efforts.
-                  </p>
-                  <p>
-                    Social media marketing is a part of a larger and much more
-                    comprehensive digital media marketing plan.
-                  </p>
-                  <div className="btn-social-media">
-                    <TalkToUs />
-                  </div>
+
+        {/* From First Post to Lasting  Presence */}
+        <section className="from-first-post-lasting-section">
+            <div className="container">
+                <div className="row">
+                    <div className="col-12 col-sm-12 col-md-12 col-lg-4 mt-4 order-2 order-lg-1">
+                        <div className="from-first-post-lasting-section-img-col">
+                            <img src="https://dndesigns.co.in/uploads/pages/social-media-07-From-First-Post-to-Lasting-Presence.jpg" className="img-fluid from-first-post-lasting-section-col-img"></img>
+                        </div>
+                    </div>
+
+                    <div className="col-12 col-sm-12 col-md-12 col-lg-8 mt-4 order-1 order-lg-2">
+                        <div className="from-first-post-lasting-section-content-col">
+                            <h2 className="from-first-post-lasting-section-content-col-head">From First Post to Lasting Presence</h2>
+                            <p className="from-first-post-lasting-section-content-col-para">Before your brand becomes a household name, it needs to become a familiar face on the feed. Experts at our social media marketing agency help D2C, <Link href="/food-beverage-branding" className="inter-linking-link">food and beverage</Link>, FMCG, wellness and other brands build that familiarity through distinctive content and a social presence that feels unmistakably theirs.</p>
+                            <p className="from-first-post-lasting-section-content-col-para">A strong social presence goes beyond keeping your feed active. It's about understanding what your audience connects with and creating content that gives them a reason to engage. We bring together platform-specific strategies, creative storytelling and targeted campaigns to help your brand reach the right people, build recognition and stay relevant.</p>
+                        </div>
+                    </div>
+
                 </div>
-              </div>
-
-              <div className="social-media-image-div">
-                {/* <img
-                  src={imageUrl + "wjhbevasdbh.webp"}
-                  className="img-fluid"
-                /> */}
-
-                    <Image
-                 src={imageUrl + "wjhbevasdbh.webp"}
-                  className="responsive-img social-media-image-div-img social-mediam-marketing-img"
-                  alt="social media marketing page image"
-                  width={1000}
-                  height={1300}
-                  priority
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
-              </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* But Why Your Logo Even Matters?*/}
-      <section className="but-why">
-        <div className="container">
-          <div className="row">
-            <h2 className="text-center headg">
-              Social Media{" "}
-              <span className="every-pr"> Marketing Platforms</span>
-            </h2>
-            <div className="col-12 col-md-6 col-lg-3 px-2 but-why-main-div">
-              <div className=" but-why-div m-3">
-                <div className="text-center m-5">
-                  <img
-                    src={imageUrl + "Frame 427324115.svg"}
-                    className="cap-img"
-                  ></img>
-                </div>
-                <div className="but-why-btm">
-                  <h3>Facebook</h3>
-                  <p>
-                    The vast consumer base of Facebook is perfect for you to
-                    build brand awareness and customer engagement. You can
-                    further carry out cost-effective
-                  </p>
-                </div>
-                <div className="but-why-back-content">
-                  <h3>Facebook</h3>
-                  <p>
-                    The vast consumer base of Facebook is perfect for you to
-                    build brand awareness and customer engagement. You can
-                    further carry out cost-effective and targeted ad campaigns
-                    to generate leads for your business.
-                  </p>
-                </div>
-              </div>
-              <img
-                className="but-why-check-eye"
-                src={imageUrl + "imgi_2_Frame-427324112.webp"}
-              />
-            </div>
-
-            <div className="col-12 col-md-6 col-lg-3 px-2 but-why-main-div">
-              <div className=" but-why-div m-3">
-                <div className="text-center m-5">
-                  <img
-                    src={imageUrl + "Frame 427324115 (1).svg"}
-                    className="cap-img"
-                  ></img>
-                </div>
-                <div className="but-why-btm">
-                  <h3>Instagram</h3>
-                  <p>
-                    It is currently one of the most favourite social media
-                    platforms that allows users to share captivating photographs
-                    and short videos
-                  </p>
-                </div>
-                <div className="but-why-back-content">
-                  <h3>Instagram</h3>
-                  <p>
-                    It is currently one of the most favourite social media
-                    platforms that allows users to share captivating photographs
-                    and short videos. You can leverage its visual appeal to
-                    communicate your brand identity and attract loyal customers.
-                  </p>
-                </div>
-              </div>
-              <img
-                className="but-why-check-eye"
-                src={imageUrl + "imgi_2_Frame-427324112.webp"}
-              />
-            </div>
-
-            <div className="col-12 col-md-6 col-lg-3 px-2 but-why-main-div">
-              <div className="p-3 but-why-div m-3">
-                <div className="text-center m-5">
-                  <img
-                    src={imageUrl + "Frame 427324115 (3).svg"}
-                    className="cap-img"
-                  ></img>
-                </div>
-                <div className="but-why-btm">
-                  <h3>YouTube</h3>
-                  <p>
-                    People love to consume videos, and YouTube is the ultimate
-                    platform for it. You can share a variety of engaging content
-                    to showcase your products & services
-                  </p>
-                </div>
-                <div className="but-why-back-content">
-                  <h3>YouTube</h3>
-                  <p>
-                    People love to consume videos, and YouTube is the ultimate
-                    platform for it. You can share a variety of engaging content
-                    to showcase your products & services, boost your brand
-                    presence and increase lead generation.
-                  </p>
-                </div>
-              </div>
-              <img
-                className="but-why-check-eye"
-                src={imageUrl + "imgi_2_Frame-427324112.webp"}
-              />
-            </div>
-
-            <div className="col-12 col-md-6 col-lg-3 px-2 but-why-main-div">
-              <div className="p-3 but-why-div m-3">
-                <div className="text-center m-5">
-                  <img
-                    src={imageUrl + "Group 36813.svg"}
-                    className="cap-img"
-                  ></img>
-                </div>
-                <div className="but-why-btm">
-                  <h3>Linkedin</h3>
-                  <p>
-                    This is the ideal platform for you to establish brand
-                    presence and authority in your industry. You can share
-                    thought leadership articles
-                  </p>
-                </div>
-                <div className="but-why-back-content">
-                  <h3>Linkedin</h3>
-                  <p>
-                    This is the ideal platform for you to establish brand
-                    presence and authority in your industry. You can share
-                    thought leadership articles, business achievements and run
-                    campaigns to capture leads.
-                  </p>
-                </div>
-              </div>
-              <img
-                className="but-why-check-eye"
-                src={imageUrl + "imgi_2_Frame-427324112.webp"}
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* From Research to Design How We Create Your Logo desktop view */}
-      <section className="creating-your-brand">
-        <div class="container sticky-con">
-          <h2 className="text-center our-brand-heading-a">
-            Social Media Marketing
-            <span className="every-pr">
-              <br />- Our Process
-            </span>
-          </h2>
-          <ul id="cards-create">
-            <li class="card-create" id="card1-create">
-              <div class="card-body-create row">
-                <div className="col-2 create-number text-center">01</div>
-                <div className="col-10">
-                  <h3>Identifying & Setting Goals </h3>
-                  <p>
-                    The first step in our process is to understand what you want
-                    to achieve as a business from your social media marketing
-                    efforts. Therefore, we, a social media marketing agency in
-                    Noida, in collaboration with you, set SMART goals (specific,
-                    measurable, achievable, relevant, time-bound) for your
-                    business.
-                  </p>
-                </div>
-              </div>
-            </li>
-
-            <li class="card-create" id="card2-create">
-              <div class="card-body-create row">
-                <div className="col-2 create-number text-center">02</div>
-                <div className="col-10">
-                  <h3>Identifying Target Audience</h3>
-                  <p>
-                    The next step in our process is to understand who your
-                    target customers are. We conduct comprehensive research to
-                    find out who your target audience is and which social media
-                    channels they are most active on. This step is vital for us
-                    to move further, as we are now aware of where our target
-                    audience is and what kind of content they will engage with.
-                  </p>
-                </div>
-              </div>
-            </li>
-
-            <li class="card-create" id="card3-create">
-              <div class="card-body-create row">
-                <div className="col-2 create-number text-center">03</div>
-                <div className="col-10">
-                  <h3>Selecting the Correct Platforms</h3>
-                  <p>
-                    With goal identification and extensive audience research
-                    done, we now select the social media platform that will
-                    yield the best results from our marketing efforts. We keep
-                    this selection to the ‘most relevant ones’ to ensure that
-                    our endeavours are focused on the few right platforms
-                    instead of being spread everywhere.
-                  </p>
-                </div>
-              </div>
-            </li>
-
-            <li class="card-create" id="card4-create">
-              <div class="card-body-create row">
-                <div className="col-2 create-number text-center">04</div>
-                <div className="col-10">
-                  <h3>Planning Content Strategy & Calendar </h3>
-                  <p>
-                    It is now time to establish our content themes (educational,
-                    promotional), formats (blogs, videos, reels), brand voice
-                    (fun, professional, sophisticated) and visual guidelines
-                    (colour themes). We also create a content calendar to
-                    organise our content creation and posting process.
-                  </p>
-                </div>
-              </div>
-            </li>
-
-            <li class="card-create" id="card5-create">
-              <div class="card-body-create row">
-                <div className="col-2 create-number text-center">05</div>
-                <div className="col-10">
-                  <h3>Planning For Community Engagement</h3>
-                  <p>
-                    For business, it is important to interact and engage with
-                    their customers. Therefore, in this step, we define the ways
-                    to respond to customers - be it a simple comment, a direct
-                    message or even a negative review. We also work out ways to
-                    increase engagement. It could include short & interesting
-                    polls, interactive Q&A sessions or UGC campaigns.
-                  </p>
-                </div>
-              </div>
-            </li>
-
-            <li class="card-create" id="card6-create">
-              <div class="card-body-create row">
-                <div className="col-2 create-number text-center">06</div>
-                <div className="col-10">
-                  <h3>Plan Approval & Implementation</h3>
-                  <p>
-                    Our social media marketing plan is now ready, and we submit
-                    it to you for approval. We incorporate the changes you
-                    suggest and resubmit the plan for review. After we receive
-                    your approval, we put the plan into action. We continue with
-                    the various planned activities for a few months and then
-                    move to the next stage - analysis.{" "}
-                  </p>
-                </div>
-              </div>
-            </li>
-
-            <li class="card-create" id="card7-create">
-              <div class="card-body-create row">
-                <div className="col-2 create-number text-center">07</div>
-                <div className="col-10">
-                  <h3>Analysing Performance</h3>
-                  <p>
-                    Performance analysis is important to know whether we are
-                    moving in the right direction or not. This includes
-                    monitoring the content performance, engagement rate and
-                    conversions. We also verify if the goals set in the first
-                    step have been achieved or not.
-                  </p>
-                </div>
-              </div>
-            </li>
-
-            <li class="card-create" id="card8-create">
-              <div class="card-body-create row">
-                <div className="col-2 create-number text-center">08</div>
-                <div className="col-10">
-                  <h3>Reporting & Revision</h3>
-                  <p>
-                    We share with you the headway we have made in this final
-                    stage. We highlight our work, key achievements and future
-                    course of action in our monthly or quarterly reports. We
-                    incorporate necessary changes in our social media marketing
-                    plan and continue with our efforts.
-                  </p>
-                </div>
-              </div>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      {/* Creating Your Brand mobile view */}
-
-      <section className="creating-your-brand-mobile">
-        <div className="conatiner">
-          <h2 className="text-center our-brand-heading-a-mobile">
-            Social Media Marketing -
-            <span className="every-pr"> Our Process</span>
-          </h2>
-          <div className="row creating-brand-mobile-row">
-            <div className="col-12">
-              <div className="creating-your-brand-mobile-box">
-                <div className="create-number-mobile">01</div>
-                <div className="card-body-create-mobile">
-                  <h3>Identifying & Setting Goals </h3>
-                  <p>
-                    The first step in our process is to understand what you want
-                    to achieve as a business from your social media marketing
-                    efforts. Therefore, we, a social media marketing agency in
-                    Noida, in collaboration with you, set SMART goals (specific,
-                    measurable, achievable, relevant, time-bound) for your
-                    business.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-12">
-              <div className="creating-your-brand-mobile-box">
-                <div className="create-number-mobile">02</div>
-                <div className="card-body-create-mobile">
-                  <h3>Identifying Target Audience</h3>
-                  <p>
-                    The next step in our process is to understand who your
-                    target customers are. We conduct comprehensive research to
-                    find out who your target audience is and which social media
-                    channels they are most active on. This step is vital for us
-                    to move further, as we are now aware of where our target
-                    audience is and what kind of content they will engage with.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-12">
-              <div className="creating-your-brand-mobile-box">
-                <div className="create-number-mobile">03</div>
-                <div className="card-body-create-mobile">
-                  <h3>Selecting the Correct Platforms</h3>
-                  <p>
-                    With goal identification and extensive audience research
-                    done, we now select the social media platform that will
-                    yield the best results from our marketing efforts. We keep
-                    this selection to the ‘most relevant ones’ to ensure that
-                    our endeavours are focused on the few right platforms
-                    instead of being spread everywhere.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-12">
-              <div className="creating-your-brand-mobile-box">
-                <div className="create-number-mobile">04</div>
-                <div className="card-body-create-mobile">
-                  <h3>Planning Content Strategy & Calendar </h3>
-                  <p>
-                    It is now time to establish our content themes (educational,
-                    promotional), formats (blogs, videos, reels), brand voice
-                    (fun, professional, sophisticated) and visual guidelines
-                    (colour themes). We also create a content calendar to
-                    organise our content creation and posting process.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-12">
-              <div className="creating-your-brand-mobile-box">
-                <div className="create-number-mobile">05</div>
-                <div className="card-body-create-mobile">
-                  <h3>Planning For Community Engagement</h3>
-                  <p>
-                    For business, it is important to interact and engage with
-                    their customers. Therefore, in this step, we define the ways
-                    to respond to customers - be it a simple comment, a direct
-                    message or even a negative review. We also work out ways to
-                    increase engagement. It could include short & interesting
-                    polls, interactive Q&A sessions or UGC campaigns.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-12">
-              <div className="creating-your-brand-mobile-box">
-                <div className="create-number-mobile">06</div>
-                <div className="card-body-create-mobile">
-                  <h3>Plan Approval & Implementation</h3>
-                  <p>
-                    Our social media marketing plan is now ready, and we submit
-                    it to you for approval. We incorporate the changes you
-                    suggest and resubmit the plan for review. After we receive
-                    your approval, we put the plan into action. We continue with
-                    the various planned activities for a few months and then
-                    move to the next stage - analysis.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-12">
-              <div className="creating-your-brand-mobile-box">
-                <div className="create-number-mobile">07</div>
-                <div className="card-body-create-mobile">
-                  <h3>Analysing Performance </h3>
-                  <p>
-                    Performance analysis is important to know whether we are
-                    moving in the right direction or not. This includes
-                    monitoring the content performance, engagement rate and
-                    conversions. We also verify if the goals set in the first
-                    step have been achieved or not.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-12">
-              <div className="creating-your-brand-mobile-box">
-                <div className="create-number-mobile">08</div>
-                <div className="card-body-create-mobile">
-                  <h3>Reporting & Revision</h3>
-                  <p>
-                    We share with you the headway we have made in this final
-                    stage. We highlight our work, key achievements and future
-                    course of action in our monthly or quarterly reports. We
-                    incorporate necessary changes in our social media marketing
-                    plan and continue with our efforts.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <BookDirectCallCTA/>
-
-      {/* Projects Completed 300+ Successfully delivered across industries */}
-      <section className="projects-completed">
-        <div className="container">
-          <div className="row projects-completed-main-row">
-            <div className="col-12 col-md-12 col-lg-6">
-              {/* <img
-                src={imageUrl + "mobile-mockup.webp"}
-                className="img-fluid"
-              /> */}
-
-                  <Image
-                 src={imageUrl + "mobile-mockup.webp"}
-                  className="responsive-img projects-completed-img"
-                  alt="services page image"
-                  width={1500}
-                  height={1500}
-                  priority
-                  sizes="(max-width:768px) 100vw, 50vw"
-                />
-            </div>
-            <div className="col-12 col-md-12 col-lg-6 projects-completed-div-main-col">
-              <h3 className="text-center">E-commerce Brand Growth</h3>
-              <div className="row">
-                <div className="col">
-                  <div className="projects-completed-div">
-                    <h3>
-                      <AutoCounter target={300} />+
-                    </h3>
-                    <h4>Projects Completed</h4>
-                    <p>Successfully delivered across industries</p>
-                  </div>
-                </div>
-                <div className="col">
-                  <div className="projects-completed-div projects-completed-div-box-sh">
-                    <h3>
-                        <AutoCounter target={150} />+
-                    </h3>
-                    <h4>Happy Clients</h4>
-                    <p>Trusted by businesses worldwide</p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="row">
-                <div className="col">
-                  <div className="projects-completed-div projects-completed-div-box-sh">
-                    <h3>
-                      <AutoCounter target={8} />+
-                    </h3>
-                    <h4>Years Experience</h4>
-                    <p>Proven expertise</p>
-                  </div>
-                </div>
-                <div className="col">
-                  <div className="projects-completed-div">
-                    <h3>
-                       <AutoCounter target={98} />%
-                    </h3>
-                    <h4>Client Satisfaction</h4>
-                    <p>Exceeding expectation consistently</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* sucess stories */}
-      {/* <section className="sucess-stories">
-        <div className="container success-stories py-5">
-          <h2 className="success-stories-title text-center">Success Stories</h2>
-          <p className="success-stories-para text-center">
-            See how we've helped brands achieve remarkable growth through
-            strategic social media marketing.
-          </p>
-          <div className="row gx-4">
-            <div className="col-12 col-lg-4 col-md-6 text-start px-3 py-0 mt-4">
-              <div className="success-story p-0">
-                <img
-                  src={imageUrl + "imgi_2_Frame-427324112.webp"}
-                  className="img-fluid"
-                />
-                <div className="p-4 success-story-content">
-                  <h3>E-commerce Brand Growth</h3>
-                  <p>
-                    Increased social media engagement by 300% and drove $2M in
-                    revenue.
-                  </p>
-                  <div className="mt-4 success-points">
-                    <span>+300% Engagement</span>
-                    <span>$2M Revenue</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-12 col-lg-4 col-md-6 text-start px-3 py-0 mt-4">
-              <div className="success-story p-0">
-                <img
-                  src={imageUrl + "imgi_2_Frame-427324112.webp"}
-                  className="img-fluid"
-                />
-                <div className="p-4 success-story-content">
-                  <h3>E-commerce Brand Growth</h3>
-                  <p>
-                    Increased social media engagement by 300% and drove $2M in
-                    revenue.
-                  </p>
-                  <div className="mt-4 success-points">
-                    <span>+300% Engagement</span>
-                    <span>$2M Revenue</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-12 col-lg-4 col-md-6 text-start px-3 py-0 mt-4">
-              <div className="success-story p-0">
-                <img
-                  src={imageUrl + "imgi_2_Frame-427324112.webp"}
-                  className="img-fluid"
-                />
-                <div className="p-4 success-story-content">
-                  <h3>E-commerce Brand Growth</h3>
-                  <p>
-                    Increased social media engagement by 300% and drove $2M in
-                    revenue.
-                  </p>
-                  <div className="mt-4 success-points">
-                    <span>+300% Engagement</span>
-                    <span>$2M Revenue</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section> */}
-        {/* industries we serve */}
-            {/* <LPBrandIdentityCategorySwipper/> */}
-            {/* <HomePageIndustriesSwipper/> */}
-           
-
-
-
-   <CTAMarqueSwipper/>
-
-    {/* brand audit */}
-        <section className="dman-brand-audit-for-margin">
-            <BrandAuditSwipperHome/>
         </section>
 
-      {/* faqs */}
 
-      <section className="faqs">
-        <Faqs title="CONTACT FAQs" leftFaqs={leftFaqs} rightFaqs={rightFaqs} />
-      </section>
-      {/* Form */}
-      <Form
-        FormHead={FormHead}
-        FormPara={FormPara}
+        {/* Client’s Logos */}
+        <section className="clients-logos-section">
+            <div className="container">
+                <h2 className="clients-logos-section-head">Brands That Trust Us </h2>
+                <div className="clients-logos-section-logo-div">
+                    <div className="clients-logos-section-logo-div-child">
+                        <img src="https://dndesigns.co.in/uploads/pages/social-media-page-Oxpiz-Logo-Black-shiprockety.png" className="clients-logos-section-logo-div-child-image img-fluid"></img>
+                    </div>
+
+                    <div className="clients-logos-section-logo-div-child">
+                        <img src="https://dndesigns.co.in/uploads/pages/social-media-page-neuzen-site-icon.png" className="clients-logos-section-logo-div-child-image img-fluid"></img>
+                    </div>
+
+                    <div className="clients-logos-section-logo-div-child">
+                        <img src="https://dndesigns.co.in/uploads/pages/logoconstLet's-Supp.webp" className="clients-logos-section-logo-div-child-image img-fluid"></img>
+                    </div>
+
+                    <div className="clients-logos-section-logo-div-child">
+                        <img src="https://dndesigns.co.in/uploads/pages/1am.webp" className="clients-logos-section-logo-div-child-image img-fluid"></img>
+                    </div>
+
+                    <div className="clients-logos-section-logo-div-child">
+                        <img src="https://dndesigns.co.in/uploads/pages/social-mia-pagewjednfskeven_logo_transparent.png" className="clients-logos-section-logo-div-child-image img-fluid"></img>
+                    </div>
+
+                    <div className="clients-logos-section-logo-div-child">
+                        <img src="https://dndesigns.co.in/uploads/pages/social-media-page-doodh-soda-logo-Doodh-soda.png" className="clients-logos-section-logo-div-child-image img-fluid"></img>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        {/* Doodh Soda: The New Sip on Your Feed   */}
+        <section className="dodh-soda-the-new-sip-section">
+            <div className="container">
+                <h2 className="dodh-soda-the-new-sip-section-head">Doodh Soda: The New Sip on Your Feed  </h2>
+                <p className="dodh-soda-the-new-sip-section-para"><b>Built From the Ground Up:</b> From brand foundations to a social presence that clicks. </p>
+
+                <div className="dodh-soda-the-new-sip-section-points-div">
+                    <div className="dodh-soda-the-new-sip-section-points-div-child">
+                        <span className="dodh-soda-the-new-sip-section-points-div-child-number">01</span>
+                        <h3 className="dodh-soda-the-new-sip-section-points-div-child-head">Branding</h3>
+                        <p className="dodh-soda-the-new-sip-section-points-div-child-para">Name, identity and brand story built around India's first milk-based soda.</p>
+                    </div>
+
+                    <div className="dodh-soda-the-new-sip-section-points-div-child">
+                        <span className="dodh-soda-the-new-sip-section-points-div-child-number">02</span>
+                        <h3 className="dodh-soda-the-new-sip-section-points-div-child-head">Packaging</h3>
+                        <p className="dodh-soda-the-new-sip-section-points-div-child-para">Three flavours with their own colours, illustrations and taglines, so each can stands out. </p>
+                    </div>
+
+                    <div className="dodh-soda-the-new-sip-section-points-div-child">
+                        <span className="dodh-soda-the-new-sip-section-points-div-child-number">03</span>
+                        <h3 className="dodh-soda-the-new-sip-section-points-div-child-head">Website</h3>
+                        <p className="dodh-soda-the-new-sip-section-points-div-child-para">A D2C storefront to explore flavours, bundles and shop the fizz.</p>
+                    </div>
+
+                    <div className="dodh-soda-the-new-sip-section-points-div-child">
+                        <span className="dodh-soda-the-new-sip-section-points-div-child-number">04</span>
+                        <h3 className="dodh-soda-the-new-sip-section-points-div-child-head">Content</h3>
+                        <p className="dodh-soda-the-new-sip-section-points-div-child-para">Playful visuals and craving-led creatives that show the fizz in every sip. </p>
+                    </div>
+
+                    <div className="dodh-soda-the-new-sip-section-points-div-child">
+                        <span className="dodh-soda-the-new-sip-section-points-div-child-number">05</span>
+                        <h3 className="dodh-soda-the-new-sip-section-points-div-child-head">Social Media</h3>
+                        <p className="dodh-soda-the-new-sip-section-points-div-child-para">Strategy, creative reels and paid campaigns to launch and promote the brand. </p>
+                    </div>
+                </div>
+
+
+                {/* The brand story row */}
+                <div className="row the-brand-story-row">
+
+                    <div className="col-12 col-sm-12 col-md-12 col-lg-7 mt-4">
+                        <div className='the-brand-story-row-col'>
+                            <h3 className='the-brand-story-row-col-head'>Stirring Up Curiosity </h3>
+                            <p className='the-brand-story-row-col-para the-brand-story-row-col-para-bottom'>Milk and soda in one can was always going to raise eyebrows. We stirred up curiosity from the very first post, using a playful, mischievous tone that made "wait, milk soda?" impossible to scroll past. </p>
+
+                             <h3 className='the-brand-story-row-col-head'>Creating Buzz Around the Fizz </h3>
+                            <p className='the-brand-story-row-col-para the-brand-story-row-col-para-bottom'>Instead of simply announcing the product, we gave people something to react to. Our social media marketing services for this D2C launch brought together creative reels, relatable posts and product-led storytelling that invited audiences to comment, share and tag a friend.</p>
+
+                             <h3 className='the-brand-story-row-col-head'>Making a Splash on the Feed </h3>
+                            <p className='the-brand-story-row-col-para'>As a social media marketing agency in India, we gave Doodh Soda a strong start: a recognisable personality, a growing audience and content people actually engage with. Standout moments like the viral reel kept the momentum going.</p> 
+                        </div>
+                    </div>
+
+                    <div className='col-12 col-sm-12 col-md-12 col-lg-5 mt-4'>
+                        <div className='the-brand-story-row-reel-col'>
+                            
+                            <video src="https://dndesigns.co.in/uploads/misc/doodh-soda-viral-reel-social-media.mp4" className='img-fluid the-brand-story-row-reel-col-img-reel' autoPlay muted playsInline loop></video>
+                            
+                            <div className="the-brand-story-row-reel-col-sub-div">
+                                <div className="the-brand-story-row-reel-col-conetnt-div">
+                                    <p className="the-brand-story-row-reel-col-sub-div-the-viral">THE VIRAL REEL</p>
+                                    <span className="the-brand-story-row-reel-col-sub-div-number-view">166k+</span>
+                                    <p className="the-brand-story-row-reel-col-sub-div-view-text">views</p>
+                                </div>
+                                <div>
+                                    <p className="dodh-soda-viral-reel-stats">Shares: 2725+</p>
+                                    <p className="dodh-soda-viral-reel-stats"></p>
+                                    <p className="dodh-soda-viral-reel-stats">Comments: 90+</p>
+                                    {/* <p className="dodh-soda-viral-reel-stats">CTR: 4.41%</p> */}
+                                    <p className="dodh-soda-viral-reel-stats">FOLLOWERS: 2,254</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div className="total-roas-four-section-row">
+                    <div className="total-roas-four-section-col">
+                        <span className="total-roas-four-section-col-number">4X</span>
+                        <p className="total-roas-four-section-col-para">TOTAL ROAS</p>
+                    </div>
+
+                    <div className="total-roas-four-section-col">
+                        <span className="total-roas-four-section-col-number">4.24%</span>
+                        <p className="total-roas-four-section-col-para">AVERAGE ENGAGEMENT RATE</p>
+                    </div>
+
+                    <div className="total-roas-four-section-col">
+                        <span className="total-roas-four-section-col-number">86,967</span>
+                        <p className="total-roas-four-section-col-para">IMPRESSIONS</p>
+                    </div>
+
+                    <div className="total-roas-four-section-col">
+                        <span className="total-roas-four-section-col-number">4.41%</span>
+                        <p className="total-roas-four-section-col-para">CTR</p>
+                    </div>
+
+                    <div className="total-roas-four-section-col">
+                        <span className="total-roas-four-section-col-number">2,254</span>
+                        <p className="total-roas-four-section-col-para">FOLLOWERS</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        {/* TopPostsReels */}
+        <TopPostsReels/>
+
+        {/* Like what you see? Let’s design packaging that gets your product picked. */}
+
+        <section className="like-what-you-see-section">
+            <div className="container">
+                <div className="like-what-you-see-section-container">
+                    <h2 className="like-what-you-see-section-container-head">Like What You See? Let’s Make Your Social Presence Work Harder.  
+We’ll turn your goals into content and campaigns your audience connects with.</h2>
+                    <div className="like-what-you-see-section-container-cta-div">
+                        <Link href="/contact-us" className="like-what-you-see-section-container-cta-div-link">
+                        <span className="like-what-you-see-section-container-cta-div-black">
+                            Start Your Project
+                            <FontAwesomeIcon
+                            icon={faArrowRight}
+                            className="fontAwesomeIcon-right-arrow"
+                            />
+                        </span>
+                        </Link>
+
+                        <Link href="/case-studies" className="like-what-you-see-section-container-cta-div-link">
+                        <span className="like-what-you-see-section-container-cta-div-white">
+                            Explore More Case Studies
+                            <FontAwesomeIcon
+                            icon={faArrowRight}
+                            className="fontAwesomeIcon-right-arrow"
+                            />
+                        </span>
+                        </Link>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        {/* More Social Media Work */}
+
+        <section className="more-social-media-work-section">
+            <div className="container">
+                <h2 className="more-social-media-work-section-head">More Brands, More Stories </h2>
+                <p className="more-social-media-work-section-para">Explore more of the social media work we've created for brands like yours. </p>
+
+                <MoreSocialMediaWork/>
+
+            </div>
+        </section>
+
+
+        {/* Why New Brands Choose Us as Their Social Media Marketing Agency */}
+          {/* The  Craft of Building Distinctive Coffee Brands  section 1*/}
+              <section className='the-craft-building-section'>
+                <div className='container'>
+                  <div className="row">
         
-      />
-    </div>
-  );
+                    <div className='col-12 col-sm-12 col-md-12 col-lg-6 mt-4'>
+                      <div className='the-craft-building-section-col'>
+                      <h2 className='the-craft-building-section-col-head'>Our Social Media Marketing Services</h2>
+                      <p className='the-craft-building-section-col-para'>Social media works best when every piece works together. Our social media marketing services cover the full journey, from the first strategy to the final report, giving your brand one connected approach instead of a set of disconnected posts. </p>
+                      {/* <h3 className='the-craft-building-section-col-label'>Our Coffee Branding Services</h3> */}
+                      <OurCoffeeBranding accordionData={accordionData}/>
+                      
+                      
+                      <Link className="like-what-you-see-cta-section-container-cta like-what-you-see-cta-section-container-cta-craft" href="/contact-us"> <span className="like-what-you-see-cta-section-container-cta-black like-what-you-see-cta-section-container-cta-craft">Start Your Branding Project <FontAwesomeIcon icon={faArrowRight} size="18px" className="fontAwesomeIcon-right-arrow" /></span>
+                     </Link>
+        
+                      </div>
+                    </div>
+        
+                    <div className="col col-12 col-sm-12 col-md-12 col-lg-6 mt-4">
+                      <div className='the-craft-building-section-col the-craft-building-section-col-image-section-col'>
+                        <img src="https://dndesigns.co.in/uploads/pages/Why-New-Brands-Choose-Us-As-Their-Social-Media-Marketing-Agency.webp" className="the-craft-building-section-col-img img-fluid"
+                        alt="Creative branding and visual identity for distinctive coffee brands"></img>
+                      </div>
+                    </div>
+        
+                  </div>
+                </div>
+              </section>
+
+
+        
+
+        {/* Our Social Media Marketing Services */}
+        <section className="our-social-media-stregety-section">
+            <div className="container">
+                <div className="row our-social-media-stregety-section-row">
+                    <div className="col-12 col-sm-12 col-md-12 col-lg-9">
+                        <div className="our-social-media-stregety-section-row-col">
+                        <h2 className="our-social-media-stregety-section-row-head">Why New Brands Choose Us as Their Social Media Marketing Agency</h2>
+                        <p className="our-social-media-stregety-section-row-para">Because we do more than post content. As a branding and social media marketing agency in India, we <Link className="inter-linking-link" href="/brand-identity-design-services">shape your identity</Link>, create content that fits each platform, and run campaigns that reach the right people, all under one roof. </p>
+                        <p className="our-social-media-stregety-section-row-para">Here's what you get when you work with us:</p>
+                        </div>
+                    </div>
+                    <div className="col-12 col-sm-12 col-md-12 col-lg-3">
+                        <div className="our-social-media-stregety-section-row-col-btn">
+                        <Link href="/contact-us" className="like-what-you-see-section-container-cta-div-link">
+                        <span className="like-what-you-see-section-container-cta-div-black">
+                            Start Your Project
+                            <FontAwesomeIcon
+                            icon={faArrowRight}
+                            className="fontAwesomeIcon-right-arrow"
+                            />
+                        </span>
+                        </Link>
+                        </div>
+                    </div>
+                </div>
+                <OurSocialMediaMaketingServices/>
+            </div>
+        </section>
+
+        {/* how we work */}
+        <HowWeWork/>
+
+        
+
+
+              {/* Find the Right Way to Get Started */}
+              <section className='find-the-right-started-section'>
+                <div className="container">
+                    <h2 className="find-the-right-started-section-head">
+                        Find the Right Way to Get Started
+                    </h2>
+
+                    <div className="row find-the-right-started-section-row">
+                        <div className="col-12 col-sm-12 col-md-12 col-lg-4 mt-4">
+                            <div className='find-the-right-started-section-row-col-white'>
+                                <p className="find-the-right-started-section-row-col-white-label-white">LAUNCH</p>
+                                <div className="find-the-right-started-section-row-col-white-bottom-div">
+                                    <h3 className="find-the-right-started-section-row-col-white-head-white">One-Time Launch Campaign</h3>
+                                    <p className="find-the-right-started-section-row-col-white-para-white">Making a brand debut? Get started with a focused social media launch campaign that introduces your brand to the right audience and creates excitement. </p>
+                                </div>
+                            </div>
+                        </div>
+
+                            <div className="col-12 col-sm-12 col-md-12 col-lg-4 mt-4">
+                            <div className='find-the-right-started-section-row-col-black'>
+                                <p className="find-the-right-started-section-row-col-white-label-black">BUILD</p>
+                                <div className="find-the-right-started-section-row-col-black-bottom-div">
+                                    <h3 className="find-the-right-started-section-row-col-black-head-black">Monthly Social Media Management</h3>
+                                    <p className="find-the-right-started-section-row-col-black-para-black">Keep your brand active and engaging with planned content, creative reels, community management and regular performance tracking.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                            <div className="col-12 col-sm-12 col-md-12 col-lg-4 mt-4">
+                            <div className='find-the-right-started-section-row-col-white'>
+                                <p className="find-the-right-started-section-row-col-white-label-white">ACCELERATE </p>
+                                <div className="find-the-right-started-section-row-col-white-bottom-div">
+                                    <h3 className="find-the-right-started-section-row-col-white-head-white">Social Media, Paid Ads and Creators</h3>
+                                    <p className="find-the-right-started-section-row-col-white-para-white">Take your existing social presence further with targeted advertising, relevant creator collaborations and campaigns designed to expand your reach.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+              </section>
+
+
+
+              {/* book a call */}
+              <section className="book-a-direct-call-social-media">
+              <BookDirectCallCTA/>
+              </section>
+
+
+                 {/* faqs */}
+                    <section className="faqs">
+                      <Faqs title="CONTACT FAQs" leftFaqs={leftFaqs} rightFaqs={rightFaqs} />
+                      
+                    </section>
+              
+                    {/* Form */}
+                    <Form FormHead={FormHead} FormPara={FormPara} />
+                    
+        
+
+
+
+
+        </div>
+        
+    );
 }
 
-export default page;
+export default Page;

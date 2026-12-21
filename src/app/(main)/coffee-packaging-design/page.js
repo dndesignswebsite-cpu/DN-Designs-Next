@@ -119,7 +119,13 @@ const Page = async() => {
   let pageHeroimgurl = [
     "https://dndesigns.co.in/uploads/pages/coffee-A-1AM-Classic-Cold.jpg",
     "https://dndesigns.co.in/uploads/pages/coffee-C-Been-Green-Classic.jpg",
-    "https://dndesigns.co.in/uploads/pages/coffee-B-POURR-Original.jpg",
+
+    // "https://dndesigns.co.in/uploads/pages/coffee-B-POURR-Original.jpg",
+    ["img","https://dndesigns.co.in/uploads/pages/coffee-B-POURR-Original.jpg"],
+
+
+
+
     "https://dndesigns.co.in/uploads/pages/coffee-E-1AM-Range.jpg",
      "https://dndesigns.co.in/uploads/pages/coffee-F-Been-Green-Range.jpg",
     "https://dndesigns.co.in/uploads/pages/coffee-D-POURR-Range.jpg",
