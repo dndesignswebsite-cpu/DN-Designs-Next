@@ -185,6 +185,7 @@
 .the-brand-story-row-col{
     padding: 40px;
     background-color: #202020;
+    height: 100%;
 }
 
 .the-brand-story-row-col-head{
@@ -215,7 +216,7 @@ padding-bottom: 30px;
 }
 
 .the-brand-story-row-reel-col-img-reel{
-    width: 62%;
+    width: 56%;
 }
 
 .the-brand-story-row-reel-col-sub-div{
