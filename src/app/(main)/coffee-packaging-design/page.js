@@ -464,31 +464,31 @@ const Page = async() => {
           <h3 className="from-first-brew-final-row-main-head">Our Process: From First Brew to Final Brand</h3>
           <div className='from-first-brew-final-row'>
             <div className='from-first-brew-final-row-col'>
-              <span className="from-first-brew-final-row-col-number">01 : </span>
+              <span className="from-first-brew-final-row-col-number">01  </span>
               <h4 className='from-first-brew-final-row-col-head'>Understand</h4>
               <p className='from-first-brew-final-row-col-para'>Your coffee product, its USP, target audience & market. </p>
             </div>
 
             <div className='from-first-brew-final-row-col'>
-              <span className="from-first-brew-final-row-col-number">02:</span>
+              <span className="from-first-brew-final-row-col-number">02</span>
               <h4 className='from-first-brew-final-row-col-head'> Strategise</h4>
               <p className='from-first-brew-final-row-col-para'>Market positioning, brand story and creative direction.</p>
             </div>
 
             <div className='from-first-brew-final-row-col'>
-              <span className="from-first-brew-final-row-col-number">03:</span>
+              <span className="from-first-brew-final-row-col-number">03</span>
               <h4 className='from-first-brew-final-row-col-head'>Create</h4>
               <p className='from-first-brew-final-row-col-para'>Brand name, logo, typography and visual identity.</p>
             </div>
 
             <div className='from-first-brew-final-row-col'>
-              <span className="from-first-brew-final-row-col-number">04 : </span>
+              <span className="from-first-brew-final-row-col-number">04  </span>
               <h4 className='from-first-brew-final-row-col-head'>Design</h4>
               <p className='from-first-brew-final-row-col-para'>Bringing the identity to life across coffee bags, labels and packaging.</p>
             </div>
 
             <div className='from-first-brew-final-row-col'>
-              <span className="from-first-brew-final-row-col-number">05 :</span>
+              <span className="from-first-brew-final-row-col-number">05 </span>
               <h4 className='from-first-brew-final-row-col-head'> Deliver</h4>
               <p className='from-first-brew-final-row-col-para'>Finalising production-ready artwork, ready for the shelf.</p>
             </div>

@@ -74,6 +74,13 @@ const nextConfig = {
       },
 
 
+        
+      {
+        source: "/web-designing-services-in-india",
+        destination: "/web-design",
+        permanent: true, // true = 301, false = 302
+      },
+
       
       {
         source: "/blog/packaging-design-agency-in-mumbai-to-get-a-wow-packaging",

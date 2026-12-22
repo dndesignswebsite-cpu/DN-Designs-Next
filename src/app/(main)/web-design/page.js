@@ -24,7 +24,7 @@ export async function generateMetadata() {
   await connectDB();
   let seo;
   try {
-    seo = await getPageById("web-designing-services-in-india", null, false);
+    seo = await getPageById("web-design", null, false);
   } catch (error) {
     return {
       title: "Web Designing Services in India",
@@ -75,7 +75,7 @@ async function page() {
   await connectDB();
   let pageData;
   try {
-    pageData = await getPageById("web-designing-services-in-india", null, true);
+    pageData = await getPageById("web-design", null, true);
   } catch (error) {
     notFound();
   }
@@ -206,7 +206,7 @@ async function page() {
       {/* schema */}
       {cleanSchema && (
         <script
-          key={`schema-page-${pageData._id || "web-designing-services-in-india"}`}
+          key={`schema-page-${pageData._id || "web-design"}`}
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: cleanSchema }}
         />

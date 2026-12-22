@@ -15,6 +15,25 @@ import Script from "next/script";
 
 // fonts for bratt case study
 
+
+const fraunces_italic = localFont({
+   src: "../../public/fonts/Fraunces_72pt_Soft-Light.woff2",
+  variable: "--font-fraunces_italic",
+  display: "swap",
+  preload: true,
+  adjustFontFallback: false,
+});
+
+
+const fraunces_italic_italic = localFont({
+   src: "../../public/fonts/Fraunces_72pt_Soft-LightItalic.woff2",
+  variable: "--font-fraunces_italic_italic",
+  display: "swap",
+  preload: true,
+  adjustFontFallback: false,
+});
+
+
 const barlow = localFont({
    src: "../../public/fonts/barlow.woff2",
   variable: "--font-barlow",
@@ -142,7 +161,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${roboto.variable}  ${letsupfont.variable}  ${OutfitRegular.variable} ${OutfitLight.variable} ${helvetica.variable} ${neutronicBold.variable} ${montserrat.variable} ${blare.variable} ${barlow.variable}`}
+      className={`${roboto.variable}  ${letsupfont.variable}  ${OutfitRegular.variable} ${OutfitLight.variable} ${helvetica.variable} ${neutronicBold.variable} ${montserrat.variable} ${blare.variable} ${barlow.variable} ${fraunces_italic.variable} ${fraunces_italic_italic.variable}`}
     >
       <body suppressHydrationWarning>
         {/* =========================
