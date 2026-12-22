@@ -552,3 +552,10 @@ font-weight: 300;
 font-style: italic;
 }
 
+.shelf-full-card{
+  border-bottom: none;
+   border-right: none;
+    border-left: none;
+    border-radius: 0;
+}
+
