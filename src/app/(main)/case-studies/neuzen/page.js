@@ -264,7 +264,7 @@ export default async function Page() {
             <h2 className="big rv"><span className="label hk" style={{ marginBottom: "20px" }}>06 · Brand typography and tone of voice</span>Two typefaces. <i>One calm voice.</i></h2>
             <figure className="tvh rv">
               <img src="https://dndesigns.co.in/uploads/pages/neuzen-case-study-image-window.webp" alt="A woman sits calmly on the floor by a bright window, a Neuzen can beside her" loading="lazy" />
-              <figcaption><small>Headline · Behind The Nineties, light italic</small><span className="tvh-line">Let the focus flow.</span><span className="tvh-sub">Mental clarity, by the milligram.</span><span className="tvh-desc">MENTAL CLARITY · 250 ML</span></figcaption>
+              <figcaption className="tvh-rv-neuzen"><small>Headline · Behind The Nineties, light italic</small><span className="tvh-line">Let the focus flow.</span><span className="tvh-sub">Mental clarity, by the milligram.</span><span className="tvh-desc">MENTAL CLARITY · 250 ML</span></figcaption>
             </figure>
             <div className="tvc">
               <figure className="rv">

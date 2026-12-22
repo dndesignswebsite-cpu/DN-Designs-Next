@@ -559,3 +559,30 @@ font-style: italic;
     border-radius: 0;
 }
 
+.topbar-container{
+ width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  box-sizing: border-box;
+  max-width: 1300px;
+}
+
+@media(max-width:1300px){
+  .topbar-container{
+    padding: 0 12px;
+  }
+}
+
+
+@media(max-width:991px){
+  .tvh-rv-neuzen{
+    background: #202020 ;
+    padding:20px !important;
+    color: #fff !important;
+  }
+}
+
+
+
+
+

@@ -28,8 +28,8 @@ export default function TopBar() {
   }, []);
 
   return (
-    <div ref={barRef} className="topbar">
-      <div className='container d-flex justify-content-between'>
+    <div ref={barRef} className="topbar px-0">
+      <div className='topbar-container  d-flex justify-content-between'>
       <span className="brand"  rel="noopener">DN Designs</span>
       <span>Case study · Neuzen</span>
       </div>
