@@ -434,10 +434,10 @@ export default function Header() {
                   <ul className={`${styles["nav-main-links"]}`}>
                     <li>
                       <Link
-                        href="/web-designing-services-in-india"
+                        href="/web-design"
                         onClick={handleLinkClick}
                         className={`${styles["header-solo-link"]} ${
-                          pathname === "/web-designing-services-in-india"
+                          pathname === "/web-design"
                             ? styles["active"]
                             : ""
                         }`}
@@ -1371,7 +1371,7 @@ export default function Header() {
                       <ul className={`${styles["nav-main-links"]}`}>
                          <li>
                           <Link
-                            href="/web-designing-services-in-india"
+                            href="/web-design"
                             onClick={handleLinkClick}
                             className={`${styles["header-solo-link"]}`}
                           >

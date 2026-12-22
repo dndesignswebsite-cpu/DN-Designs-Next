@@ -221,17 +221,17 @@ export default async function Page() {
               </div>
             </div>
             <div className="cards" id="cards">
-              <div className="card">
+              <div className="card shelf-full-card">
                 <span className="n">CHALLENGE 1</span>
                 <h3>A shelf full of loud</h3>
                 <p>Every energy drink in the fridge shouts. Neuzen, a calm focus drink, had to win by being the quiet one.</p>
               </div>
-              <div className="card">
+              <div className="card shelf-full-card">
                 <span className="n">CHALLENGE 2</span>
                 <h3>Focus is invisible</h3>
                 <p>Mental clarity is a feeling. The brand had to make it something you can see on a can.</p>
               </div>
-              <div className="card">
+              <div className="card shelf-full-card">
                 <span className="n">CHALLENGE 3</span>
                 <h3>Proof over promise</h3>
                 <p>Shoppers distrust “focus blends”. DN Designs chose to print the dose, not hide it.</p>
