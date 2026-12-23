@@ -8,6 +8,7 @@ import { notFound } from "next/navigation";
 import connectDB from "@/lib/config/database.js";
 import { getPageById } from "@/lib/services/pageService.js";
 import ContactPageForm from "@/Components/ContactPageFormV1/ContactPageForm";
+import TrackedContactLink from "@/Components/TrackedContactLink";
 
 // meta data
 export async function generateMetadata() {
@@ -118,7 +119,19 @@ async function page() {
               </div>
               <div className="contact-info-col-text-div">
                 <p className="contact-info-col-text-div-label">Email</p>
-                <p className="contact-info-col-text-div-para-desc"><a href="mailto:info@dndesigns.co.in">info@dndesigns.co.in</a></p>
+                <p className="contact-info-col-text-div-para-desc">
+                  {/* <a href="mailto:info@dndesigns.co.in">info@dndesigns.co.in</a> */}
+
+                  <TrackedContactLink
+                    href="mailto:info@dndesigns.co.in"
+                    clickType="email"
+                    contactValue="info@dndesigns.co.in"
+                  >
+                    info@dndesigns.co.in
+                  </TrackedContactLink>
+                  
+                  
+                  </p>
               </div>
             </div>
           </div>
@@ -130,7 +143,26 @@ async function page() {
               </div>
               <div className="contact-info-col-text-div">
                 <p className="contact-info-col-text-div-label">Mobile Number</p>
-                <p className="contact-info-col-text-div-para-desc contact-info-col-text-div-para-desc-number"><a href="tel:+91 9416011100">+91 9416011100</a>, <a href="tel:+91 7206605872">+91 7206605872</a></p>
+                <p className="contact-info-col-text-div-para-desc contact-info-col-text-div-para-desc-number">
+                  {/* <a href="tel:+91 9416011100">+91 9416011100</a>, */}
+                  <TrackedContactLink
+  href="tel:+919416011100"
+  clickType="phone"
+  contactValue="+91 941 601 1100"
+>
+  +91 9416011100
+</TrackedContactLink>,
+                  
+                   {/* <a href="tel:+91 7206605872">+91 7206605872</a> */}
+                   <TrackedContactLink
+  href="tel:+91 7206605872"
+  clickType="phone"
+  contactValue="+91 7206605872"
+>
+  +91 7206605872
+</TrackedContactLink>
+                  
+                  </p>
               </div>
             </div>
           </div>

@@ -17,6 +17,7 @@ import {
   faLinkedin,
   faBehance,
 } from "@fortawesome/free-brands-svg-icons";
+import TrackedContactLink from "@/Components/TrackedContactLink";
 
 const TRANSITION_DURATION = 1000;
 
@@ -915,11 +916,25 @@ export default function Header() {
                     <p>+91 720 660 5872</p> */}
 
                     <p className={`${styles["header-desktop-mobile-number"]}`}>
-                      <a href="tel:+91 9416011100">+91 941 601 1100</a>
+                      {/* <a href="tel:+91 9416011100">+91 941 601 1100</a> */}
+                      <TrackedContactLink
+  href="tel:+91 9416011100"
+  clickType="phone"
+  contactValue="+91 941 601 1100"
+>
+  +91 941 601 1100
+</TrackedContactLink>
                     </p>
 
                     <p className={`${styles["header-desktop-mobile-number"]}`}>
-                      <a href="tel:+917206605872">+91 720 660 5872</a>
+                      {/* <a href="tel:+917206605872">+91 720 660 5872</a> */}
+                       <TrackedContactLink
+  href="tel:+917206605872"
+  clickType="phone"
+  contactValue="+91 720 660 5872"
+>
+  +91 720 660 5872
+</TrackedContactLink>
                     </p>
                   </div>
                 </div>
@@ -940,9 +955,16 @@ export default function Header() {
                     </span>
                     {/* <p>info@dndesigns.co.in</p> */}
                     <p>
-                      <a href="mailto:info@dndesigns.co.in">
+                      {/* <a href="mailto:info@dndesigns.co.in">
                         info@dndesigns.co.in
-                      </a>
+                      </a> */}
+                        <TrackedContactLink
+                        href="mailto:info@dndesigns.co.in"
+                        clickType="email"
+                        contactValue="info@dndesigns.co.in"
+                      >
+                        info@dndesigns.co.in
+                      </TrackedContactLink>
                     </p>
                   </div>
                 </div>
