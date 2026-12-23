@@ -2,6 +2,7 @@ import React from 'react'
 import "./DNFooterNew.css"
 import Link from 'next/link'
 import DNNewFooterLogo from './DNNewFooterLogo'
+import TrackedContactLink from "@/Components/TrackedContactLink";
 
 function DNFooterNew() {
   return (
@@ -11,7 +12,16 @@ function DNFooterNew() {
             <div className='DNFooterNew-head-div'>
                 <p className='DNFooterNew-head'>Your Brand. Our Expertise.
                     Let’s Build Something Worth Noticing.</p>
-                <p className='DNFooterNew-para DNFooterNew-para-mail'><a href="mailto:info@dndesigns.co.in">info@dndesigns.co.in</a></p>
+                <p className='DNFooterNew-para DNFooterNew-para-mail'>
+                  {/* <a href="mailto:info@dndesigns.co.in">info@dndesigns.co.in</a> */}
+                  <TrackedContactLink
+  href="mailto:info@dndesigns.co.in"
+  clickType="email"
+  contactValue="info@dndesigns.co.in"
+>
+  info@dndesigns.co.in
+</TrackedContactLink>
+                  </p>
             </div>
 
 
@@ -78,9 +88,27 @@ function DNFooterNew() {
               <div className='col-12 col-sm-12 col-md-6 col-lg-3 DNFooterNew-footer-list-div mt-4 order-3 order-md-4'>
               <p className='DNFooterNew-footer-list-label'>Contact Us</p>
               <ul className='DNFooterNew-footer-list-item-div'>
-                 <li className='DNFooterNew-footer-list-item'><a href="tel:+919416011100"> +91 941 601 1100 </a></li>
+                 <li className='DNFooterNew-footer-list-item'>
+                  {/* <a href="tel:+919416011100"> +91 941 601 1100 </a> */}
+                  <TrackedContactLink
+  href="tel:+919416011100"
+  clickType="phone"
+  contactValue="+91 941 601 1100"
+>
+  +91 941 601 1100
+</TrackedContactLink>
+                 </li>
 
-                 <li className='DNFooterNew-footer-list-item'> <a href="tel:+91 7206605872"> +91 720 660 5872 </a></li>
+                 <li className='DNFooterNew-footer-list-item'> 
+                  {/* <a href="tel:+91 7206605872"> +91 720 660 5872 </a> */}
+                  <TrackedContactLink
+  href="tel:+917206605872"
+  clickType="phone"
+  contactValue="+91 720 660 5872"
+>
+  +91 720 660 5872
+</TrackedContactLink>
+                 </li>
                   
                   <li className='DNFooterNew-footer-list-item web-designing-services-in-india-address'>
                    <a

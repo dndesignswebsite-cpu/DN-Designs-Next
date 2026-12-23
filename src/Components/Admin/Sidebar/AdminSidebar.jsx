@@ -21,6 +21,7 @@ import {
   faPlus,
   faImage,
   faComments,
+  faChartLine,
 } from "@fortawesome/free-solid-svg-icons";
 import "./AdminSidebar.css";
 
@@ -116,6 +117,12 @@ export default function AdminSidebar({ user, onLogout, collapsed, onToggle }) {
   path: "/admin/chats",
   icon: faComments,
   label: "Chats",
+  show: true,
+},
+{
+  path: "/admin/tracking",
+  icon: faChartLine,
+  label: "Tracking",
   show: true,
 },
     {
