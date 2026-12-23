@@ -554,7 +554,7 @@ export async function generateMetadata() {
             <div className='col-12 col-sm-12 col-md-12 col-lg-6'>
               <div className='how-we-approach-section-col-content'>
                 
-                <h2 className='how-we-approach-section-col-head'>Creating Better Website Experiences for Your Customers</h2>
+                <h2 className='how-we-approach-section-col-head'>Creating Better Website Experiences</h2>
                 <p className='how-we-approach-section-col-para'>A confusing website can cost you enquiries. A well-designed one makes it easy for visitors to understand who you are, find what they need and take action. That is the kind of website we build. These are the elements we focus on: </p>
                 <ul className='how-we-approach-section-col-list'>
                   <li className='how-we-approach-section-col-list-item'><b>Visual Consistency:</b> Consistent typography, colours and imagery make your brand recognisable.</li>
@@ -588,8 +588,8 @@ export async function generateMetadata() {
             <div className='col-12 col-sm-12 col-md-12 col-lg-6 order-2 order-lg-1'>
               <div className='how-we-approach-section-col-content'>
                 
-                <h2 className='how-we-approach-section-col-head'>Built on a Strong Technical Foundation </h2>
-                <p className='how-we-approach-section-col-para'>A positive user experience goes beyond visual appeal and useful information. A website also needs a strong technical foundation so it is easy to find, loads quickly and protects visitors' data. Here is what our web designers in Hyderabad focus on during development: </p>
+                <h2 className='how-we-approach-section-col-head'>Strong Technical Foundation </h2>
+                <p className='how-we-approach-section-col-para'>A website also needs a strong technical foundation so it is easy to find, loads quickly and protects visitors' data. Here is what our web designers in Hyderabad focus on during development: </p>
                 <ul className='how-we-approach-section-col-list'>
                   <li className='how-we-approach-section-col-list-item'><b>Technical SEO:</b> Search-friendly URLs, metadata and logical page structures help search engines understand your website's content. </li>
                   <li className='how-we-approach-section-col-list-item'><b>Loading Performance:</b> Optimised images, clean code and efficient hosting help pages load faster. </li>
@@ -635,19 +635,13 @@ export async function generateMetadata() {
         </div>
       </section>
 
-
-
-
-
-
-   
-
-
       {/* book a call with founder */}
        <BookDirectCallCTA/>
 
+
+
        {/* Packaging Design for Indian & International Consumers */}
-       <section className='packaging-design-india-consumers-section'>
+       {/* <section className='packaging-design-india-consumers-section'>
         <div className='container-fl'>
           <div className='row g-0'>
 
@@ -664,7 +658,7 @@ export async function generateMetadata() {
 
                   <p className='packaging-design-india-consumers-section-col-para'><b>Research & Discovery <FontAwesomeIcon
                               icon={faArrowRight}
-                              // className="fontAwesomeIcon-right-arrow"
+                            
                             /> 
                     {" "} Website Architecture <FontAwesomeIcon
                                          icon={faArrowRight}
@@ -692,7 +686,29 @@ export async function generateMetadata() {
 
           </div>
         </div>
+       </section> */}
+
+
+        {/* Key Elements of Effective Packaging Design */}
+        <section className='key-elements-effective-section'>
+        <div className='container'>
+          <div className='key-elements-effective-section-container'>
+            <h2 className='key-elements-effective-section-container-heading'>From Research to Website Launch</h2>
+            <p className='key-elements-effective-section-container-para'>Every successful website starts with a clear plan. As a website design company in Hyderabad, we take your project from initial research through design, development and testing, keeping it aligned with your brand and business goals. Our process includes:</p>
+            <div className='key-elements-effective-section-span-div'>
+              <span className='key-elements-effective-section-span'>Research & Discovery </span>
+              <span className='key-elements-effective-section-span'>Website Architecture</span>
+              <span className='key-elements-effective-section-span'>UI/UX Design</span>
+              <span className='key-elements-effective-section-span'>Content Integration </span>
+              <span className='key-elements-effective-section-span'> Development</span>
+              <span className='key-elements-effective-section-span'>Testing</span>
+              <span className='key-elements-effective-section-span'>Website Launch</span>
+              {/* <span className='key-elements-effective-section-span'>Animation</span> */}
+            </div>
+          </div>
+        </div>
        </section>
+ 
 
           {/* Packaging Design Across Industries */}
       <section className='packaging-design-across-section'>
