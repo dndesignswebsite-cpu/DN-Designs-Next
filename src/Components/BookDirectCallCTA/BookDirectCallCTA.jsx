@@ -5,7 +5,7 @@ import BookDirectCTABtn from '../BookDirectCTABtn/BookDirectCTABtn'
 function BookDirectCallCTA() {
   return (
     <div>
-     {/* book a direct call section */}
+     {/* book a  direct call section */}
      <section className="book-a-direct-call-section">
         <div className='container'>
         <div className='book-a-direct-call-row'>
