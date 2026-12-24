@@ -789,7 +789,6 @@ const Page = async () => {
 
 
       {/* Like what you see? Let’s design packaging that gets your product picked. */}
-
       <section className="like-what-you-see-section">
         <div className="container">
           <div className="like-what-you-see-section-container">

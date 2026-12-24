@@ -21,6 +21,7 @@ import BrandAuditSwipperHome from '@/Components/BrandAuditSwipperHome/BrandAudit
 
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
+import BookDirectCTABtn from '@/Components/BookDirectCTABtn/BookDirectCTABtn';
 
 
 
@@ -636,7 +637,32 @@ export async function generateMetadata() {
       </section>
 
       {/* book a call with founder */}
-       <BookDirectCallCTA/>
+       {/* <BookDirectCallCTA/> */}
+
+
+       {/* Like what you see? Let’s design packaging that gets your product picked. */}
+             <section className="like-what-you-see-section">
+               <div className="container">
+                 <div className="like-what-you-see-section-container">
+                   <h2 className="like-what-you-see-section-heading">
+                     Your Website Could Be {" "}
+                     <span className="like-what-you-see-section-heading-span">
+                       {" "}
+                       Our Next Favourite
+                     </span>
+                   </h2>
+                   <Link href="/contact-us">
+                     <span className="like-what-you-see-section-button">
+                       Start Your Project
+                       <FontAwesomeIcon
+                         icon={faArrowRight}
+                         className="fontAwesomeIcon-right-arrow"
+                       />{" "}
+                     </span>
+                   </Link>
+                 </div>
+               </div>
+             </section>
 
 
 
@@ -801,6 +827,39 @@ export async function generateMetadata() {
           </div>
         </div>
       </section>
+
+
+
+      {/* cta */}
+
+
+      <section className="book-a-direct-call-section">
+              <div className='container'>
+              <div className='book-a-direct-call-row'>
+                  <div className='row '>
+                  <div className='col-12 col-sm-12 col-md-12 col-lg-6'>
+                      <div className='book-a-direct-call-col'>
+                      
+                          <h2 className="book-a-direct-call-col-main-head">Book a Call With <br></br>  <span className='book-a-direct-call-col-main-head-span'>Our Founders</span></h2>
+                      </div>
+                  </div>
+                  <div className='col-12 col-sm-12 col-md-12 col-lg-6'>
+                  <div className='book-a-direct-call-col'>
+                      <p className='book-a-direct-call-col-para-desc'>
+                          Have a website project in mind? Let's discuss your design requirements and development needs.
+                      </p>
+                      <div>
+                      <BookDirectCTABtn/>
+                      
+                      </div>
+                  </div>
+                  </div>
+      </div>
+                  </div>
+              </div>
+           </section>
+
+      {/* black cta*/}
 
 
        
