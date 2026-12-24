@@ -215,7 +215,7 @@ export async function generateMetadata() {
     description: "Custom website designs that reflect your brand and attract customers.",
     image:
       "https://dndesigns.co.in/uploads/pages/New-Website-Design-new-website-design.jpg",
-    alt: "FMCG product packaging design for brands in Gurgaon",
+    alt: "Custom website design services for Hyderabad businesses",
     theme: "dark",
   },
 
@@ -229,7 +229,7 @@ export async function generateMetadata() {
     description: "Refresh your outdated website for easier navigation and better engagement.",
     image:
       "https://dndesigns.co.in/uploads/pages/website-design-hyderabad-Website-Redesign.jpg",
-    alt: "Food and beverage packaging design for Gurgaon brands",
+    alt: "Website redesign services for Hyderabad businesses",
     theme: "light",
   },
 
@@ -243,7 +243,7 @@ export async function generateMetadata() {
     description: "Online stores with easy product browsing and secure, simple checkout.",
     image:
       "https://dndesigns.co.in/uploads/pages/E-commerce-Website-Development.jpg",
-    alt: "Health and wellness product packaging design",
+    alt: "E-commerce website development for online businesses",
     theme: "dark",
   },
 
@@ -257,7 +257,7 @@ export async function generateMetadata() {
     description: "Easily update text, images and pages yourself, without any coding.",
     image:
       "https://dndesigns.co.in/uploads/pages/hyderabad-CMS-Website-Development.jpg",
-    alt: "Skincare, cosmetic and beauty packaging design",
+    alt: "CMS website development and content management solutions",
     theme: "light",
   },
 
@@ -271,7 +271,7 @@ export async function generateMetadata() {
     description: "Improve search visibility and attract more relevant visitors and enquiries.",
     image:
       "https://dndesigns.co.in/uploads/pages/hyderbad-SEO-Services.jpg",
-    alt: "Jewellery packaging design for premium brands",
+    alt: "SEO services to improve website visibility in search results",
     theme: "dark",
   },
 
@@ -331,7 +331,7 @@ export async function generateMetadata() {
             
             <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div">
               <div className="port-div">
-                <img src="https://dndesigns.co.in/uploads/pages/Lets-Supp-website-design-in-hrdreabad.webp" className="img-fluid" alt="Nectarpure whey protein brand packaging designed by DN Designs"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Lets-Supp-website-design-in-hrdreabad.webp" className="img-fluid" alt="Let's Supp website design by DN Designs"></img>
                 <div className="port-content">
                   <div className="potfolio-div-btns">
                     <div className="port-div-headg">
@@ -347,7 +347,7 @@ export async function generateMetadata() {
 
             <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div">
               <div className="port-div">
-                <img src="https://dndesigns.co.in/uploads/pages/Doodh-Soda-website-design-in-hrdreabad.webp" className="img-fluid" alt="Let's Supp nutraceutical brand identity and packaging design"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Doodh-Soda-website-design-in-hrdreabad.webp" className="img-fluid" alt="Doodh Soda website design by DN Designs"></img>
                 <div className="port-content">
                   <div className="potfolio-div-btns">
                     <div className="port-div-headg">
@@ -367,7 +367,7 @@ export async function generateMetadata() {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Rosnax-website-design-in-hrdreabad.webp"
                   className="img-fluid"
-                 alt="Wlue's makhana snack packaging with retro superhero branding"/>
+                 alt="Rosnax website design by DN Designs"/>
                 <div className="port-content">
                   <div className="potfolio-div-btns">
                     <div className="port-div-headg">
@@ -398,7 +398,7 @@ export async function generateMetadata() {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Brrat-website-design-in-hrdreabad.webp"
                   className="img-fluid"
-                 alt="Wlue's makhana snack packaging with retro superhero branding"/>
+                 alt="Brrat website design by DN Designs"/>
                 <div className="port-content">
                   <div className="potfolio-div-btns">
                     <div className="port-div-headg">
@@ -416,7 +416,7 @@ export async function generateMetadata() {
 
             <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
               <div className="port-div">
-                <img src="https://dndesigns.co.in/uploads/pages/The-Perfect-Essentials-website-design-in-hrdreabad.webp" className="img-fluid" alt="Pureluxe premium protein bar packaging and brand identity"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/The-Perfect-Essentials-website-design-in-hrdreabad.webp" className="img-fluid" alt="The Perfect Essentials website design by DN Designs"></img>
                 <div className="port-content">
                   <div className="potfolio-div-btns">
                     <div className="port-div-headg">
@@ -433,7 +433,7 @@ export async function generateMetadata() {
 
             <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div">
               <div className="port-div">
-                <img src="https://dndesigns.co.in/uploads/pages/Sisters-website-design-in-hrdreabad.webp" className="img-fluid" alt="Fluke functional energy drink can and brand identity design"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Sisters-website-design-in-hrdreabad.webp" className="img-fluid" alt="3Sisters website design by DN Designs"></img>
                 <div className="port-content">
                   <div className="potfolio-div-btns">
                     <div className="port-div-headg">
@@ -452,7 +452,7 @@ export async function generateMetadata() {
            <div className="row port-row">
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                        <img src="https://dndesigns.co.in/uploads/pages/Natures-Balance-website-design-in-hrdreabad.webp" className="img-fluid" alt="Kozu caffeinated water bottle branding and packaging design"></img>
+                        <img src="https://dndesigns.co.in/uploads/pages/Natures-Balance-website-design-in-hrdreabad.webp" className="img-fluid" alt="Nature's Balance website design by DN Designs"></img>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -470,7 +470,7 @@ export async function generateMetadata() {
               
                   <div className="col-12 col-md-12 col-lg-4 px-2 port-main-div ">
                     <div className="port-div">
-                      <img src="https://dndesigns.co.in/uploads/pages/Been-Green-website-design-in-hrdreabad.webp" className="img-fluid" alt="Brrat energy drink can packaging and visual identity"/>
+                      <img src="https://dndesigns.co.in/uploads/pages/Been-Green-website-design-in-hrdreabad.webp" className="img-fluid" alt="Been Green website design by DN Designs"/>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -490,7 +490,7 @@ export async function generateMetadata() {
                     <div className="port-div">
                       
             {/* <video src="https://dndesigns.co.in/uploads/videos/doodhsodavideoforindustrypageswjendewjdb.mp4" playsInline autoPlay muted loop className="img-fluid"></video> */}
-            <img src="https://dndesigns.co.in/uploads/pages/Fluke-Energy-website-design-in-hrdreabad.webp" className="img-fluid" alt="Brrat energy drink can packaging and visual identity"/>
+            <img src="https://dndesigns.co.in/uploads/pages/Fluke-Energy-website-design-in-hrdreabad.webp" className="img-fluid" alt="Fluke Energy website design by DN Designs"/>
                       <div className="port-content">
                         <div className="potfolio-div-btns">
                           <div className="port-div-headg">
@@ -508,6 +508,29 @@ export async function generateMetadata() {
         </div>
       </section>
 
+      <section className="like-what-you-see-section">
+               <div className="container">
+                 <div className="like-what-you-see-section-container">
+                   <h2 className="like-what-you-see-section-heading">
+                     Your Website Could Be {" "}
+                     <span className="like-what-you-see-section-heading-span">
+                       {" "}
+                       Our Next Favourite
+                     </span>
+                   </h2>
+                   <Link href="/contact-us">
+                     <span className="like-what-you-see-section-button">
+                       Start Your Project
+                       <FontAwesomeIcon
+                         icon={faArrowRight}
+                         className="fontAwesomeIcon-right-arrow"
+                       />{" "}
+                     </span>
+                   </Link>
+                 </div>
+               </div>
+             </section>
+
 
       {/* Why You Should Work With Us */}
       <section className='why-you-should-work-section'>
@@ -517,7 +540,7 @@ export async function generateMetadata() {
 
                 <div className='col-12 col-sm-12 col-md-12 col-lg-6 mt-4'>
                     <div className='why-you-should-work-section-col'>
-                        <img src="https://dndesigns.co.in/uploads/avatars/Web-Designing-Company-in-Hyderabad-for-Diverse-Businesses.jpg" className='why-you-should-work-section-img img-fluid' alt="Gurgaon’s expanding commercial landscape and business environment"></img>
+                        <img src="https://dndesigns.co.in/uploads/avatars/Web-Designing-Company-in-Hyderabad-for-Diverse-Businesses.jpg" className='why-you-should-work-section-img img-fluid' alt="Web design services for businesses across different industries in Hyderabad"></img>
                     </div>
                 </div>
 
@@ -548,7 +571,7 @@ export async function generateMetadata() {
           <div className='row how-we-approach-section-row g-0'>
             <div className='col-12 col-sm-12 col-md-12 col-lg-6'>
               <div className='how-we-approach-section-col'>
-                <img src="https://dndesigns.co.in/uploads/pages/Creating-Better-Website-Experiences-for-Your-Customers.jpg" className='img-fluid' alt="Key considerations for effective product packaging design"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Creating-Better-Website-Experiences-for-Your-Customers.jpg" className='img-fluid' alt="Creating better website experiences through user-focused web design"></img>
               </div>
             </div>
 
@@ -608,7 +631,7 @@ export async function generateMetadata() {
 
             <div className='col-12 col-sm-12 col-md-12 col-lg-6 order-1 order-lg-2'>
               <div className='how-we-approach-section-col'>
-                <img src="https://dndesigns.co.in/uploads/pages/Built-on-a-Strong-Technical-Foundation.jpg" className='img-fluid' alt="Packaging design process from concept to final execution"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/Built-on-a-Strong-Technical-Foundation.jpg" className='img-fluid' alt="Website development built on a strong technical foundation"></img>
               </div>
             </div>
 
@@ -641,7 +664,7 @@ export async function generateMetadata() {
 
 
        {/* Like what you see? Let’s design packaging that gets your product picked. */}
-             <section className="like-what-you-see-section">
+             {/* <section className="like-what-you-see-section">
                <div className="container">
                  <div className="like-what-you-see-section-container">
                    <h2 className="like-what-you-see-section-heading">
@@ -662,7 +685,7 @@ export async function generateMetadata() {
                    </Link>
                  </div>
                </div>
-             </section>
+             </section> */}
 
 
 
@@ -762,7 +785,7 @@ export async function generateMetadata() {
 
             <div className='col-12 col-sm-12 col-md-12 col-lg-6'>
               <div className='image-col'>
-                <img src="https://dndesigns.co.in/uploads/pages/hyderbadad-Support-That-Continues-After-Launch.jpg" className='img-fluid' alt="Building a consistent brand identity through packaging design"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/hyderbadad-Support-That-Continues-After-Launch.jpg" className='img-fluid' alt="Ongoing website maintenance and post-launch support"></img>
               </div>
             </div>
 
@@ -783,7 +806,7 @@ export async function generateMetadata() {
           <div className='row'>
             <div className='col-12 col-sm-12 col-md-12 col-lg-6 order-2 order-lg-1'>
               <div className='image-col'>
-                <img src="https://dndesigns.co.in/uploads/pages/hyderbad-Grow-Your-Business-Beyond-Launch.jpg" className='img-fluid' alt="Packaging design for Indian and international markets"></img>
+                <img src="https://dndesigns.co.in/uploads/pages/hyderbad-Grow-Your-Business-Beyond-Launch.jpg" className='img-fluid' alt="Ongoing website support to help Hyderabad businesses grow online"></img>
               </div>
             </div>
 
