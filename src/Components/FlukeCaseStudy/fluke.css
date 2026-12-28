@@ -885,19 +885,6 @@ body.done .fluke-cs #stage{touch-action:auto}
 
 
 
-
-.fluke-cs .pr2:has(.rushwrap){contain:none}
-
-
-@supports not (height:100svh){
-  .fluke-cs .bx .st,
-  .fluke-cs .ribs,
-  .fluke-cs .crts{height:100vh}
-  .fluke-cs .chst{height:calc(100vh - 32px)}
-  @media(max-width:800px){ .fluke-cs .crts{height:72vh;top:14vh} }
-  @media(max-width:700px){ .fluke-cs .chst{height:78vh} }
-}
-
 /* =====================================
    FLUKE PAGE - SAFARI STICKY FIX
    Only affects .fluke-cs page
