@@ -32,6 +32,10 @@
   --index: 5;
 }
 
+.card6 {
+  --index: 6;
+}
+
 .card5 {
   --index: 1;
 }
@@ -86,6 +90,13 @@
 
 .card-body-letssupp {
   background-image: url("https://dndesigns.co.in/uploads/pages/hero44.jpg");
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.card-body-fluke {
+  background-image: url("https://dndesigns.co.in/uploads/pages/Fluke_Snooker_Cover_v2_case_study_cover.webp");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
