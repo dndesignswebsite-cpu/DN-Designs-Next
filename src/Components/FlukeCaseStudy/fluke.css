@@ -882,3 +882,18 @@ body.done .fluke-cs #stage{touch-action:auto}
 .fluke-cs .tl{color:inherit;text-decoration:none}
 .fluke-cs .tl:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 
+
+
+
+/* 1. "rush → CALM" section: ye fix abhi sirf 701px se upar lagta hai, phone pe nahi */
+.fluke-cs .pr2:has(.rushwrap){contain:none}
+
+/* 2. purane Safari (15.4 se neeche) svh nahi samajhta */
+@supports not (height:100svh){
+  .fluke-cs .bx .st,
+  .fluke-cs .ribs,
+  .fluke-cs .crts{height:100vh}
+  .fluke-cs .chst{height:calc(100vh - 32px)}
+  @media(max-width:800px){ .fluke-cs .crts{height:72vh;top:14vh} }
+  @media(max-width:700px){ .fluke-cs .chst{height:78vh} }
+}

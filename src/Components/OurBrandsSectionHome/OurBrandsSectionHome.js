@@ -142,6 +142,34 @@ function OurBrandsSectionHome({ heading1, heading2 }) {
               </li>
             </Link>
 
+
+                {/* <Link href="/case-studies/fluke" scroll={true}>
+              <li className={`${styles["card"]} ${styles["card-6"]}`}>
+                <div
+                  className={`${styles["card-body"]} ${styles["card-body-fluke"]}`}
+                  aria-label="Nectarpure FusionMax Whey Protein tub with premium label design" role="img"
+                >
+                  <div className={`${styles["brand-overlay"]}`}>
+                    <div className={`${styles["our-brand-content"]}`}>
+                      <h3 className="heading-corbert">Fluke</h3>
+                      <div className={`${styles["brand-buttons"]}`}>
+                        <button className="para-roboto">Website Design</button>
+                        <button className="para-roboto">Label Design</button>
+                        <button className="para-roboto">Brand Identity</button>
+                      </div>
+                      <p className="para-roboto">
+                        Fluke is a functional beverage for a generation that thrives on energy, focus and the unexpected. We built its identity around a simple idea — the sharp turns in life can lead to the biggest wins. From the angular logo to the flavour-led labels and website design, we created a visual language that feels as dynamic as the people it speaks to.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </Link> */}
+
+
+
+            
+
             <Link href="/case-studies/nectarpure" scroll={true}>
               <li className={`${styles["card"]} ${styles["card-4"]}`}>
                 <div
@@ -482,6 +510,70 @@ Can Design
                   </div>
                 </div>
               </Link>
+
+
+
+
+              {/* <Link
+                href="/case-studies/fluke"
+                className={styles["mobile-casestudy-wrapper-link"]}
+                scroll={true}
+              >
+                <div
+                  className={`${styles["our-brand-mobile-div"]} col-12 col-sm-12 col-lg-6`}
+                >
+                  <div className={`${styles["our-brand-mobile-div-clield"]}`}>
+                   
+                    <Image
+                      src="https://dndesigns.co.in/uploads/pages/Fluke_Snooker_Cover_v2_case_study_cover.webp"
+                      className={`${styles["responsive-img"]}`}
+                      alt="Nectarpure FusionMax Whey Protein tub with premium label design"
+                      width={1500}
+                      height={1000}
+                    />
+                    <div
+                      className={`${styles["our-brand-mobile-div-content"]}`}
+                    >
+                      <h3
+                        className={`${styles["mobile-view-our-brand-h3"]} heading-corbert`}
+                      >
+                        Nectarpure
+                      </h3>
+                      <div className={`${styles["our-brand-mobile-btn-up"]}`}>
+                        <p
+                          className={`${styles["our-brand-mobile-btn"]} para-roboto`}
+                        >
+                          Brand Identity
+                        </p>
+                        <p
+                          className={`${styles["our-brand-mobile-btn"]} para-roboto `}
+                        >
+                          Label Design
+                        </p>
+                      </div>
+                      <div>
+                        <p
+                          className={`${styles["our-brand-mobile-btn"]} ${styles["our-brand-mobile-btn-bottom"]} text-center para-roboto`}
+                        >
+                          UI/UX
+                        </p>
+                      </div>
+                      <p className="para-roboto">
+                        Nutraceutical brand NECTARPURE partnered with us
+                        primarily to establish its FusionMax Whey Protein
+                        product as a niche lifestyle protein brand in the
+                        market. We shaped their brand identity and crafted their
+                        label design to give the product a premium feel. In
+                        addition, we also focused on creating a compelling 3D ad
+                        for their product and designed their website.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </Link> */}
+
+
+
 
               <Link
                 href="/case-studies/nectarpure"
