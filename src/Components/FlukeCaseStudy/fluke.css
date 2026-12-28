@@ -1,0 +1,884 @@
+/* Fluke case study, DN Designs. Later rules win over earlier ones, so keep the order. */
+/* ---------- base ---------- */
+html:has(.fluke-cs){padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.fluke-cs{color-scheme:light;box-sizing:border-box}html:has(.fluke-cs){scroll-padding-top:env(safe-area-inset-top,0px)}body:has(.fluke-cs){margin:0;background:#fff}.fluke-cs{font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}.fluke-cs img{max-width:100%}.fluke-cs [hidden]:not([hidden=until-found i]){display:none!important}
+/* Layout: full-screen white 3D hero. Scroll is locked until the shot: the first scroll strikes the ball,
+   the shot plays on its own, the logo completes, the headline lands, then the page scrolls into the case study. */
+.fluke-cs{color-scheme:light;--white:#ffffff;--ink:#151515;--grey:#8a8a85;--body:#414141;--coral:#E8553F;--green:#5E8F14;
+  --font:"Inter",Helvetica,Arial,sans-serif;--cond:"Archivo",Impact,"Arial Narrow",sans-serif}
+html:has(.fluke-cs){background:var(--white)}
+body:has(.fluke-cs){background:var(--white)}
+.fluke-cs{background:var(--white)}
+body:has(.fluke-cs){margin:0}
+.fluke-cs{color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden;height:100%}
+.fluke-cs .hero{position:relative;height:100vh;height:100svh;overflow:hidden;background:var(--white)}
+.fluke-cs #stage{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.fluke-cs .top{position:absolute;inset:0 0 auto;z-index:3;display:flex;justify-content:space-between;align-items:center;
+  padding-block:calc(18px + env(safe-area-inset-top,0px)) 18px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));
+  font:500 11px/1 var(--font);letter-spacing:.16em;text-transform:uppercase;color:var(--grey)}
+.fluke-cs .top button{font:500 11px/1 var(--font);letter-spacing:.16em;text-transform:uppercase;color:var(--grey);background:none;border:0;padding:6px 0;cursor:pointer}
+.fluke-cs .top button:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+.fluke-cs .intro{position:absolute;left:0;right:0;top:calc(64px + env(safe-area-inset-top,0px));z-index:2;text-align:center;padding-inline:20px;
+  font:300 clamp(15px,1.6vw,20px)/1.4 var(--font);color:var(--body);transition:opacity .6s}
+.fluke-cs .intro b{font-weight:500;color:var(--ink)}
+.fluke-cs .title{position:absolute;left:0;right:0;z-index:2;display:grid;justify-items:center;gap:14px;padding-inline:20px;pointer-events:none}
+.fluke-cs .head{margin:0;font:400 clamp(24px,4.2vw,58px)/1 var(--font);letter-spacing:-.01em;text-transform:uppercase;display:flex;flex-wrap:wrap;justify-content:center;column-gap:.32em}
+.fluke-cs .head .w{display:inline-flex;overflow:hidden;padding-bottom:.08em}
+.fluke-cs .head .ch{display:inline-block;transform:translateY(110%);opacity:0;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .7s}
+.fluke-cs .head.on .ch{transform:none;opacity:1}
+.fluke-cs .tagline{margin:0;font:300 clamp(14px,1.4vw,18px)/1.4 var(--font);color:var(--body);opacity:0;transition:opacity .8s .5s}
+.fluke-cs .tagline.on{opacity:1}
+.fluke-cs .hint{position:absolute;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:2;display:grid;justify-items:center;gap:10px;
+  font:500 11px/1 var(--font);letter-spacing:.2em;text-transform:uppercase;color:var(--grey);transition:opacity .4s}
+.fluke-cs .hint i{display:block;width:1px;height:40px;background:linear-gradient(var(--grey),transparent);animation:fl-drip 1.8s ease-in-out infinite}
+@keyframes fl-drip{0%{transform:scaleY(.2);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}100%{transform:scaleY(.2);transform-origin:bottom}}
+.fluke-cs .err{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;font-size:14px;color:var(--grey)}
+.fluke-cs .hero .intro b,.fluke-cs .hero .head{color:#151515!important}
+.fluke-cs .hint span{white-space:nowrap}
+body.done .fluke-cs .hero .top{opacity:0;pointer-events:none}
+.fluke-cs .top{transition:opacity .4s}
+
+/* VOICE  premium, dry, minimal. Sharp edges, no rounded corners anywhere.
+   IDEA   a clean white table, one dark match in the middle, one called shot.
+   PICTURE the 3D lucky-shot hero, then product and motion tiles on a broken 12-col grid.
+   COLOUR white hero, then every content section on black; white heading slabs, red marker.
+   TYPE   Inter only. Section names set huge; key phrases get a red marker that draws on scroll. */
+.fluke-cs{--room:#0a0a0a;--tile:#161616;--ink:#ffffff;--mute:#7d7d78;--soft:#a3a39c;--red:#C10E18;--baize:#5E8F14;--rule:#262624;--g:12px;--pad:clamp(20px,3vw,48px)}
+html:has(.fluke-cs){background:var(--room)!important}
+body:has(.fluke-cs){background:var(--room)!important}
+.fluke-cs{background:var(--room)!important}
+.fluke-cs, .fluke-cs *{box-sizing:border-box}
+.fluke-cs .cs-nav{position:fixed;left:0;right:0;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:16px var(--pad);
+  font:500 13px/1 "Inter",sans-serif;color:#fff;pointer-events:none;opacity:0;transition:opacity .4s,color .25s}
+.fluke-cs .cs-nav.ink{color:#151515}
+body.done .fluke-cs .cs-nav{opacity:1}
+.fluke-cs .cs-nav b{font-weight:700;letter-spacing:-.01em}
+/* 12-col grid; sections place things on it differently so the rhythm breaks */
+.fluke-cs .tile{position:relative;overflow:hidden;background:var(--tile)}
+.fluke-cs .chip{position:absolute;left:16px;bottom:14px;z-index:3;font:500 12px/1 "Inter",sans-serif;color:var(--mute)}
+/* section heading: number ball + huge name, sharp black slab behind the name */
+.fluke-cs .sh{padding:clamp(90px,12vw,190px) var(--pad) clamp(28px,3vw,44px);display:flex;align-items:flex-end;gap:clamp(12px,1.6vw,22px);flex-wrap:wrap}
+.fluke-cs .sh h2{margin:0;font:700 clamp(44px,8.4vw,136px)/.86 "Inter",sans-serif;letter-spacing:-.055em;text-transform:none}
+.fluke-cs .sh h2 span{display:inline-block;background:#fff;color:#0a0a0a;padding:.06em .16em .12em;margin-left:-.04em;clip-path:inset(0 100% 0 0);transition:clip-path 1s cubic-bezier(.7,0,.2,1) .15s}
+.fluke-cs .sh.in h2 span{clip-path:inset(0 0 0 0)}
+.fluke-cs .sh .n{font:500 13px/1 "Inter",sans-serif;color:var(--mute);padding-bottom:.6em}
+.fluke-cs .ball{width:clamp(30px,2.6vw,40px);height:clamp(30px,2.6vw,40px);border-radius:50%;display:grid;place-items:center;font:600 13px/1 "Inter",sans-serif;color:#fff;flex:none;align-self:center;
+  background:radial-gradient(circle at 34% 30%,#ff8a8f 0 7%,#d0141e 34%,#6d0910 100%);box-shadow:0 6px 14px rgba(0,0,0,.25)}
+.fluke-cs .ball.g{background:radial-gradient(circle at 34% 30%,#d8f08c 0 7%,#7fae1e 34%,#2f5208 100%)}
+/* key phrase highlight: red marker that draws in */
+.fluke-cs .hi{--hg:linear-gradient(90deg,#F85959,#FC968A 30%,#FBD5AB 55%,#FCF249 78%,#C9DC6E);background-image:var(--hg);background-repeat:no-repeat;background-position:0 100%;background-size:calc(var(--hp,0) * 100%) .14em;padding-bottom:.1em;transition:background-size 1.1s cubic-bezier(.7,0,.2,1) .2s}
+.fluke-cs .hi.ga{--hg:linear-gradient(90deg,#5E8F14,#B8C561 35%,#E2F06F 70%,#F2F69E)}
+.fluke-cs .in .hi{--hp:1}
+.fluke-cs .say{margin:0;font:600 clamp(26px,3.2vw,48px)/1.08 "Inter",sans-serif;letter-spacing:-.035em;text-wrap:balance}
+/* OVERVIEW: meta as a ruled strip, text pushed right, tile + vertical spec column */
+.fluke-cs .strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);margin:0 var(--pad)}
+.fluke-cs .strip div{padding:14px 14px 16px 0;border-right:1px solid var(--rule)}
+.fluke-cs .strip div+div{padding-left:14px}
+.fluke-cs .strip div:last-child{border-right:0}
+.fluke-cs .strip span{display:block;font:400 11px/1 "Inter",sans-serif;color:var(--mute);margin-bottom:8px}
+.fluke-cs .strip b{font:500 14px/1.35 "Inter",sans-serif}
+@media(max-width:900px){
+.fluke-cs .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fluke-cs .strip div{border-bottom:1px solid var(--rule);padding-left:0!important}
+}
+.fluke-cs .spec{grid-column:9/span 4;display:flex;flex-direction:column;justify-content:flex-end;border-left:1px solid var(--rule);padding-left:clamp(14px,2vw,30px)}
+.fluke-cs .spec div{border-top:1px solid var(--rule);padding:16px 0}
+.fluke-cs .spec b{display:block;font:700 clamp(40px,5.4vw,88px)/.85 "Inter",sans-serif;letter-spacing:-.05em}
+.fluke-cs .spec b small{font-size:.32em;letter-spacing:0;margin-left:4px;font-weight:600}
+.fluke-cs .spec span{font:400 13px/1.4 "Inter",sans-serif;color:var(--mute)}
+.fluke-cs .stage{display:grid;place-items:center;height:100%;background:radial-gradient(60% 70% at 50% 55%,#ffffff,#efefec 70%,#e4e4de)}
+.fluke-cs .stage img{height:80%;width:auto;filter:drop-shadow(0 40px 40px rgba(0,0,0,.22));transform:translateY(calc(var(--p,0) * -36px)) rotate(calc(var(--p,0) * -5deg))}
+@media(max-width:800px){
+.fluke-cs .spec{grid-column:1/-1;border-left:0;padding-left:0}
+}
+/* aim line divider */
+.fluke-cs .aim{position:relative;height:1px;margin:clamp(40px,6vw,90px) var(--pad) 0;background-image:linear-gradient(90deg,#3a3a37 50%,transparent 0);background-size:8px 1px;container-type:inline-size}
+.fluke-cs .aim i{position:absolute;top:-6px;left:0;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 20%,#e4e4de 60%,#a5a59f);box-shadow:0 2px 6px rgba(0,0,0,.25);transform:translateX(calc(var(--p,0) * (100cqw - 13px)))}
+/* PROBLEM: statement low-left, note far right; wide noise tile + small calm can dropped lower (staggered) */
+.fluke-cs .noise{grid-column:1/span 8;aspect-ratio:5/4;background:#000;outline:1px solid #262624}
+.fluke-cs .noise .w{position:absolute;font:900 var(--s,40px)/1 "Inter",sans-serif;letter-spacing:-.04em;white-space:nowrap;color:var(--c);
+  text-shadow:0 0 18px var(--c);left:var(--x);top:var(--y);transform:rotate(var(--r)) translateX(calc(var(--k,0)*var(--d,40px)));
+  filter:blur(calc(var(--k,0) * 14px));opacity:calc(1 - var(--k,0));animation:fl-jit .14s steps(2) infinite}
+@keyframes fl-jit{50%{translate:1px -1px}}
+.fluke-cs .noise .calm{position:absolute;inset:0;display:grid;place-items:center;font:600 clamp(30px,3.6vw,56px)/1 "Inter",sans-serif;letter-spacing:-.04em;color:#fff;opacity:var(--k,0)}
+.fluke-cs .noise .chip{color:#6f6f6a}
+.fluke-cs .calmcan{grid-column:9/span 4;background:#fff!important;aspect-ratio:3/4;align-self:end;margin-bottom:clamp(-140px,-9vw,-40px);margin-top:clamp(80px,10vw,180px);display:grid;place-items:center}
+.fluke-cs .calmcan .chip{color:#8a8a85}
+.fluke-cs .calmcan img{height:74%;width:auto;filter:drop-shadow(0 30px 30px rgba(0,0,0,.18));animation:fl-float 6s ease-in-out infinite}
+@keyframes fl-float{50%{transform:translateY(-10px)}}
+@media(max-width:800px){
+.fluke-cs .noise,.fluke-cs .calmcan{grid-column:1/-1}
+.fluke-cs .calmcan{margin-bottom:0}
+}
+/* middle of the story runs dark: wrap those sections in .dark (sharp, full bleed) */
+.fluke-cs .dark{background:#0a0a0a;color:#fff;padding-bottom:clamp(120px,14vw,220px);margin-top:clamp(60px,8vw,120px)}
+.fluke-cs .dark .noise{background:#000;outline:1px solid #222}
+.fluke-cs .dark .calmcan{background:#161616}
+.fluke-cs .dark .chip{color:#7a7a74}
+.fluke-cs .dark .tile{background:#161616}
+.fluke-cs .dark .sh h2 span{background:#fff;color:#0a0a0a}
+.fluke-cs .dk{--tile:#161616;--ink:#ffffff;--mute:#7d7d78;--soft:#a3a39c;--rule:#262624;background:#0a0a0a;color:#fff}
+.fluke-cs .dk .sh h2 span{background:#fff;color:#0a0a0a}
+.fluke-cs .dk .aim{background-image:linear-gradient(90deg,#3a3a37 50%,transparent 0)}
+/* text band: black block for every heading + content; visuals stay on white */
+.fluke-cs .vis .noise{margin-top:clamp(36px,5vw,80px)}
+.fluke-cs .vis{padding-top:0}
+.fluke-cs .rv{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.fluke-cs .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+.fluke-cs .noise .w,.fluke-cs .calmcan img{animation:none}
+.fluke-cs .rv{opacity:1;transform:none}
+.fluke-cs .sh h2 span{clip-path:none}
+.fluke-cs .hi{--hp:1}
+}
+
+/* sections 03-12: black by default, some white sections break the rhythm */
+.fluke-cs .light{--ink:#151515;--mute:#8a8a85;--soft:#5f5f5a;--rule:#e3e3de;--tile:#f2f2ef;background:#fff;color:#151515;padding-bottom:clamp(90px,10vw,160px)}
+.fluke-cs .light .sh h2 span{background:#0a0a0a;color:#fff}
+.fluke-cs .light .aim{background-image:linear-gradient(90deg,#cfcfc8 50%,transparent 0)}
+.fluke-cs .sec{padding-bottom:clamp(40px,5vw,80px)}
+.fluke-cs .lead{grid-column:1/span 7;margin:0}
+.fluke-cs .lead.r{grid-column:6/span 7}
+/* 04 DN way: quote left, copy right, three ruled steps */
+.fluke-cs .way .q{grid-column:1/span 6;margin:0;font:500 clamp(24px,2.6vw,40px)/1.12 "Inter",sans-serif;letter-spacing:-.03em}
+.fluke-cs .way .c{grid-column:8/span 5;display:grid;gap:14px;align-content:start}
+.fluke-cs .way .c p{margin:0;font:400 clamp(16px,1.2vw,18px)/1.6 "Inter",sans-serif;color:var(--soft)}
+.fluke-cs .way .c p b{color:var(--ink);font-weight:500}
+.fluke-cs .wide{grid-column:1/-1;aspect-ratio:21/8;margin-top:clamp(36px,5vw,72px)}
+/* 05 challenges: ruled rows, problem struck, answer bright */
+.fluke-cs .hur{grid-column:1/-1;border-top:1px solid var(--ink);margin-top:clamp(36px,5vw,64px)}
+.fluke-cs .hur .r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,4fr) minmax(0,1fr) minmax(0,6fr);gap:var(--g);padding:22px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.fluke-cs .hur em{font:500 12px/1 "Inter",sans-serif;font-style:normal;color:var(--mute)}
+.fluke-cs .hur s{font:600 clamp(18px,1.7vw,26px)/1.2 "Inter",sans-serif;letter-spacing:-.02em;color:var(--mute);text-decoration-color:#F85959;text-decoration-thickness:2px}
+.fluke-cs .hur i{font-style:normal;color:var(--mute);font:400 14px/1 "Inter",sans-serif}
+.fluke-cs .hur p{margin:0;font:500 clamp(17px,1.5vw,22px)/1.35 "Inter",sans-serif;letter-spacing:-.01em}
+.fluke-cs .hur p b{display:block;font:500 11px/1 "Inter",sans-serif;color:var(--baize);margin-bottom:8px;filter:brightness(1.6)}
+@media(max-width:800px){
+.fluke-cs .hur .r{grid-template-columns:1fr;gap:8px}
+.fluke-cs .hur i{display:none}
+}
+/* 06 killed: giant struck words */
+.fluke-cs .kill{grid-column:1/-1;margin-top:clamp(36px,5vw,72px)}
+.fluke-cs .kill .r{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:var(--g);align-items:end;border-bottom:1px solid var(--rule);padding:clamp(14px,1.6vw,22px) 0}
+.fluke-cs .kill s{font:700 clamp(34px,5.6vw,92px)/.9 "Inter",sans-serif;letter-spacing:-.05em;color:#c9c9c3;text-decoration-color:#F85959;text-decoration-thickness:clamp(3px,.4vw,6px)}
+.fluke-cs .kill span{font:400 15px/1.45 "Inter",sans-serif;color:var(--soft);padding-bottom:.4em}
+@media(max-width:800px){
+.fluke-cs .kill .r{grid-template-columns:1fr}
+}
+/* 07 positioning: three huge words stacked with notes */
+.fluke-cs .pill{grid-column:1/-1;margin-top:clamp(28px,4vw,56px)}
+.fluke-cs .pill .r{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--g);align-items:end;border-top:1px solid var(--rule);padding-top:8px}
+.fluke-cs .pill .r:nth-child(2){padding-left:8%}
+.fluke-cs .pill .r:nth-child(3){padding-left:16%}
+.fluke-cs .pill b{font:700 clamp(64px,11vw,190px)/.82 "Inter",sans-serif;letter-spacing:-.06em}
+.fluke-cs .pill span{font:400 clamp(15px,1.2vw,18px)/1.45 "Inter",sans-serif;color:var(--soft);padding-bottom:1em}
+.fluke-cs .curve{grid-column:4/span 9;aspect-ratio:16/7;margin-top:clamp(40px,6vw,90px)}
+/* 08 identity: swatches + tiles */
+.fluke-cs .sw{grid-column:1/-1;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:var(--g);margin-top:var(--g)}
+.fluke-cs .sw div{height:clamp(120px,14vw,220px);position:relative;padding:14px 16px;font:500 12px/1.4 "Inter",sans-serif;display:flex;flex-direction:column;justify-content:flex-end}
+.fluke-cs .sw div b{font:600 15px/1.2 "Inter",sans-serif}
+@media(max-width:800px){
+.fluke-cs .sw{grid-template-columns:1fr 1fr}
+}
+/* 10 voice: lines that swing left/right */
+.fluke-cs .voice{grid-column:1/-1;margin-top:clamp(28px,4vw,56px);display:grid;gap:clamp(18px,2.4vw,36px)}
+.fluke-cs .voice p{margin:0;font:600 clamp(30px,4.6vw,76px)/1 "Inter",sans-serif;letter-spacing:-.045em}
+.fluke-cs .voice p:nth-child(even){text-align:right}
+.fluke-cs .voice p span{color:var(--mute)}
+/* lines sit blurred; hover (or scroll them to the middle on touch) to bring one into focus in the can gradients */
+.fluke-cs .voice p{filter:blur(9px);opacity:.55;transition:filter .5s cubic-bezier(.2,.7,.2,1),opacity .5s,transform .5s;cursor:default}
+.fluke-cs .voice p:hover,.fluke-cs .voice p.lit{filter:none;opacity:1;transform:translateX(calc(var(--dir,1)*10px))}
+.fluke-cs .voice p:nth-child(even){--dir:-1}
+.fluke-cs .voice p:hover,.fluke-cs .voice p:hover span,.fluke-cs .voice p.lit,.fluke-cs .voice p.lit span{color:transparent;-webkit-background-clip:text;background-clip:text}
+.fluke-cs .voice p:nth-child(odd):hover,.fluke-cs .voice p:nth-child(odd).lit{background-image:linear-gradient(100deg,#F85959,#FC968A 30%,#FBD5AB 55%,#FCF249 78%,#C9DC6E)}
+.fluke-cs .voice p:nth-child(even):hover,.fluke-cs .voice p:nth-child(even).lit{background-image:linear-gradient(100deg,#5E8F14,#B8C561 35%,#E2F06F 70%,#F2F69E)}
+.fluke-cs .voice p span{transition:color .4s}
+.fluke-cs .voice p{display:block;width:fit-content}
+.fluke-cs .voice p:nth-child(even){margin-left:auto}
+@media (prefers-reduced-motion:reduce){
+.fluke-cs .voice p{filter:none;opacity:1}
+}
+/* 12 your shot */
+.fluke-cs .shot{text-align:center;padding:clamp(100px,12vw,200px) var(--pad) 0}
+.fluke-cs .shot h2{margin:0;font:700 clamp(64px,13vw,220px)/.84 "Inter",sans-serif;letter-spacing:-.06em}
+.fluke-cs .shot .tap{margin:22px 0 0;font:500 14px/1 "Inter",sans-serif;color:var(--mute)}
+.fluke-cs .shot .stile{margin:clamp(40px,5vw,72px) auto 0;max-width:1100px;aspect-ratio:16/8}
+.fluke-cs .shot blockquote{margin:clamp(56px,7vw,110px) auto 0;font:600 clamp(26px,3.4vw,52px)/1.08 "Inter",sans-serif;letter-spacing:-.035em;max-width:20ch;text-wrap:balance}
+.fluke-cs .endrow{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:clamp(100px,12vw,180px) var(--pad) 40px;border-bottom:1px solid var(--rule);font:500 13px/1 "Inter",sans-serif;color:var(--mute)}
+.fluke-cs .endrow b{color:var(--ink);font-weight:600}
+.fluke-cs .credits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g);padding:28px var(--pad) 48px;font:400 13px/1.5 "Inter",sans-serif;color:var(--mute)}
+.fluke-cs .credits b{display:block;color:var(--ink);font-weight:500}
+@media(max-width:800px){
+.fluke-cs .credits{grid-template-columns:1fr 1fr}
+.fluke-cs .lead,.fluke-cs .lead.r,.fluke-cs .way .q,.fluke-cs .way .c,.fluke-cs .curve{grid-column:1/-1}
+}
+
+/* typeface block (white): weight morph pinned on scroll, Aa + roles, glyph grid, type in use */
+.fluke-cs .tf .morph{margin:0;font:200 clamp(48px,10.5vw,184px)/.92 "Inter",sans-serif;letter-spacing:-.045em;white-space:nowrap}
+.fluke-cs .tf .scale{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;margin-top:22px;border-top:1px solid var(--ink);padding-top:12px;font:500 12px/1 "Inter",sans-serif;color:var(--mute)}
+.fluke-cs .tf .scale span:last-child{text-align:right}
+.fluke-cs .tf .scale b{font:600 clamp(28px,3vw,44px)/1 "Inter",sans-serif;color:var(--ink);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.fluke-cs .tf .bar{height:2px;background:var(--rule);margin-top:12px}
+.fluke-cs .tf .bar i{display:block;height:100%;background:linear-gradient(90deg,#F85959,#FC968A 30%,#FBD5AB 55%,#FCF249 78%,#C9DC6E);transform-origin:left;transform:scaleX(var(--w,0))}
+.fluke-cs .roles{grid-column:8/span 5;align-self:end;border-top:1px solid var(--ink)}
+.fluke-cs .roles div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px;padding:15px 0;border-bottom:1px solid var(--rule);font:400 15px/1.35 "Inter",sans-serif}
+.fluke-cs .roles span{color:var(--mute)}
+.fluke-cs .roles .p{font-weight:200}
+.fluke-cs .roles .f{font-weight:500;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.fluke-cs .roles .n{font-weight:700;font-variant-numeric:tabular-nums}
+.fluke-cs .gly{grid-column:1/-1;display:grid;grid-template-columns:repeat(13,minmax(0,1fr));border-top:1px solid var(--rule);border-left:1px solid var(--rule);margin-top:clamp(56px,7vw,110px)}
+.fluke-cs .gly span{aspect-ratio:1;display:grid;place-items:center;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);font:400 clamp(15px,2vw,30px)/1 "Inter",sans-serif;opacity:0;transform:translateY(8px);transition:opacity .45s,transform .45s,background .2s,color .2s}
+.fluke-cs .gly.in span{opacity:1;transform:none}
+.fluke-cs .gly span:hover{background:var(--ink);color:#fff}
+.fluke-cs .fname{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,7fr) minmax(0,3fr);gap:var(--g);align-items:end;border-top:1px solid var(--ink);margin-top:clamp(56px,7vw,110px);padding-top:14px}
+.fluke-cs .fname span{font:500 13px/1 "Inter",sans-serif;color:var(--mute);align-self:start}
+.fluke-cs .fname b{font:700 clamp(96px,17vw,300px)/.8 "Inter",sans-serif;letter-spacing:-.065em}
+.fluke-cs .fname em{font:400 14px/1.45 "Inter",sans-serif;font-style:normal;color:var(--soft);padding-bottom:1.2em}
+@media(max-width:800px){
+.fluke-cs .fname{grid-template-columns:1fr}
+}
+@media(max-width:800px){
+.fluke-cs .roles{grid-column:1/-1}
+.fluke-cs .gly{grid-template-columns:repeat(7,minmax(0,1fr))}
+}
+@media (prefers-reduced-motion:reduce){
+.fluke-cs .gly span{opacity:1;transform:none}
+}
+
+/* packaging centrepiece: the real hex box folds on scroll, then opens like a rack */
+.fluke-cs .bx{height:1180vh;position:relative;margin-top:clamp(40px,5vw,72px)}
+.fluke-cs .bx .st{position:sticky;top:0;height:100svh;overflow:hidden;color:#fff;--gc:248,89,89;background:#030303}
+.fluke-cs .bx .st.pick canvas{cursor:pointer}
+.fluke-cs .bx .st::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:var(--grid,1);background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:56px 56px;background-position:center}
+.fluke-cs .bx .pts{opacity:0}
+.fluke-cs .bx .sw{position:absolute;left:var(--pad);bottom:clamp(22px,5vh,56px);z-index:4;display:flex;gap:8px;opacity:var(--fs,0);pointer-events:none}
+.fluke-cs .bx .sw.on{pointer-events:auto}
+.fluke-cs .bx .sw button{font:500 12px/1 "Inter",sans-serif;color:#cfcfc8;background:rgba(255,255,255,.04);border:1px solid #3a3a37;padding:11px 14px;cursor:pointer}
+.fluke-cs .bx .sw button.on{background:#fff;color:#151515;border-color:#fff}
+.fluke-cs .bx .cp p{color:#b9b9b2!important}
+.fluke-cs .bx .rl i{background:#2a2a28!important}
+.fluke-cs .bx .rl i b{background:#fff!important}
+.fluke-cs .bx .pts{position:absolute;left:var(--pad);top:50%;transform:translateY(-50%);max-width:min(420px,38vw);z-index:3;opacity:var(--ui,0);pointer-events:none}
+.fluke-cs .bx .pts .k{font:500 12px/1 "Inter",sans-serif;color:#8a8a85;margin:0 0 14px}
+.fluke-cs .bx .pts h3{margin:0;font:700 clamp(30px,3.6vw,56px)/.95 "Inter",sans-serif;letter-spacing:-.045em;text-transform:none}
+.fluke-cs .bx .pts p{margin:14px 0 0;font:400 clamp(14px,1.1vw,17px)/1.5 "Inter",sans-serif;color:#b9b9b2}
+.fluke-cs .bx .pts .ln{transition:opacity .45s,transform .45s}
+.fluke-cs .bx .pts.swap .ln{opacity:0;transform:translateY(12px)}
+@media(max-width:700px){
+.fluke-cs .bx .pts{top:auto;bottom:90px;transform:none;max-width:80vw}
+}
+.fluke-cs .bx .st.dk{color:#fff}
+.fluke-cs .bx .st.dk .cp p{color:#b9b9b2}
+.fluke-cs .bx .st.dk .cp .k{color:#8a8a85}
+.fluke-cs .bx .st.dk .rl i{background:#2a2a28}
+.fluke-cs .bx .st.dk .rl i b{background:#fff}
+.fluke-cs #bxc{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fluke-cs .bx .ld{position:absolute;inset:0;display:grid;place-items:center;font:500 13px/1 "Inter",sans-serif;color:#8a8a85;transition:opacity .6s;pointer-events:none}
+.fluke-cs .bx .cp{position:absolute;left:var(--pad);bottom:clamp(22px,5vh,56px);z-index:3;max-width:min(520px,80vw)}
+.fluke-cs .bx .cp .k{font:500 12px/1 "Inter",sans-serif;color:#8a8a85;margin:0 0 12px}
+.fluke-cs .bx .cp h3{margin:0;font:700 clamp(30px,4.4vw,64px)/.95 "Inter",sans-serif;letter-spacing:-.045em}
+.fluke-cs .bx .cp p{margin:12px 0 0;font:400 clamp(14px,1.1vw,16px)/1.5 "Inter",sans-serif;color:#55554f;max-width:40ch}
+.fluke-cs .bx .cp .ln{transition:opacity .5s,transform .5s}
+.fluke-cs .bx .cp.swap .ln{opacity:0;transform:translateY(10px)}
+.fluke-cs .bx .rl{position:absolute;right:var(--pad);top:50%;transform:translateY(-50%);z-index:3;display:grid;gap:10px}
+.fluke-cs .bx .rl i{display:block;width:2px;height:34px;background:#e0dfd9;position:relative;overflow:hidden}
+.fluke-cs .bx .rl i b{position:absolute;inset:0;background:#151515;transform-origin:top;transform:scaleY(var(--f,0))}
+.fluke-cs .bx .hn{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font:500 12px/1 "Inter",sans-serif;color:#8a8a85;transition:opacity .4s}
+@media(max-width:700px){
+.fluke-cs .bx .rl{display:none}
+}
+
+/* SEO layer: keyword line under each heading, services list, questions, enquiry block */
+.fluke-cs .tx h2 .sx-k{display:block;font:400 clamp(14px,1.05vw,16px)/1.4 "Inter",sans-serif;letter-spacing:0;text-transform:none;color:var(--sf);margin-top:clamp(14px,1.4vw,22px)}
+.fluke-cs .sx-list{padding:0 var(--pad)}
+.fluke-cs .sx-list>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--o);padding:clamp(18px,1.9vw,30px) 0;border-bottom:1px solid var(--ln)}
+.fluke-cs .sx-list>div:first-child{border-top:1px solid var(--ln)}
+.fluke-cs .sx-list h3{margin:0;font:500 clamp(17px,1.5vw,25px)/1.35 "Inter",sans-serif;letter-spacing:-.008em}
+.fluke-cs .sx-list p{margin:0;font:400 clamp(16px,1.15vw,18px)/1.55 "Inter",sans-serif;color:var(--sf);max-width:46ch}
+.fluke-cs .sx-list a,.fluke-cs .sx-more a{color:inherit;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+.fluke-cs .sx-more{margin:0;padding:clamp(28px,3vw,48px) var(--pad) 0;font:400 clamp(15px,1.1vw,17px)/1.55 "Inter",sans-serif;color:var(--sf)}
+.fluke-cs .sx-faq{padding:0 var(--pad)}
+.fluke-cs .sx-faq details{border-bottom:1px solid var(--ln)}
+.fluke-cs .sx-faq details:first-child{border-top:1px solid var(--ln)}
+.fluke-cs .sx-faq summary{display:flex;justify-content:space-between;gap:24px;padding:clamp(18px,1.9vw,30px) 0;cursor:pointer;list-style:none;font:400 clamp(17px,1.5vw,25px)/1.35 "Inter",sans-serif;letter-spacing:-.008em}
+.fluke-cs .sx-faq summary::-webkit-details-marker{display:none}
+.fluke-cs .sx-faq summary::after{content:"+";color:#F15C4C}
+.fluke-cs .sx-faq details[open] summary::after{content:"\2013"}
+.fluke-cs .sx-faq p{margin:0;padding:0 48px clamp(20px,2.2vw,34px) 0;max-width:68ch;font:400 clamp(16px,1.15vw,18px)/1.6 "Inter",sans-serif;color:var(--sf)}
+.fluke-cs .sx-cta{padding:var(--air) var(--pad) 0}
+.fluke-cs .sx-cta h2{margin:0;font-weight:var(--hw);font-size:clamp(28px,4.6vw,80px);line-height:1.04;letter-spacing:.03em;text-transform:uppercase}
+.fluke-cs .sx-cta p{margin:clamp(18px,2vw,32px) 0 0;max-width:56ch;font:400 clamp(16px,1.3vw,21px)/1.5 "Inter",sans-serif;color:var(--sf)}
+.fluke-cs .sx-cta nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(24px,2.6vw,42px)}
+.fluke-cs .sx-cta nav a{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:#0a0a0a;color:#fff;border:1px solid #0a0a0a;text-decoration:none;font:500 15px/1 "Inter",sans-serif}
+.fluke-cs .sx-cta nav a+a{background:#fff;color:#0a0a0a}
+.fluke-cs .sx-cta nav a:hover{background:#F15C4C;border-color:#F15C4C;color:#0a0a0a}
+.fluke-cs .sx-faq summary:focus-visible,.fluke-cs .sx-cta nav a:focus-visible,.fluke-cs .sx-list a:focus-visible,.fluke-cs .sx-more a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:700px){
+.fluke-cs .sx-list>div{grid-template-columns:minmax(0,1fr);gap:8px}
+.fluke-cs .sx-faq p{padding-right:0}
+}
+
+/* scroll feel: smooth scroll, lamp light on dark sections, light-spread reveal on white sections,
+   heading drift, film grain, cue-ball cursor */
+html.lenis,html.lenis .fluke-cs{height:auto}
+html.lenis.lenis-smooth{scroll-behavior:auto!important}
+html.lenis.lenis-stopped{overflow:hidden}
+/* overhead snooker-lamp light on every dark section */
+.fluke-cs .sec,.fluke-cs .dk{position:relative;isolation:isolate}
+.fluke-cs .lamp{position:absolute;inset:0 0 auto;height:min(120vh,1200px);z-index:-1;pointer-events:none;opacity:0;
+  background:radial-gradient(42% 60% at 50% 0%,rgba(255,244,222,.10),rgba(255,244,222,0) 70%),radial-gradient(70% 40% at 50% 0%,rgba(193,14,24,.07),transparent 70%)}
+/* white sections open from the centre outward, like a light switching on */
+.fluke-cs .light{position:relative}
+.fluke-cs .cur{position:absolute;top:0;bottom:0;width:18.1%;left:0;background:#0a0a0a;transform-origin:0 0;transform:scaleX(0);z-index:4;pointer-events:none}
+.fluke-cs .cur+.cur{left:auto;right:0;transform-origin:100% 0}
+/* cue-ball cursor */
+.fluke-cs .cue{position:fixed;left:0;top:0;z-index:50;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle at 35% 30%,#fff 0 25%,#e4e4de 60%,#a5a59f);box-shadow:0 3px 8px rgba(0,0,0,.35);
+  transition:opacity .3s;opacity:0;will-change:transform}
+.fluke-cs .cue.on{opacity:1}
+@media (hover:none){
+.fluke-cs .cue{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+.fluke-cs .sh h2{transform:none}
+}
+
+/* type like the pack's "ENERGY WITH PURPOSE": Inter light, all caps, open tracking; body copy stays regular sentence case */
+.fluke-cs .sh h2{font-weight:400;font-size:clamp(28px,4.4vw,72px);line-height:1;letter-spacing:.06em;text-transform:uppercase}
+.fluke-cs .sh h2 span{padding:.14em .3em .16em}
+.fluke-cs .say{font-weight:300;font-size:clamp(18px,1.9vw,30px);line-height:1.28;letter-spacing:.045em;text-transform:uppercase}
+.fluke-cs .strip b{font-weight:400;font-size:13px}
+.fluke-cs .spec b{font-weight:200;font-size:clamp(34px,3.8vw,60px);letter-spacing:.02em}
+.fluke-cs .way .q{font-weight:300;font-size:clamp(18px,1.7vw,26px);letter-spacing:.04em;text-transform:uppercase;line-height:1.3}
+.fluke-cs .hur s{font-weight:300;font-size:clamp(14px,1.15vw,18px);letter-spacing:.05em;text-transform:uppercase}
+.fluke-cs .hur p{font-weight:400;font-size:clamp(15px,1.15vw,17px)}
+.fluke-cs .kill s{font-weight:300;font-size:clamp(24px,3.2vw,54px);letter-spacing:.04em;text-transform:uppercase}
+.fluke-cs .pill b{font-weight:300;font-size:clamp(44px,6.6vw,112px);letter-spacing:.06em;text-transform:uppercase;line-height:.95}
+.fluke-cs .tf .morph{font-size:clamp(30px,6vw,104px);letter-spacing:.04em;text-transform:uppercase}
+.fluke-cs .fname b{font-weight:300;font-size:clamp(64px,10vw,170px);letter-spacing:.04em;text-transform:uppercase}
+.fluke-cs .voice p{font-weight:300;font-size:clamp(20px,2.8vw,46px);letter-spacing:.04em;text-transform:uppercase}
+.fluke-cs .shot h2{font-weight:300;font-size:clamp(44px,7.6vw,128px);letter-spacing:.06em;text-transform:uppercase}
+.fluke-cs .shot blockquote{font-weight:300;font-size:clamp(18px,2vw,30px);letter-spacing:.05em;text-transform:uppercase;line-height:1.3}
+.fluke-cs .bx .cp h3{font-weight:400;font-size:clamp(22px,2.6vw,40px);letter-spacing:.06em;text-transform:uppercase;line-height:1.05}
+.fluke-cs .bx .pts h3{font-weight:400;font-size:clamp(22px,2.4vw,36px);letter-spacing:.06em;text-transform:uppercase;line-height:1.05}
+.fluke-cs .sw div b{font-weight:400;letter-spacing:.06em;text-transform:uppercase;font-size:12px}
+.fluke-cs .noise .calm{font-weight:300;letter-spacing:.08em;text-transform:uppercase}
+
+/* 09 product film */
+.fluke-cs .film{position:relative;margin:clamp(28px,4vw,60px) var(--pad) 0;aspect-ratio:1600/798;background:#000;overflow:hidden}
+.fluke-cs .film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.fluke-cs .film button{position:absolute;right:16px;bottom:16px;min-height:44px;padding:0 18px;border:0;background:#0a0a0a;color:#fff;font:500 13px/1 "Inter",sans-serif;cursor:pointer}
+.fluke-cs .film button:hover{background:#fff;color:#0a0a0a}
+.fluke-cs .film button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(max-width:800px){
+.fluke-cs .film{margin-left:0;margin-right:0}
+.fluke-cs .film button{right:10px;bottom:10px}
+}
+/* typeface, tighter and a little playful */
+.fluke-cs .tf{padding-bottom:clamp(44px,4.5vw,72px)}
+.fluke-cs .tf .sh{padding-top:clamp(56px,6.5vw,104px)}
+.fluke-cs .tfl{padding:clamp(36px,4.5vw,72px) var(--pad) 0}
+.fluke-cs .tf .morph{margin:0;font-size:7.3vw;line-height:1;letter-spacing:.02em}
+.fluke-cs .tf .morph i,.fluke-cs .fname b i{font-style:normal;white-space:pre}
+.fluke-cs .bl{display:inline-block;width:.17em;height:.17em;border-radius:50%;margin:0 .05em;text-decoration:none}
+.fluke-cs .bl.r{background:#F15C4C}
+.fluke-cs .bl.g{background:#C8DB4B}
+.fluke-cs #wr{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;margin:10px 0 0;background:linear-gradient(90deg,#F15C4C,#C8DB4B) no-repeat 0 50%/calc(var(--w,0)*100%) 2px,linear-gradient(var(--rule),var(--rule)) no-repeat 0 50%/100% 2px;cursor:grab;touch-action:pan-y}
+.fluke-cs #wr:active{cursor:grabbing}
+.fluke-cs #wr:focus-visible{outline:2px solid #151515;outline-offset:2px}
+.fluke-cs #wr::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:#151515;border:0}
+.fluke-cs #wr::-moz-range-thumb{width:34px;height:34px;border-radius:50%;background:#151515;border:0}
+.fluke-cs .tf .scale{margin-top:0;border-top:0;padding-top:0}
+.fluke-cs .tfb{margin-top:clamp(28px,3.4vw,52px)}
+.fluke-cs .tfb .t1,.fluke-cs .tfb .t2{height:clamp(240px,27vw,430px);display:flex;align-items:center;justify-content:center;overflow:hidden;color:#151515;font:400 clamp(190px,23vw,370px)/1 "Inter",sans-serif}
+.fluke-cs .tfb .t1,.fluke-cs .tfb .t2{contain:layout paint}
+.fluke-cs .tfl{contain:layout}
+.fluke-cs .idle,.fluke-cs .idle *{animation-play-state:paused!important}
+.fluke-cs .tfb .t1{grid-column:1/span 5;background:#C8DB4B;letter-spacing:-.05em}
+.fluke-cs .tfb .t2{grid-column:6/span 3;background:#F15C4C}
+.fluke-cs .tfb .t1 b{font-weight:200;animation:fl-wgt 4.2s ease-in-out infinite alternate}
+.fluke-cs .tfb .t1 b+b{animation-direction:alternate-reverse}
+@keyframes fl-wgt{from{font-weight:150}to{font-weight:850}}
+.fluke-cs .tfb .t2 b{font-weight:300;font-size:.86em}
+.fluke-cs .tfb .t2 b.pop{animation:fl-pop .42s cubic-bezier(.2,1.5,.4,1)}
+@keyframes fl-pop{from{transform:translateY(38%) rotate(-14deg)}to{transform:none}}
+.fluke-cs .tfb .roles{grid-column:9/span 4;align-self:stretch;display:flex;flex-direction:column;margin-left:clamp(0px,1.4vw,24px)}
+.fluke-cs .tfb .roles div{flex:1;align-items:center;padding:8px 0}
+.fluke-cs .tfb .fname{margin-top:clamp(20px,2.4vw,36px);border-top:0;padding-top:0;grid-template-columns:1fr auto;align-items:end}
+.fluke-cs .tfb .fname b{font-weight:200;font-size:clamp(88px,17vw,300px);line-height:.8;letter-spacing:.01em;padding:.06em 0 .04em;margin-left:-.05em}
+.fluke-cs .tfb .fname b span{font:inherit;color:inherit;letter-spacing:inherit}
+.fluke-cs .tfb .fname b i{display:inline-block;transition:font-weight .35s,transform .45s cubic-bezier(.2,1.6,.4,1)}
+.fluke-cs .tfb .fname b i:hover{font-weight:800;transform:translateY(-.07em)}
+.fluke-cs .tfb .fname .bl{width:.15em;height:.15em}
+.fluke-cs .tfb .fname.in .bl{animation:fl-drop 1.1s cubic-bezier(.3,0,.6,1) .25s both}
+@keyframes fl-drop{0%{transform:translateY(-4.4em);animation-timing-function:cubic-bezier(.5,0,.9,.5)}45%{transform:none;animation-timing-function:cubic-bezier(.1,.6,.4,1)}65%{transform:translateY(-1.4em);animation-timing-function:cubic-bezier(.6,0,.9,.5)}84%{transform:none;animation-timing-function:cubic-bezier(.1,.6,.4,1)}92%{transform:translateY(-.4em);animation-timing-function:cubic-bezier(.6,0,.9,.5)}100%{transform:none}}
+.fluke-cs .tfb .fname em{padding-bottom:.4em;text-align:right}
+@media(max-width:800px){
+.fluke-cs .tf .morph{font-size:7vw}
+.fluke-cs .tfb .t1{grid-column:1/span 7}
+.fluke-cs .tfb .t2{grid-column:8/span 5}
+.fluke-cs .tfb .t1,.fluke-cs .tfb .t2{height:46vw;font-size:35vw}
+.fluke-cs .tfb .roles{grid-column:1/-1;margin:8px 0 0}
+.fluke-cs .tfb .roles div{padding:13px 0}
+.fluke-cs .tfb .fname{grid-template-columns:1fr}
+.fluke-cs .tfb .fname b{font-size:26vw;white-space:nowrap}
+.fluke-cs .tfb .fname em{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+.fluke-cs .tfb .t1 b,.fluke-cs .tfb .t2 b,.fluke-cs .tfb .fname.in .bl{animation:none}
+}
+
+
+/* 04 DN way: the lamps come up as the table scrolls in; on phones the picture pans from left to right */
+.fluke-cs .calmcan::after{content:"";position:absolute;inset:0;background:#000;pointer-events:none}
+.fluke-cs .calmcan::after{opacity:calc(.64 - .64*var(--cp,1))}
+
+/* 02 rush to calm: red and lime wires untangle and engrave the word CALM while the tile is pinned */
+.fluke-cs .rushwrap{grid-column:1/span 8;position:relative;margin-top:clamp(36px,5vw,80px)}
+.fluke-cs .rushwrap::after{content:"";display:block;height:210vh}
+.fluke-cs .rushwrap .noise{position:sticky;top:var(--st,40px);width:100%;margin:0;max-height:calc(100svh - 32px);background:#050505;touch-action:pan-y}
+.fluke-cs .rushwrap canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fluke-cs .rushwrap .rushw{position:absolute;inset:0;display:grid;place-items:center;font:800 clamp(56px,10.5vw,168px)/1 "Inter",sans-serif;letter-spacing:-.05em;text-transform:uppercase;color:#fff;
+  opacity:var(--ro,1);filter:blur(var(--rb,0px));transform:translate(var(--rx,0px),var(--ry,0px)) scale(var(--rs,1));pointer-events:none}
+.fluke-cs .rushwrap .rushw::before,.fluke-cs .rushwrap .rushw::after{content:attr(data-t);position:absolute;inset:0;display:grid;place-items:center;mix-blend-mode:screen;opacity:.85}
+.fluke-cs .rushwrap .rushw::before{color:#F0303A;transform:translate(var(--gx,8px),var(--gy,0px))}
+.fluke-cs .rushwrap .rushw::after{color:#C9DC6E;transform:translate(calc(var(--gx,8px) * -1),calc(var(--gy,0px) * -1))}
+.fluke-cs .rushwrap .c1{opacity:var(--a1,1)}
+.fluke-cs .rushwrap .c2{opacity:var(--a2,0);color:#fff}
+.fluke-cs .rushwrap~.calmcan{position:sticky;top:var(--st2,120px);align-self:start;margin-top:clamp(36px,5vw,80px);margin-bottom:-56px}
+@media(max-width:800px){
+.fluke-cs .rushwrap{grid-column:1/-1}
+.fluke-cs .rushwrap::after{height:160vh}
+.fluke-cs .rushwrap .noise{aspect-ratio:4/5}
+.fluke-cs .rushwrap .rushw{font-size:clamp(64px,21vw,150px)}
+.fluke-cs .rushwrap~.calmcan{position:relative;top:auto;margin-top:clamp(36px,5vw,80px);margin-bottom:0}
+}
+
+/* 05 solution: the ticks and the line write themselves down the sheet as it scrolls in */
+.fluke-cs .solst{grid-column:1/-1;aspect-ratio:3/2;max-height:calc(100svh - 32px);width:100%;margin-top:clamp(48px,6vw,96px);background:#0b3f2a!important}
+.fluke-cs .solin{position:absolute;inset:0;transform:scale(calc(1.07 - var(--p,.5) * .07))}
+.fluke-cs .solin img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.fluke-cs .solin .ink{mix-blend-mode:multiply;clip-path:inset(0 0 calc(100% - clamp(20%,calc(20% + (var(--p,1) - .27) * 340%),100%)) 0)}
+@media(max-width:700px){
+.fluke-cs .solst{aspect-ratio:1/1}
+.fluke-cs .solin img{object-position:38% 50%}
+}
+@media(prefers-reduced-motion:reduce){
+.fluke-cs .solin{transform:none}
+.fluke-cs .solin .ink{clip-path:none}
+}
+
+/* 05 challenges: the sketch draws itself, the camera visits each ball, the red line finds the pocket */
+.fluke-cs .chwrap{grid-column:1/-1;position:relative;margin-top:clamp(36px,5vw,72px)}
+.fluke-cs .chwrap::after{content:"";display:block;height:520vh}
+.fluke-cs .chst{position:sticky;top:var(--st,16px);width:100%;height:min(calc(100svh - 32px),64vw);background:#0b3f2a!important}
+.fluke-cs .chst canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fluke-cs .chcap{position:absolute;left:0;bottom:0;z-index:2;display:flex;align-items:baseline;gap:14px;background:#fff;color:#0a0a0a;padding:14px 20px 15px;transform:translateY(101%);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+.fluke-cs .chcap.on{transform:none}
+.fluke-cs .chcap em{font:500 12px/1 "Inter",sans-serif;font-style:normal;color:#8a8a85;font-variant-numeric:tabular-nums}
+.fluke-cs .chcap b{font:300 clamp(17px,1.9vw,30px)/1.1 "Inter",sans-serif;letter-spacing:.05em;text-transform:uppercase}
+.fluke-cs .chdots{position:absolute;right:20px;bottom:22px;z-index:2;display:flex;gap:9px}
+.fluke-cs .chdots i{width:9px;height:9px;border-radius:50%;border:1px solid rgba(255,255,255,.75);transition:background .3s,border-color .3s}
+.fluke-cs .chdots i.on{background:#F0303A;border-color:#F0303A}
+@media(max-width:700px){
+.fluke-cs .chst{height:auto;aspect-ratio:1/1.2}
+.fluke-cs .chwrap::after{height:400vh}
+.fluke-cs .chcap{padding:11px 14px 12px;gap:10px}
+.fluke-cs .chdots{right:12px;bottom:auto;top:12px;gap:7px}
+.fluke-cs .chdots i{width:8px;height:8px}
+}
+@media(prefers-reduced-motion:reduce){
+.fluke-cs .chwrap::after{display:none}
+.fluke-cs .chcap,.fluke-cs .chdots{display:none}
+}
+
+/* final pass: one text axis (column 5), notes on the left margin, bigger type, calmer motion */
+.fluke-cs .sh{justify-content:space-between}
+.fluke-cs .sh h2{transform:none}
+.fluke-cs .sh .n{font-size:14px;color:var(--soft)}
+.fluke-cs .say,.fluke-cs .way .q{font:300 clamp(22px,2.75vw,46px)/1.22 "Inter",sans-serif;letter-spacing:.03em;text-transform:uppercase;text-wrap:wrap}
+.fluke-cs .say .ind{display:inline-block;width:calc((100vw - 2*var(--pad))/12)}
+.fluke-cs .strip span,.fluke-cs .spec span{font-size:14px;color:#a3a39c}
+.fluke-cs .strip b{font-size:15px}
+.fluke-cs .way .c{grid-column:5/-1;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,48px);margin-top:clamp(28px,3.4vw,54px)}
+.fluke-cs .hur .r{grid-template-columns:repeat(12,minmax(0,1fr));padding:clamp(20px,2vw,30px) 0}
+.fluke-cs .hur .r em{grid-column:1;font-size:14px}
+.fluke-cs .hur .r s{grid-column:2/span 3;font-size:clamp(16px,1.3vw,21px);color:#a3a39c}
+.fluke-cs .hur .r i{display:none}
+.fluke-cs .hur .r p{grid-column:5/-1;font-size:clamp(17px,1.5vw,23px)}
+.fluke-cs .hur p b{font-size:13px}
+.fluke-cs .kill s{color:#77776f}
+.fluke-cs .kill span{font-size:17px;color:#414141}
+.fluke-cs .pill span{font-size:clamp(16px,1.3vw,20px);color:#b4b4ad}
+.fluke-cs .pill .r{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
+.fluke-cs .voice p{font-size:clamp(22px,3.2vw,54px)}
+.fluke-cs .dr{grid-column:9/span 4;aspect-ratio:3/4;margin-top:clamp(36px,5vw,72px)}
+.fluke-cs .dr video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fluke-cs .pill b{font-size:clamp(44px,5.8vw,98px)}
+.fluke-cs .pill .r{padding-top:clamp(14px,2vw,30px)}
+.fluke-cs .voice p{filter:blur(4px);opacity:.75}
+/* back panel: the can turns in studio light, the pack's own ribbon passes behind and in front */
+.fluke-cs .pw .sh{padding-top:clamp(64px,8vw,130px)}
+.fluke-cs .pw{padding-bottom:0;clip-path:none!important}
+.fluke-cs .rib{height:460vh;position:relative}
+.fluke-cs .ribs{position:sticky;top:0;height:100svh;overflow:hidden}
+.fluke-cs .ribs canvas{position:absolute;inset:0;width:100%;height:100%}
+.fluke-cs .ribt{position:absolute;top:50%;width:min(18.5vw,300px);opacity:0;transform:translateY(calc(-50% + 34px));transition:opacity .6s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.fluke-cs .ribt:nth-of-type(odd){right:var(--pad)}
+.fluke-cs .ribt:nth-of-type(even){left:var(--pad)}
+.fluke-cs .ribt.on{opacity:1;transform:translateY(-50%)}
+.fluke-cs .ribt.off{transform:translateY(calc(-50% - 34px))}
+.fluke-cs .ribt svg{width:clamp(36px,3.6vw,56px);fill:none;stroke:#151515;stroke-width:1.8;display:block;margin-bottom:16px}
+.fluke-cs .ribt h3{margin:0;font:800 clamp(20px,2.35vw,38px)/1.04 "Inter",sans-serif;letter-spacing:-.025em}
+.fluke-cs .ribt p{margin:12px 0 0;font:400 clamp(15px,1.15vw,18px)/1.5 "Inter",sans-serif;color:#4a4a45}
+/* out there */
+.fluke-cs .outg{margin-top:var(--g)}
+.fluke-cs .outg img{display:block}
+.fluke-cs .outg .o3{grid-column:1/span 5;aspect-ratio:1/1;background:#0a0a0a;outline:1px solid #2e2e2b;outline-offset:-1px}
+.fluke-cs .pn{position:absolute;inset:0;padding:clamp(18px,2.2vw,34px);display:grid;grid-template:auto 1fr auto/1fr 1fr;font:300 clamp(15px,1.35vw,21px)/1.3 "Inter",sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#fff}
+.fluke-cs .pn span+span{text-align:right}
+.fluke-cs .pn .flogo{grid-column:1/-1;width:64%;margin:auto}
+.fluke-cs .pn em{grid-column:1/-1;font-style:normal;max-width:32ch}
+.fluke-cs .outg .o4{grid-column:6/span 7;background:#cfcfca}
+.fluke-cs .pr{position:absolute;background:#fff;padding:1.6%;width:38%;left:31%;top:9%;box-shadow:0 18px 40px rgba(0,0,0,.22);--k:clamp(0,calc((var(--p,.5) - var(--o))*5),1);transform:translate(calc(var(--x)*1%),calc((1 - var(--k))*-160% + var(--y)*1%)) rotate(calc(var(--r)*1deg + (1 - var(--k))*18deg))}
+.fluke-cs .pr img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.fluke-cs .p1{--o:.10;--x:-42;--y:6;--r:-9}
+.fluke-cs .p2{--o:.19;--x:44;--y:10;--r:7}
+.fluke-cs .p3{--o:.28;--x:0;--y:4;--r:-2}
+.fluke-cs .stk{position:absolute;z-index:3;letter-spacing:-.02em;font:800 clamp(15px,1.9vw,30px)/1.05 "Inter",sans-serif;color:#151515;cursor:default;transition:transform .45s cubic-bezier(.2,1.5,.4,1)}
+.fluke-cs .s1{left:9%;bottom:11%;background:#F15C4C;padding:.62em .8em;transform:rotate(-7deg)}
+.fluke-cs .s2{right:8%;top:9%;background:#C8DB4B;border-radius:50%;width:5.4em;height:5.4em;display:grid;place-items:center;text-align:center;transform:rotate(11deg)}
+.fluke-cs .s1:hover{transform:rotate(3deg) scale(1.07)}
+.fluke-cs .s2:hover{transform:rotate(-8deg) scale(1.07)}
+/* digital */
+.fluke-cs .spin:active{cursor:grabbing}
+.fluke-cs .spin canvas{position:absolute;inset:0;width:100%;height:100%}
+.fluke-cs .spin .hint{position:absolute;right:18px;top:18px;font:500 14px/1 "Inter",sans-serif;color:#0a0a0a}
+.fluke-cs .run{position:absolute;left:10%;right:4%;top:0;animation:fl-run 14s cubic-bezier(.7,0,.2,1) infinite}
+.fluke-cs .run p{margin:0;height:calc(100cqh);display:flex;align-items:center;font:800 clamp(15px,2.05vw,33px)/1.02 "Inter",sans-serif;letter-spacing:-.035em}
+@keyframes fl-run{0%,20%{transform:none}33%,53%{transform:translateY(-100cqh)}66%,86%{transform:translateY(-200cqh)}100%{transform:translateY(-300cqh)}}
+/* your shot */
+.fluke-cs .shot{padding-top:clamp(50px,6vw,100px)}
+.fluke-cs .shot .stile{display:block;width:100%;max-width:none;padding:0;border:0;aspect-ratio:21/9;cursor:pointer;background:#0f5a2c}
+.fluke-cs .stile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fluke-cs .stile i{position:absolute;left:50%;top:50%;width:92px;height:92px;margin:-46px;border-radius:50%;background:#fff;transition:opacity .4s,transform .4s}
+.fluke-cs .stile i::after{content:"";position:absolute;left:38%;top:30%;border:19px solid transparent;border-left:28px solid #0a0a0a;border-right:0}
+.fluke-cs .stile.go i{opacity:0;transform:scale(.6)}
+.fluke-cs .stile:hover i{transform:scale(1.08)}
+.fluke-cs .stile:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.fluke-cs .shot .tap{font-size:16px;color:#b4b4ad}
+.fluke-cs .flogo{display:block;height:auto}
+@media(max-width:800px){
+.fluke-cs .say,.fluke-cs .way .q{font-size:clamp(21px,6vw,30px);letter-spacing:.02em}
+.fluke-cs .say .ind{width:14vw}
+.fluke-cs .way .c{grid-column:1/-1;grid-template-columns:1fr}
+.fluke-cs .hur .r{grid-template-columns:1fr}
+.fluke-cs .hur .r em,.fluke-cs .hur .r s,.fluke-cs .hur .r p{grid-column:1}
+.fluke-cs .dr{grid-column:1/-1}
+.fluke-cs .outg .tile{grid-column:1/-1!important}
+.fluke-cs .outg .o4{aspect-ratio:1/1}
+.fluke-cs .pill .r{grid-template-columns:1fr;gap:4px;padding-bottom:16px}
+.fluke-cs .pill .r span{padding-bottom:0}
+.fluke-cs .ribt,.fluke-cs .ribt:nth-of-type(n){top:auto;bottom:4svh;left:var(--pad);right:var(--pad);width:auto;transform:translateY(24px)}
+.fluke-cs .ribt.on{transform:none}
+.fluke-cs .ribt svg{width:32px;margin-bottom:8px}
+.fluke-cs .ribt h3{font-size:22px}
+.fluke-cs .ribt p{margin-top:6px}
+.fluke-cs .shot .stile{aspect-ratio:4/3}
+.fluke-cs .stile video{object-position:62% 50%}
+}
+@media(prefers-reduced-motion:reduce){
+.fluke-cs .run{animation:none}
+}
+/* 11: the old computer */
+.fluke-cs .crtw{height:460vh;position:relative;margin-top:clamp(36px,5vw,72px)}
+.fluke-cs .crts{position:sticky;top:0;height:100svh;overflow:hidden;background:#000}
+.fluke-cs .crtz{position:absolute;left:50%;top:50%;width:max(100vw,177.8svh);aspect-ratio:2300/1294;transform:translate(-50%,-50%) scale(var(--z,1));transform-origin:50% 40%;will-change:transform}
+.fluke-cs .crtz canvas{position:absolute;left:34.7%;top:20.1%;width:30.6%;height:39.8%}
+.fluke-cs .crtz img{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:800px){
+.fluke-cs .crtw{height:360vh}
+.fluke-cs .crts{top:14svh;height:72svh}
+.fluke-cs .crtz{width:max(100vw,128svh)}
+}
+
+/* 09 gallery: black and white take turns */
+.fluke-cs .hnd{position:relative;margin-top:clamp(72px,9vw,150px);aspect-ratio:3/2;overflow:hidden;background:#4f86ad}
+.fluke-cs .hnd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.fluke-cs .hndt{position:absolute;z-index:1;left:0;right:0;top:19%;margin:0;text-align:center;white-space:nowrap;color:#fff;font:300 7.1vw/1 "Inter",sans-serif;letter-spacing:.015em;text-transform:uppercase;transform:translateY(calc((.5 - var(--p,.5))*-190%))}
+.fluke-cs .hnd img+p+img{z-index:2}
+.fluke-cs .sec.dk{padding-bottom:0}
+@media(max-width:800px){
+.fluke-cs .hnd{aspect-ratio:4/5}
+.fluke-cs .hndt{font-size:15.5vw;line-height:.98;white-space:normal;top:3.5%;transform:none;padding:0 var(--pad);text-align:left}
+}
+@media(prefers-reduced-motion:reduce){
+.fluke-cs .hndt{transform:none}
+}
+
+/* 09 key line drawing on black: lines first, then the print */
+.fluke-cs .kld{position:relative;padding:clamp(72px,9vw,150px) var(--pad) 0}
+.fluke-cs .kld svg{display:block;width:100%;height:auto;overflow:visible}
+.fluke-cs .kld .say{position:absolute;z-index:2;left:var(--pad);top:clamp(72px,9vw,150px);margin:0;color:#fff}
+.fluke-cs .kld .art{clip-path:inset(0 100% 0 0);transition:clip-path 1.9s cubic-bezier(.65,0,.15,1) .9s}
+.fluke-cs .kld .cutl{fill:none;stroke:#E5308C;stroke-width:.55;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2s cubic-bezier(.6,0,.2,1)}
+.fluke-cs .kld .fold path{stroke:#37B7E5;stroke-width:.5;stroke-dasharray:2.6 1.8;fill:none}
+.fluke-cs .kld .fold{opacity:0;transition:opacity .6s .7s}
+.fluke-cs .dm path,.fluke-cs .rg path,.fluke-cs .rg circle{fill:none;stroke:#8d8d87;stroke-width:.35}
+.fluke-cs .dm text{fill:#c9c9c3;font:400 6.1px "Inter",sans-serif}
+.fluke-cs .dm,.fluke-cs .rg{opacity:0;transition:opacity .8s 2.3s}
+.fluke-cs .kld.in .art{clip-path:inset(0)}
+.fluke-cs .kld.in .cutl{stroke-dashoffset:0}
+.fluke-cs .kld.in .fold,.fluke-cs .kld.in .dm,.fluke-cs .kld.in .rg{opacity:1}
+.fluke-cs .kin{position:absolute;left:var(--pad);bottom:1.5%;display:flex;align-items:flex-end;gap:clamp(18px,2.4vw,40px);opacity:0;transform:translateY(24px);transition:opacity .9s 1.9s,transform .9s 1.9s cubic-bezier(.2,.7,.2,1)}
+.fluke-cs .kld.in .kin{opacity:1;transform:none}
+.fluke-cs .kin img{width:21vw;height:auto;display:block}
+.fluke-cs .kin p{margin:0;font:400 clamp(14px,1.05vw,16px)/1.75 "Inter",sans-serif;color:#b4b4ad}
+.fluke-cs .kin i{display:inline-block;width:18px;vertical-align:.28em;margin-right:7px;border-top:2px solid #E5308C}
+.fluke-cs .kin i.f{border-top:2px dashed #37B7E5;margin-left:12px}
+@media(max-width:800px){
+.fluke-cs .kld .say{position:static;margin-bottom:26px}
+.fluke-cs .dm,.fluke-cs .rg{display:none}
+.fluke-cs .kld svg{width:calc(100% + 2*var(--pad));margin-left:calc(var(--pad)*-1)}
+.fluke-cs .kin{position:static;margin-top:22px}
+.fluke-cs .kin img{width:42vw}
+}
+@media(prefers-reduced-motion:reduce){
+.fluke-cs .kld .art{clip-path:none}
+.fluke-cs .kld .cutl{stroke-dashoffset:0}
+.fluke-cs .kld .fold,.fluke-cs .dm,.fluke-cs .rg,.fluke-cs .kin{opacity:1;transform:none}
+}
+
+/* LAYOUT. One gap everywhere, a square pair is exactly as tall as a 2:1 banner, text sits on the same two columns.
+   Headings: Inter capitals at the weight of ENERGY WITH PURPOSE on the can. Everything that is not a picture is black or white. */
+.fluke-cs{--o:clamp(8px,.85vw,14px);--m:clamp(18px,4vw,84px);--pad:var(--m);--hw:450;--air:clamp(96px,13vw,216px)}
+.fluke-cs .wh,.fluke-cs .bk{position:relative;padding:0 0 var(--air)}
+.fluke-cs .bk{background:#0a0a0a;color:#fff;--sf:#a8a8a4;--ln:#2c2c2a;--sq:#141414}
+.fluke-cs .wh{background:#fff;color:#0a0a0a;--sf:#62625e;--ln:#dededa;--sq:#f3f3f1}
+.fluke-cs .wh+.wh{padding-top:0}
+.fluke-cs .tx h2,.fluke-cs .tx h3,.fluke-cs .box6 h3,.fluke-cs .kld .say,.fluke-cs .fin blockquote,.fluke-cs .hndt{font-weight:var(--hw);letter-spacing:.03em;text-transform:uppercase}
+.fluke-cs .pr2,.fluke-cs .tri{display:grid;gap:var(--o);padding:0 var(--m)}
+.fluke-cs .pr2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fluke-cs .tri{grid-template-columns:repeat(3,minmax(0,1fr))}
+.fluke-cs .sq{aspect-ratio:1/1}
+.fluke-cs .sq>img,.fluke-cs .sq>video,.fluke-cs .ban>img,.fluke-cs .tri .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.fluke-cs .sq[data-p]>img,.fluke-cs .ban>img,.fluke-cs .tri .tile img{transform:scale(calc(1.07 - .07*var(--p,.5)))}
+.fluke-cs .sq.flat>img,.fluke-cs .ban.flat>img{transform:none!important}
+.fluke-cs .ban{margin:0 var(--m);aspect-ratio:2/1}
+.fluke-cs .ban>img{object-position:var(--op,50% 50%)}
+.fluke-cs .bk .pr2+*,.fluke-cs .bk .ban+*,.fluke-cs .bk .film+*,.fluke-cs .wh .pr2+*,.fluke-cs .wh .ban+*{margin-top:var(--o)}
+.fluke-cs .sheet{background:#fff}
+.fluke-cs .sheet>img{object-fit:contain}
+/* text rows */
+.fluke-cs .tx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--o);padding:var(--air) var(--pad) clamp(56px,7vw,116px)}
+.fluke-cs .bk .tx,.fluke-cs .wh .tx{margin-top:0}
+.fluke-cs .tx h2,.fluke-cs .tx h3{margin:0;font-size:clamp(32px,4.6vw,80px);line-height:1.04}
+.fluke-cs .no{display:block;font:400 clamp(14px,1.05vw,16px)/1 "Inter",sans-serif;letter-spacing:0;color:var(--sf);margin-bottom:clamp(16px,1.7vw,28px)}
+.fluke-cs .tx>div{max-width:620px;align-self:end}
+.fluke-cs .tx .st{margin:0;font:400 clamp(20px,1.95vw,34px)/1.3 "Inter",sans-serif;letter-spacing:-.012em;text-wrap:pretty}
+.fluke-cs .tx .nt{margin:clamp(14px,1.3vw,22px) 0 0;font:400 clamp(15px,1.1vw,17px)/1.55 "Inter",sans-serif;color:var(--sf);max-width:44ch}
+.fluke-cs .tx .nt b{font-weight:400;color:inherit}
+/* 01 */
+.fluke-cs .bk .strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--o);margin:0;border:0;padding:0 var(--pad) clamp(40px,4.5vw,76px)}
+.fluke-cs .bk .strip div{padding:0!important;border:0}
+.fluke-cs .bk .strip span{font-size:14px;color:var(--sf);margin-bottom:10px}
+.fluke-cs .bk .strip b{font-weight:400;font-size:15px;line-height:1.45}
+.fluke-cs .bk .spec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--o);border:0;padding:clamp(56px,7vw,116px) var(--pad) 0;margin:0}
+.fluke-cs .bk .spec div{border:0;padding:0}
+.fluke-cs .bk .spec div:first-child{grid-column:1/span 2}
+.fluke-cs .bk .spec b{font-weight:var(--hw);font-size:clamp(48px,6.4vw,112px);line-height:.95;letter-spacing:-.02em}
+.fluke-cs .bk .spec b small{font-weight:400}
+.fluke-cs .bk .spec span{display:block;margin-top:12px;font-size:15px;color:var(--sf)}
+/* 02 */
+.fluke-cs .pr2 .rushwrap,.fluke-cs .pr2 .rushwrap~.calmcan{grid-column:auto;margin:0}
+.fluke-cs .rushwrap::after{height:150vh}
+.fluke-cs .pr2 .rushwrap .noise{aspect-ratio:1/1;outline:0}
+.fluke-cs .pr2 .calmcan{aspect-ratio:1/1;max-height:calc(100svh - 32px);background:#0a0a0a!important;display:block}
+.fluke-cs .pr2 .calmcan img{filter:none;animation:none}
+.fluke-cs .rushwrap .rushw{font-size:clamp(56px,8.6vw,150px)}
+.fluke-cs .noise .chip{display:none}
+/* 03 */
+.fluke-cs .tri figure{margin:0}
+.fluke-cs .tri .tile{aspect-ratio:3/4}
+.fluke-cs .tri figcaption{padding:16px 12px 0 0;font:400 clamp(15px,1.1vw,17px)/1.45 "Inter",sans-serif;color:var(--sf)}
+.fluke-cs .tri figcaption b{display:block;font-weight:500;color:#0a0a0a}
+/* 04 */
+.fluke-cs .chwrap{margin:0 var(--m)}
+.fluke-cs .chwrap::after{height:330vh}
+.fluke-cs .chst{height:calc(100svh - 32px);contain:strict;width:100%}
+.fluke-cs .chst canvas{will-change:transform}
+.fluke-cs .chcap b{font-weight:var(--hw)}
+.fluke-cs .chdots i.on{background:#F15C4C;border-color:#F15C4C}
+.fluke-cs .chdots i{border-color:#0a0a0a}
+.fluke-cs .bk .hur{border:0;margin:0;padding:clamp(72px,9vw,150px) var(--pad)}
+.fluke-cs .bk .hur .r{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--o);padding:clamp(18px,1.9vw,30px) 0;border-bottom:1px solid var(--ln)}
+.fluke-cs .bk .hur .r:first-child{border-top:1px solid var(--ln)}
+.fluke-cs .hur .r em{display:none}
+.fluke-cs .bk .hur .r s,.fluke-cs .bk .hur .r p{grid-column:auto;font:400 clamp(17px,1.5vw,25px)/1.35 "Inter",sans-serif;letter-spacing:-.008em;text-transform:none}
+.fluke-cs .bk .hur .r s{color:#80807b;text-decoration-color:#F15C4C;text-decoration-thickness:2px}
+.fluke-cs .bk .hur .r p{color:#fff}
+.fluke-cs .bk .solst{width:auto;margin:0 var(--m);aspect-ratio:3/2;max-height:none}
+/* 05 */
+.fluke-cs .wh .kill{margin:0;padding:0 var(--pad)}
+.fluke-cs .wh .kill .r{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--o);align-items:baseline;border-bottom:1px solid var(--ln);padding:clamp(20px,2.2vw,36px) 0}
+.fluke-cs .wh .kill .r:first-child{border-top:1px solid var(--ln)}
+.fluke-cs .wh .kill s{font-weight:var(--hw);font-size:clamp(22px,2.7vw,46px);line-height:1.1;letter-spacing:.02em;color:#0a0a0a;text-decoration-color:#F15C4C;text-decoration-thickness:4px}
+.fluke-cs .wh .kill span{font-size:clamp(16px,1.3vw,21px);color:var(--sf);padding:0;max-width:34ch}
+/* 06 */
+.fluke-cs .pos{background:#fff}
+.fluke-cs .pos .pill{position:absolute;inset:0;margin:0;padding:clamp(18px,2.4vw,40px);display:flex;flex-direction:column;justify-content:space-between;color:#0a0a0a}
+.fluke-cs .pos .pill .r{display:block;padding:0!important;border:0}
+.fluke-cs .pos .pill b{display:block;font-weight:var(--hw);font-size:clamp(44px,6.8vw,120px);line-height:1;letter-spacing:.01em}
+.fluke-cs .pos .pill span{display:block;padding:10px 0 0;font-size:clamp(15px,1.2vw,19px);color:#62625e}
+.fluke-cs .pr2 .dr{grid-column:auto;margin:0;aspect-ratio:1/1}
+/* 07 */
+.fluke-cs .swt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--o);padding:0 var(--m)}
+.fluke-cs .swt div{aspect-ratio:1/1;padding:clamp(12px,1.3vw,22px);display:flex;flex-direction:column;justify-content:flex-end;font:400 15px/1.45 "Inter",sans-serif;outline:0!important}
+.fluke-cs .swt div:first-child{box-shadow:inset 0 0 0 1px var(--ln)}
+.fluke-cs .swt b{font-weight:500}
+.fluke-cs .wh.tf .tfl{padding:clamp(24px,3vw,48px) var(--pad) clamp(72px,9vw,150px)}
+.fluke-cs .wh.tf .morph{font-size:7.15vw}
+.fluke-cs .tf .bl.r{background:#F15C4C}
+.fluke-cs .tf .bl.g{background:#C8DB4B}
+.fluke-cs #wr{background:linear-gradient(#0a0a0a,#0a0a0a) no-repeat 0 50%/calc(var(--w,0)*100%) 2px,linear-gradient(var(--rule),var(--rule)) no-repeat 0 50%/100% 2px}
+.fluke-cs .pr2.tfb{margin:0}
+.fluke-cs .pr2.tfb .t1,.fluke-cs .pr2.tfb .t2{grid-column:auto;height:auto;font-size:clamp(170px,31vw,560px)}
+.fluke-cs .pr2.tfb .t1{background:#0a0a0a;color:#fff}
+.fluke-cs .pr2.tfb .t2{background:#f3f3f1;color:#0a0a0a}
+.fluke-cs .tx2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--o);align-items:end;padding:clamp(56px,7vw,116px) var(--pad) 0;margin:0!important}
+.fluke-cs .tx2 .fname{display:block;grid-column:auto;margin:0;border:0;padding:0}
+.fluke-cs .tx2 .fname b{display:block;white-space:nowrap;font-weight:var(--hw);font-size:clamp(88px,13.5vw,240px);line-height:.95;letter-spacing:-.01em;margin-left:-.05em}
+.fluke-cs .tx2 .fname b span{font:inherit;color:inherit;letter-spacing:inherit}
+.fluke-cs .tx2 .fname b i{font-style:normal}
+.fluke-cs .tx2 .fname em{font-style:normal;display:block;margin-top:18px;padding:0;font-size:15px;color:var(--sf)}
+.fluke-cs .tx2 .roles{grid-column:auto;margin:0;border:0;align-self:end}
+.fluke-cs .tx2 .roles div{border-color:var(--ln);padding:14px 0}
+.fluke-cs .tx2 .roles div:first-child{border-top:1px solid var(--ln)}
+/* 08 */
+.fluke-cs .bx{margin-top:0}
+.fluke-cs .bk .film{margin:var(--o) var(--m) 0;aspect-ratio:2/1}
+.fluke-cs .box6{background:#fff;color:#0a0a0a}
+.fluke-cs .box6 h3{position:absolute;left:clamp(18px,2.4vw,40px);top:clamp(18px,2.4vw,40px);margin:0;font-size:clamp(32px,4.6vw,80px);line-height:1.04}
+.fluke-cs .box6 dl{position:absolute;left:clamp(18px,2.4vw,40px);right:clamp(18px,2.4vw,40px);bottom:clamp(18px,2.4vw,40px);margin:0;font:400 clamp(15px,1.12vw,18px)/1.45 "Inter",sans-serif}
+.fluke-cs .box6 dl div{display:grid;grid-template-columns:minmax(84px,1fr) 2fr;gap:12px;padding:11px 0;border-top:1px solid #dededa}
+.fluke-cs .box6 dt{color:#62625e}
+.fluke-cs .box6 dd{margin:0}
+.fluke-cs .bk .kld2{margin-top:0}
+.fluke-cs .kld{padding:var(--air) var(--pad) var(--air)}
+.fluke-cs .kld .say{top:var(--air);font-size:clamp(32px,4.6vw,80px);line-height:1.04}
+.fluke-cs .kld .say .ind{display:none}
+.fluke-cs .hi{background-image:none!important;padding:0}
+.fluke-cs .bk .hnd{margin:var(--o) var(--m) 0;aspect-ratio:2/1}
+.fluke-cs .hnd img{object-position:50% 46%}
+.fluke-cs .hndt{font-size:6.1vw}
+/* 09 */
+.fluke-cs .bk .voice{margin:0;padding:0 var(--pad);gap:clamp(20px,2.6vw,44px)}
+.fluke-cs .voice p,.fluke-cs .voice p:nth-child(even){margin:0;text-align:left;width:auto;font-weight:var(--hw);font-size:clamp(24px,4.6vw,80px);line-height:1.08;letter-spacing:.03em}
+.fluke-cs .voice p.rv.in,.fluke-cs .voice p{filter:none;opacity:1;color:#fff}
+.fluke-cs .voice p.rv:not(.in){opacity:0}
+.fluke-cs .voice p span{color:#6f6f6a;transition:color .4s}
+.fluke-cs .voice p:hover,.fluke-cs .voice p.lit{background-image:none!important;transform:none}
+.fluke-cs .voice p:hover,.fluke-cs .voice p:hover span,.fluke-cs .voice p.lit,.fluke-cs .voice p.lit span{color:#fff!important}
+.fluke-cs .still2{background:#f6f5f2}
+.fluke-cs .still2>img{object-fit:contain}
+.fluke-cs .pr2.outg{margin-top:var(--o)}
+.fluke-cs .pr2.outg .o3,.fluke-cs .pr2.outg .o4{grid-column:auto;aspect-ratio:1/1;outline:0}
+.fluke-cs .s1{background:#0a0a0a;color:#fff}
+.fluke-cs .s2{background:#fff}
+/* 10 */
+.fluke-cs .crtw{margin:0 var(--m)}
+/* 11 */
+.fluke-cs .fin .stile{display:block;width:calc(100% - 2*var(--m));margin:0 var(--m);padding:0;border:0;aspect-ratio:2/1;cursor:pointer;background:#0f5a2c}
+.fluke-cs .fin .stile:focus-visible{outline:2px solid #0a0a0a;outline-offset:3px}
+.fluke-cs .fin blockquote{margin:0;padding:var(--air) var(--pad) 0;font-family:"Inter",sans-serif;font-size:clamp(28px,4.6vw,80px);line-height:1.04}
+.fluke-cs .wh.fin{padding-bottom:0}
+.fluke-cs .fin .endrow{padding-top:var(--air)}
+.fluke-cs .fin #replay{color:#62625e!important;min-height:44px}
+.fluke-cs .endrow b{font-weight:400}
+.fluke-cs .credits b{font-weight:400}
+@media(max-width:700px){
+.fluke-cs .pr2,.fluke-cs .tx,.fluke-cs .tx2{grid-template-columns:minmax(0,1fr)}
+.fluke-cs .tx{row-gap:24px}
+.fluke-cs .tx2{row-gap:36px}
+.fluke-cs .tri{grid-template-columns:minmax(0,1fr);row-gap:30px}
+.fluke-cs .tri .tile{aspect-ratio:1/1}
+.fluke-cs .tri .tile img{object-position:50% 32%}
+.fluke-cs .ban{aspect-ratio:1/1}
+.fluke-cs .ban>img{object-position:var(--om,50% 50%)}
+.fluke-cs .ban.still2{aspect-ratio:1600/693}
+.fluke-cs .bk .film,.fluke-cs .fin .stile{aspect-ratio:4/3}
+.fluke-cs .bk .strip{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}
+.fluke-cs .bk .spec{grid-template-columns:minmax(0,1fr);row-gap:32px}
+.fluke-cs .bk .spec div:first-child{grid-column:auto}
+.fluke-cs .pr2 .calmcan{max-height:none}
+.fluke-cs .chst{height:78svh;aspect-ratio:auto}
+.fluke-cs .chwrap::after{height:260vh}
+.fluke-cs .rushwrap .rushw{font-size:20vw}
+.fluke-cs .rushwrap::after{height:120vh}
+.fluke-cs .bk .hur .r,.fluke-cs .wh .kill .r{grid-template-columns:minmax(0,1fr);gap:8px}
+.fluke-cs .bk .solst{aspect-ratio:1/1}
+.fluke-cs .swt{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fluke-cs .pr2.tfb .t1,.fluke-cs .pr2.tfb .t2{font-size:62vw}
+.fluke-cs .tx2 .fname b{font-size:25vw}
+.fluke-cs .pos .pill b{font-size:15vw}
+.fluke-cs .bk .hnd{aspect-ratio:4/5}
+.fluke-cs .hndt{font-size:14vw}
+.fluke-cs .voice p{font-size:clamp(24px,7.4vw,40px)}
+}
+@media(prefers-reduced-motion:reduce){
+.fluke-cs .sq>img,.fluke-cs .ban>img,.fluke-cs .tri .tile img{transform:none!important}
+}
+/* brand colours on the few words that matter: watermelon red anywhere, green apple only on black, where it reads */
+.fluke-cs .r,.fluke-cs .g{font-style:normal}
+.fluke-cs em.r{color:#F15C4C}
+.fluke-cs em.g{color:#C8DB4B}
+.fluke-cs .bk .spec div:nth-child(1) b{color:#F15C4C}
+.fluke-cs .bk .spec div:nth-child(3) b{color:#C8DB4B}
+.fluke-cs .pos .pill .r:nth-child(3) b{color:#F15C4C}
+.fluke-cs .voice p:nth-child(odd) span,.fluke-cs .voice p:nth-child(odd):hover span,.fluke-cs .voice p.lit:nth-child(odd) span{color:#F15C4C!important}
+.fluke-cs .voice p:nth-child(even) span,.fluke-cs .voice p:nth-child(even):hover span,.fluke-cs .voice p.lit:nth-child(even) span{color:#C8DB4B!important}
+@media(max-width:700px){
+.fluke-cs .wh.tf .morph{font-size:7.05vw}
+}
+.fluke-cs .ban.full{aspect-ratio:16/9}
+@media(max-width:700px){
+.fluke-cs .ban.full{aspect-ratio:16/9}
+}
+.fluke-cs .fin .stile{aspect-ratio:16/9}
+.fluke-cs .fin .stile video{object-position:50% 50%}
+@media(max-width:700px){
+.fluke-cs .fin .stile{aspect-ratio:16/9}
+.fluke-cs .stile i{transform:scale(.62)}
+}
+.fluke-cs .wh.tf .morph.cv{font-size:0;line-height:0;letter-spacing:0}
+.fluke-cs .morph.cv canvas{display:block;width:100%}
+.fluke-cs .pr2.tfb .t1 canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fluke-cs .sq>img,.fluke-cs .ban>img,.fluke-cs .tri .tile img{transform:none!important}
+.fluke-cs .pr2,.fluke-cs .tri,.fluke-cs .ban{contain:layout}
+.fluke-cs .sq,.fluke-cs .ban,.fluke-cs .tri .tile{contain:paint}
+@media(min-width:701px){
+.fluke-cs .pr2:has(.rushwrap){contain:none}
+}
+/* phone pass */
+body.done .fluke-cs #stage{touch-action:auto}
+@media(max-width:800px){
+.fluke-cs .cs-nav{position:absolute}
+.fluke-cs .bx{height:810vh}
+.fluke-cs .rib{height:340vh}
+.fluke-cs .crtw{height:270vh}
+.fluke-cs .chwrap::after{height:210vh}
+.fluke-cs .rushwrap::after{height:90vh}
+}
+.fluke-cs .tagline{text-align:center}
+@media(max-height:480px){
+.fluke-cs .hero .hint,.fluke-cs .hero .tagline{display:none}
+.fluke-cs .cs-nav{position:absolute}
+}
+.fluke-cs .bx .pts .k,.fluke-cs .bx .pts p{color:rgba(255,255,255,.78)}
+.fluke-cs .bx .sw button{color:#fff;background:rgba(0,0,0,.28);border-color:rgba(255,255,255,.28)}
+/* text for screen readers and search only: says in words what the hero draws */
+.fluke-cs .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.fluke-cs .tl{color:inherit;text-decoration:none}
+.fluke-cs .tl:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
