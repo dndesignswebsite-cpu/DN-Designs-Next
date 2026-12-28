@@ -8,8 +8,7 @@ const { addEventListener, removeEventListener, requestAnimationFrame, setTimeout
   let lenis=null;
   function syncLenis(){
     const locked=document.body.classList.contains('locked');
-    const safari=/^((?!chrome|android|crios|fxios).)*safari/i.test(navigator.userAgent);
-if(!window.Lenis||reduce||safari) return;
+    if(!window.Lenis||reduce) return;
     if(!locked&&!lenis){lenis=window.flukeScroll=new Lenis({lerp:.08,wheelMultiplier:1,smoothWheel:true});const raf=t=>{lenis&&lenis.raf(t);requestAnimationFrame(raf);};requestAnimationFrame(raf);}
     if(lenis){locked?lenis.stop():lenis.start();}
   }
