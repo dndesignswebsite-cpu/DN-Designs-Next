@@ -142,7 +142,7 @@ function OurBrandsSectionHome({ heading1, heading2 }) {
               </li>
             </Link>
 
-{/* 
+
                 <Link href="/case-studies/fluke" scroll={true}>
               <li className={`${styles["card"]} ${styles["card-6"]}`}>
                 <div
@@ -164,7 +164,7 @@ function OurBrandsSectionHome({ heading1, heading2 }) {
                   </div>
                 </div>
               </li>
-            </Link>  */}
+            </Link> 
 
 
 
@@ -514,7 +514,7 @@ Can Design
 
 
 
-              {/* <Link
+              <Link
                 href="/case-studies/fluke"
                 className={styles["mobile-casestudy-wrapper-link"]}
                 scroll={true}
@@ -564,7 +564,7 @@ Can Design
                     </div>
                   </div>
                 </div>
-              </Link>  */}
+              </Link> 
 
 
 
