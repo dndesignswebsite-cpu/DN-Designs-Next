@@ -154,7 +154,7 @@ const FILES = {
   'fluke-poster-campaign.webp': 'https://dndesigns.co.in/uploads/pages/fluke_out_wall.webp',
 
   // purana naam: break2.mp4 | YourShot
-  'fluke-snooker-cans-film.mp4': 'https://dndesigns.co.in/uploads/videos/fluke-energy-drink-product-film.mp4',
+  'fluke-snooker-cans-film.mp4': 'https://dndesigns.co.in/uploads/videos/new-scout-op-viedeo-wild-card-entry-fluke-case-study.mp4',
 
   // purana naam: break2.webp | YourShot
   'fluke-snooker-cans-film.webp': 'https://dndesigns.co.in/uploads/pages/fluke_break2.webp',
