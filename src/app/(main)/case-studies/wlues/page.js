@@ -1,12 +1,35 @@
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
-import React from "react";
-import "./wlues-case-study.css";
+/* eslint-disable @next/next/no-img-element */
+import './wlues-case-study.css';
+
+// ---- client components (animation / scroll / click logic lives in these) ----
+import PageFlags from '@/Components/WluesCaseStudy/PageFlags';
+import HeroBanner from '@/Components/WluesCaseStudy/HeroBanner';
+import Ticker from '@/Components/WluesCaseStudy/Ticker';
+import ScrollLitText from '@/Components/WluesCaseStudy/ScrollLitText';
+import BeforeAfter from '@/Components/WluesCaseStudy/BeforeAfter';
+import ProblemRows from '@/Components/WluesCaseStudy/ProblemRows';
+import LogoDraw from '@/Components/WluesCaseStudy/LogoDraw';
+import ColourSwatches from '@/Components/WluesCaseStudy/ColourSwatches';
+import FlavourCards from '@/Components/WluesCaseStudy/FlavourCards';
+import PackFill from '@/Components/WluesCaseStudy/PackFill';
+import CraveBites from '@/Components/WluesCaseStudy/CraveBites';
+import FlavourFour from '@/Components/WluesCaseStudy/FlavourFour';
+import CanShowcase from '@/Components/WluesCaseStudy/CanShowcase';
+import VictoryLap from '@/Components/WluesCaseStudy/VictoryLap';
+import BigPour from '@/Components/WluesCaseStudy/BigPour';
+import PacksFilm from '@/Components/WluesCaseStudy/PacksFilm';
+import ThrowMakhana from '@/Components/WluesCaseStudy/ThrowMakhana';
+// ---- data ----
+import { IMG } from '@/Components/WluesCaseStudy/data';
+
+
 import { notFound } from "next/navigation";
 import connectDB from "@/lib/config/database.js";
 import { getPageById } from "@/lib/services/pageService.js";
-import Image from "next/image";
+
 
 // meta tags
 export async function generateMetadata() {
@@ -58,37 +81,47 @@ export async function generateMetadata() {
 }
 // ends here
 
-async function page() {
-  let imageUrl = "https://dndesigns.co.in/uploads/pages/";
-  // ---
-  await connectDB();
-  let pageData;
-  try {
-    pageData = await getPageById("case-studies/wlues", null, true);
-  } catch (error) {
-    notFound();
-  }
 
-  if (!pageData) {
-    notFound();
-  }
 
-  // ---  SCHEMA CLEANING LOGIC START ---
-  let cleanSchema = "";
-  if (pageData.headCode) {
-    // Script tags remove karke raw JSON nikalna
-    cleanSchema = pageData.headCode
-      .replace(/<script.*?>/gi, "")
-      .replace(/<\/script>/gi, "")
-      .trim();
-    if (cleanSchema.includes('""')) {
-      cleanSchema = cleanSchema.replace(/""/g, '"');
+
+
+
+
+
+export default async function Page() {
+
+
+   // ---
+    await connectDB();
+    let pageData;
+    try {
+      pageData = await getPageById("case-studies/wlues", null, true);
+    } catch (error) {
+      notFound();
     }
-  }
-  // --- SCHEMA CLEANING LOGIC END ---
-
+  
+    if (!pageData) {
+      notFound();
+    }
+  
+    // ---  SCHEMA CLEANING LOGIC START ---
+    let cleanSchema = "";
+    if (pageData.headCode) {
+      // Script tags remove karke raw JSON nikalna
+      cleanSchema = pageData.headCode
+        .replace(/<script.*?>/gi, "")
+        .replace(/<\/script>/gi, "")
+        .trim();
+      if (cleanSchema.includes('""')) {
+        cleanSchema = cleanSchema.replace(/""/g, '"');
+      }
+    }
+    // --- SCHEMA CLEANING LOGIC END ---
+  
   return (
-    <div>
+    <div className="wlues">
+
+
       {/* schema */}
       {cleanSchema && (
         <script
@@ -99,492 +132,99 @@ async function page() {
       )}
       {/*schema ends here */}
 
-      <div className="container-fluid p-0">
-        <video
-          src="https://dndesigns.co.in/uploads/videos/wlues01final.mp4"
-          width="100%"
-          autoPlay
-          muted
-          playsInline
-          className="casestudy-video"
-        />
-      </div>
+    
 
-      <div className="container wlue-winner">
-        <div className="row align-items-center">
-          <div className="col-lg-6 col-12 col-md-6">
-            <h1 id="caststudy-heading">Wlue's</h1>
-            <p id="casestudy-span">#Onlyforwinners</p>
-          </div>
 
-          <div className="col-lg-6 col-12 col-md-6">
-            <div className="case-study-wrapper">
-              <div className="case-study-points">Wlues</div>
-              <div className="case-study-points1">Branding</div>
-              <div className="case-study-points">Visual Identity</div>
+      <PageFlags />
+
+      <HeroBanner />
+
+      <div className="wl-main">
+        <section className="intro band">
+            <h2>Makhana branding, from boring to bold</h2>
+          <ScrollLitText className="big">{"Wlue's had a very old snack and a very young audience. Everyone respected makhana. Nobody bragged about it. DN Designs took that on as a challenge, and planned the brand identity, logo and packaging design around changing it."}</ScrollLitText>
+            <dl>
+              <div><dt>Client</dt><dd>Wlue&apos;s</dd></div>
+              <div><dt>Category</dt><dd>Makhana (fox nuts), healthy snacks</dd></div>
+              <div><dt>Work</dt><dd><a href="https://dndesigns.co.in/brand-strategy">Brand strategy</a>, <a href="https://dndesigns.co.in/logo-designing">logo design</a>, <a href="https://dndesigns.co.in/packaging-design">packaging design</a></dd></div>
+              <div><dt>Year</dt><dd>2025</dd></div>
+            </dl>
+        </section>
+
+        <Ticker />
+
+        <section>
+            <div className="band blue split under">
+              <h2><span>Good for you.</span> <span>Bad for its image.</span></h2>
+              <p className="lead">Most makhana brands lean on heritage and Ayurveda. That earns respect, but it also tells a 20-year-old that this snack belongs to their parents. Wlue&apos;s had a good healthy snack. Gen Z had no reason to pick it up.</p>
             </div>
+          <BeforeAfter />
+        </section>
 
-            <div className="case-study-wrapper1">
-              <div className="case-study-points1">Packaging design</div>
-              <div className="case-study-points">Onlyforwinners</div>
-            </div>
-          </div>
-        </div>
-        <div className="row">
-          {/* <img
-            src={imageUrl + "wlues1.webp"}
-            alt=""
-            className="img-fluid mt-5 case-study-img1"
-          /> */}
+        <ProblemRows />
 
-                  <Image
-                  src={imageUrl + "wlues1.webp"}
-                  className="responsive-img mt-5 case-study-img1 wlues-three-by-two-img"
-                  alt="Wlues makhana branding case study"
-                  width={1500}
-                  height={1000}
-                   sizes="(max-width:768px) 100vw, 100vw"
-                  />
-        </div>
-
-        <div className="row align-items-start mt-5">
-          <div className="col-lg-6 col-md-6 col-12">
-            <h2 id="overview-heading1">Overview</h2>
-            <h2 id="overview-heading2">
-              From Boring to Bold: Crafting a Fun Snacking Identity
-            </h2>
-            <div className="overview-wrapper mt-5">
-              <div className="overview-points1">Food</div>
-              <div className="overview-points">Makhana Brand</div>
-              <div className="overview-points1">2025</div>
+        <section className="plan" id="plan">
+          <div className="rays" aria-hidden="true"></div>
+          <div className="band">
+            <h2>Challenge accepted</h2>
+            <p className="big">We started with brand strategy, not design. The usual question is how to make makhana look healthier. We asked who it should be for. The answer runs through every choice on this page: only for winners.</p>
+            <div className="trio">
+              <div><h3>Sell the win</h3><p>The promise moves from being good to feeling like a champion. Health backs it up, but it doesn&apos;t lead.</p></div>
+              <div><h3>Own one symbol</h3><p>One emblem does the heavy lifting, whether it sits on a pack, a sports vest or a phone screen.</p></div>
+              <div><h3>Build a system</h3><p>Logo, colour, type and packaging follow fixed rules, so every new flavour or format already knows how to look.</p></div>
             </div>
           </div>
-          <div className="col-lg-6 col-md-6 col-12">
-            <p id="overview-p">
-              Wlue’s is new-age snack brand offering Makhana for the Gen Z
-              consumers. It offers 3 flavours - Cheesy Jalapeno, Cream and Onion
-              and Peri Peri Makhana.
-            </p>
-            <h2 id="overview-h2">Problem Statement</h2>
-            <p id="overview-para">
-              Unlike traditional Makhana brands that leaned into heritage and
-              Ayurveda, Wlue’s wanted to position Makhana as a fun, modern snack
-              for Gen Z. They had to break stereotypes, educate a new audience,
-              and stand out in a crowded snacking market — all while balancing
-              clean ingredients with bold, playful branding. The core challenge:
-              making an ancient snack feel relevant, exciting, and snackable in
-              today’s digital-first world.
-            </p>
+        </section>
+
+        <LogoDraw />
+
+        <section className="band split">
+          <h2><span>Colour gets there</span> <span>before words</span></h2>
+          <p className="lead">Shoppers see a colour long before they read a name. So we left the quiet, earthy health-food look behind and picked four loud brand colours, each with a job to do.</p>
+        </section>
+
+        <ColourSwatches />
+
+        <section className="band split">
+          <h2><span>Loud first,</span> <span>friendly second</span></h2>
+          <p className="lead">Packaging design has two jobs: stop the shopper, then win them over. We gave each job its own typeface.</p>
+        </section>
+
+        <section className="type">
+          <figure><img src={IMG.periPeriMakhanaPackaging} alt="Peri peri makhana packaging design, with the name in heavy capitals and the health claims in a rounder type" /></figure>
+          <div>
+            <h3>Etrusco Now Condensed</h3>
+            <p>Stops them. Heavy, tight capitals fill the pack from edge to edge, so nobody has to guess what&apos;s inside.</p>
+            <h3>Affect</h3>
+            <p>Wins them over. Round and a little odd, it carries the health claims without sounding like a lecture.</p>
           </div>
-        </div>
-      </div>
+        </section>
 
-      <div className="container casestudy-images">
-        <div className="row">
-          <div className="col-lg-6 col-12 col-md-6 mb-3 mb-lg-0">
-            {/* <img
-              src={imageUrl + "gsadjgjhsd.webp"}
-              alt=""
-              className="img-fluid case-study-img8"
-            /> */}
+        <FlavourCards />
+        <PackFill />
+        <CraveBites />
+        <FlavourFour />
+        <CanShowcase />
+        <VictoryLap />
+        <BigPour />
+        <PacksFilm />
+        <ProblemRows won />
 
-             <Image
-                  src={imageUrl + "gsadjgjhsd.webp"}
-                  className="responsive-img case-study-img8 wlues-swaure-img"
-                  alt="Wlues makhana brand visual identity"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                  />
+        <section className="ask-us band" id="questions">
+          <h2>Planning a snack brand? Start here</h2>
+          <div className="qa">
+            <details open><summary><h3>What does a makhana branding agency do?</h3></summary><p className="lead">It turns a good product into a brand people recognise and ask for. For Wlue&apos;s, DN Designs planned the <a href="https://dndesigns.co.in/brand-strategy">brand strategy</a>, <a href="https://dndesigns.co.in/logo-designing">logo design</a>, colours, typography, <a href="https://dndesigns.co.in/packaging-design">packaging design</a> for three flavours, and a premium can.</p></details>
+            <details><summary><h3>What should I decide before packaging design starts?</h3></summary><p className="lead">Decide who the snack is for, what it stands for, and where it will sell. Then list your flavours and pack sizes. With those answers, every design choice has a reason. Without them, you are only picking colours.</p></details>
+            <details><summary><h3>How do I make makhana packaging stand out?</h3></summary><p className="lead">Give the brand one symbol, give each flavour one colour, and make the product name easy to read from a distance. Then keep those rules on every pack. We cover more in our guide to <a href="https://dndesigns.co.in/blog/brand-design-for-makhana-with-marketing-strategies">makhana packaging design and branding</a>.</p></details>
+            <details><summary><h3>Should I choose a pouch or a can?</h3></summary><p className="lead">It depends on the job. A pouch suits everyday, single-serve snacking. A can suits sharing, gifting and a premium price. Wlue&apos;s uses both: a 24 g pack, and cans in 51 g and 78 g.</p></details>
+            <details><summary><h3>What has to be on a makhana label in India?</h3></summary><p className="lead">Expect to show the food name, ingredients, nutrition facts, net quantity, batch number, dates, the veg mark, the maker&apos;s name and address, and your FSSAI licence number. Plan the space for these early, and check the current FSSAI rules before you print.</p></details>
+            <details><summary><h3>How much does snack branding and packaging cost?</h3></summary><p className="lead">It depends on what you need: strategy, a name, a logo, the number of flavours and pack sizes, and photography. Tell us what you&apos;re launching and we&apos;ll plan the scope with you.</p></details>
+            <details><summary><h3>Does DN Designs work with other food and D2C brands?</h3></summary><p className="lead">Yes. We&apos;re based in Noida and work on <a href="https://dndesigns.co.in/food-beverage-branding">food and beverage branding</a>, <a href="https://dndesigns.co.in/fmcg-branding">FMCG branding</a> and <a href="https://dndesigns.co.in/d2c-branding">D2C branding</a>, as well as wellness and skincare. See more in our <a href="https://dndesigns.co.in/case-studies">case studies</a>.</p></details>
           </div>
+        </section>
 
-          <div className="col-lg-6 col-12 col-md-6">
-            {/* <img
-              src={imageUrl + "wvehdhjej.webp"}
-              alt=""
-              className="img-fluid case-study-img9"
-            /> */}
-
-              <Image
-                  src={imageUrl + "wvehdhjej.webp"}
-                  className="responsive-img case-study-img9 wlues-swaure-img"
-                  alt="Wlues makhana packaging design"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                  />
-          </div>
-        </div>
-
-        <div className="row">
-          {/* <img
-            src={imageUrl + "3ygewudhgew.webp"}
-            alt=""
-            className="img-fluid case-study-img5"
-          /> */}
-
-           <Image
-                   src={imageUrl + "3ygewudhgew.webp"}
-                  className="responsive-img case-study-img5 wlues-three-by-two-img"
-                  alt="Wlues brand identity and packaging showcase"
-                  width={1500}
-                  height={1000}
-                  sizes="(max-width:768px) 100vw, 100vw"
-                  />
-        </div>
-
-        <div className="row">
-          <video
-            src="https://dndesigns.co.in/uploads/videos/wlues5.mp4"
-            width="100%"
-            autoPlay
-            muted
-            loop
-            playsInline
-            className="casestudy-video1"
-          />
-        </div>
-
-        <div className="row pt-5">
-          <div className="col-lg-6 col-12 col-md-6">
-            <h2 id="approach-heading1">Our Approach</h2>
-            <h2 id="approach-heading2">Logo Design</h2>
-            <p id="overview-para">
-              We designed a retro-inspired superhero logo featuring a bold star,
-              symbolising victory and confidence. The design reflects Wlue’s
-              bold, playful identity and positions the brand as a snack made for
-              winners with standout energy. Together, the packaging and the logo
-              created a fun, energetic identity that made healthy snacking feel
-              cool, not conventional.
-            </p>
-          </div>
-          <div className="col-lg-6 col-12 col-md-6">
-            <video
-              src="https://dndesigns.co.in/uploads/videos/wlues6.mp4"
-              width="100%"
-              autoPlay
-              muted
-              loop
-              playsInline
-              className="casestudy-video1"
-            />
-          </div>
-        </div>
-
-        <div className="row g-0">
-          <div className="col-lg-6 col-md-6 col-12 px-0">
-            {/* <img
-              src={imageUrl + "whevdhvhjvh.webp"}
-              alt=""
-              className="img-fluid case-study-img2 mt-lg-4"
-            /> */}
-
-                 <Image
-                  src={imageUrl + "whevdhvhjvh.webp"}
-                  className="responsive-img case-study-img2 mt-lg-4 wlues-swaure-img"
-                  alt="Wlues logo and brand identity design"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                  />
-          </div>
-
-          <div className="col-lg-6 col-md-6 col-12 px-0">
-            {/* <img
-              src={imageUrl + "whgevghsdavcd.webp"}
-              alt=""
-              className="img-fluid case-study-img3 mt-lg-4"
-            /> */}
-
-            <Image
-                  src={imageUrl + "whgevghsdavcd.webp"}
-                  className="responsive-img case-study-img3 mt-lg-4 wlues-swaure-img"
-                  alt="Wlues makhana packaging visual design"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                  />
-          </div>
-        </div>
-
-        <div className="row">
-          <video
-            src="https://dndesigns.co.in/uploads/videos/video-1-1.mp4"
-            width="100%"
-            autoPlay
-            muted
-            loop
-            playsInline
-            className="casestudy-video1"
-          />
-        </div>
-
-        <div className="row pt-lg-5">
-          <div className="col-lg-6 col-12 col-md-6">
-            {/* <img
-              src={imageUrl + "tfewgygvdhgvw.webp"}
-              alt=""
-              className="img-fluid case-study-img6"
-            /> */}
-
-            <Image
-                  src={imageUrl + "tfewgygvdhgvw.webp"}
-                  className="responsive-img case-study-img6 wlues-swaure-img"
-                  alt="Wlues playful makhana packaging design"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                  />
-          </div>
-          <div className="col-lg-6 col-12 col-md-6">
-            <h2 id="approach-heading1">Our Approach</h2>
-            <h2 id="approach-heading2">Packaging Design</h2>
-            <p id="overview-para">
-              To appeal to Gen Z, we created a playful and colourful packaging
-              that brings Wlue’s bold personality to life across its three fun
-              variants. Each design was built to grab attention on shelves,
-              spark curiosity, and turn a simple snack into a statement.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div className="container casestudy-images">
-        <div className="row">
-          <div className="col-lg-6 col-12 col-md-6">
-            {/* <img
-              src={imageUrl + "uyfjhjhjhgvvhj.webp"}
-              alt=""
-              className="img-fluid case-study-img7"
-            /> */}
-             <Image
-                  src={imageUrl + "uyfjhjhjhgvvhj.webp"}
-                  className="responsive-img case-study-img7 wlues-swaure-img"
-                  alt="Wlues makhana packaging brand design"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                  />
-          </div>
-
-          <div className="col-lg-6 col-12 col-md-6">
-            {/* <img
-              src={imageUrl + "rwqtefdgwvh.webp"}
-              alt=""
-              className="img-fluid case-study-img7"
-            /> */}
-
-             <Image
-                  src={imageUrl + "rwqtefdgwvh.webp"}
-                  className="responsive-img case-study-img7 wlues-swaure-img"
-                  alt="Wlues makhana packaging visual identity"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                  />
-          </div>
-        </div>
-
-        <div className="row">
-          {/* <img
-            src={imageUrl + "werwhvdshj.webp"}
-            alt=""
-            className="img-fluid case-study-img"
-          /> */}
-
-          <Image
-                  src={imageUrl + "werwhvdshj.webp"}
-                  className="responsive-img case-study-img wlues-three-by-two-img"
-                  alt="Wlues branding and packaging design"
-                  width={1500}
-                  height={1000}
-                  sizes="(max-width:768px) 100vw, 100vw"
-                  />
-        </div>
-
-        <div className="row g-0">
-          <div className="col-lg-6 col-12 col-md-6 px-0">
-            {/* <img
-              src={imageUrl + "rwefhdgvhrjdj.webp"}
-              alt=""
-              className="img-fluid case-study-img2 mt-lg-4"
-            /> */}
-             <Image
-                  src={imageUrl + "rwefhdgvhrjdj.webp"}
-                  className="responsive-img case-study-img2 mt-lg-4 wlues-swaure-img"
-                  alt="Wlues makhana product packaging design"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                  />
-          </div>
-
-          <div className="col-lg-6 col-12 col-md-6 px-0">
-            {/* <img
-              src={imageUrl + "nwjkebhdn.webp"}
-              alt=""
-              className="img-fluid case-study-img3 mt-lg-4"
-            /> */}
-
-            <Image
-                  src={imageUrl + "nwjkebhdn.webp"}
-                  className="responsive-img case-study-img3 mt-lg-4 wlues-swaure-img"
-                  alt="Wlues makhana brand visual identity"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                  />
-          </div>
-        </div>
-
-        <div className="row">
-          {/* <img
-            src={imageUrl + "mweghgcadsvjg.webp"}
-            alt=""
-            className="img-fluid case-study-img"
-          /> */}
-          <Image
-                   src={imageUrl + "mweghgcadsvjg.webp"}
-                  className="responsive-img case-study-img wlues-three-by-two-img"
-                  alt="Wlues packaging design showcase"
-                  width={1500}
-                  height={1000}
-                  sizes="(max-width:768px) 100vw, 100vw"
-                  />
-        </div>
-
-        <div className="row g-0">
-          <div className="col-lg-6 col-12 col-md-6 px-0">
-            {/* <img
-              src={imageUrl + "wyegwhdvbnbn.webp"}
-              alt=""
-              className="img-fluid case-study-img2 mt-lg-4"
-            /> */}
-
-            <Image
-                   src={imageUrl + "wyegwhdvbnbn.webp"}
-                  className="responsive-img case-study-img2 mt-lg-4 wlues-swaure-img"
-                  alt="Wlues makhana packaging variant design"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                  />
-          </div>
-
-          <div className="col-lg-6 col-12 col-md-6 px-0">
-            {/* <img
-              src={imageUrl + "yewfdewghe.webp"}
-              alt=""
-              className="img-fluid case-study-img3 mt-lg-4"
-            /> */}
-
-            <Image
-                   src={imageUrl + "yewfdewghe.webp"}
-                  className="responsive-img case-study-img3 mt-lg-4 wlues-swaure-img"
-                  alt="Wlues snack packaging visual identity"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                  />
-          </div>
-        </div>
-
-        <div className="row">
-          {/* <img
-            src={imageUrl + "tyweffdcewghvh.webp"}
-            alt=""
-            className="img-fluid case-study-img"
-          /> */}
-
-<div className="col-12">
-          <Image
-                  src={imageUrl + "tyweffdcewghvh.webp"}
-                  className="responsive-img case-study-img wlues-swaure-img-hgdeh"
-                  alt="Wlues makhana branding and packaging showcase"
-                  width={1080}
-                  height={720}
-                  sizes="(max-width:768px) 100vw, 100vw"
-                  />
-                  </div>
-        </div>
-
-        <div className="row mt-lg-4">
-          <div className="col-lg-6 col-12 col-md-6">
-            {/* <img
-              src={imageUrl + "nwejkbhdvvjh.webp"}
-              alt=""
-              className="img-fluid case-study-img7"
-            /> */}
-
-             <Image
-                  src={imageUrl + "nwejkbhdvvjh.webp"}
-                  className="responsive-img case-study-img7 wlues-swaure-img"
-                  alt="Wlues makhana packaging design"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                  />
-          </div>
-
-          <div className="col-lg-6 col-12 col-md-6">
-            {/* <img
-              src={imageUrl + "weigydshvwjd.webp"}
-              alt=""
-              className="img-fluid case-study-img7"
-            /> */}
-
-             <Image
-                 src={imageUrl + "weigydshvwjd.webp"}
-                  className="responsive-img case-study-img7 wlues-swaure-img"
-                  alt="Wlues visual identity and packaging design"
-                  width={1500}
-                  height={1500}
-                  sizes="(max-width:768px) 100vw, 50vw"
-                  />
-          </div>
-        </div>
-
-        <div className="row">
-          {/* <img
-            src={imageUrl + "wejhbvdhgvwehd.webp"}
-            alt=""
-            className="img-fluid case-study-img mt-4 p-2"
-          /> */}
-
-           <Image
-                  src={imageUrl + "wejhbvdhgvwehd.webp"}
-                  className="responsive-img case-study-img mt-4 p-2 wlues-three-by-two-img"
-                  alt="Wlues brand packaging design"
-                  width={1500}
-                  height={1000}
-                  sizes="(max-width:768px) 100vw, 100vw"
-                  />
-        </div>
-      </div>
-
-      <div className="container mt-5">
-        <div className="row align-items-center">
-          <div className="col-lg-6 col-md-6 col-12">
-            <div className="overview-wrapper">
-              <div className="case-study-points">Wlues</div>
-              <div className="case-study-points1">Branding</div>
-              <div className="case-study-points">Visual Identity</div>
-            </div>
-
-            <div className="overview-wrapper mt-3">
-              <div className="case-study-points1">Packaging design</div>
-              <div className="case-study-points">Onlyforwinners</div>
-            </div>
-          </div>
-
-          <div className="col-lg-6 col-md-6 col-12 wlue-sign-off">
-            <h2 id="caststudy-heading">Wlue's</h2>
-            <p id="casestudy-span">#SigningOff</p>
-          </div>
-        </div>
+        <ThrowMakhana />
       </div>
     </div>
   );
 }
-
-export default page;
