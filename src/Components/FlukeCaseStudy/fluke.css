@@ -884,3 +884,8 @@ body.done .fluke-cs #stage{touch-action:auto}
 
 
 
+/* iOS Safari sticky: body ko scroll box banne se roko */
+body:has(.fluke-cs) {
+  overflow-x: clip !important;
+  overflow-y: visible !important;
+}
