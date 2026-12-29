@@ -130,7 +130,7 @@ export default async function Page() {
           dangerouslySetInnerHTML={{ __html: cleanSchema }}
         />
       )}
-      {/*schema ends   here */}
+      {/*schema    fdkjkj ends   here */}
 
     
 
