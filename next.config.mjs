@@ -74,6 +74,13 @@ const nextConfig = {
       },
 
 
+      {
+        source: "/blog/techniques-for-stunning-product-photography-a-how-to-guide ",
+        destination: "/blog/what-is-product-photography",
+        permanent: true, // true = 301, false = 302
+      },
+
+
         
       {
         source: "/web-designing-services-in-india",

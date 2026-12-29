@@ -82,7 +82,7 @@ async function page() {
   const imageUrl = "https://dndesigns.co.in/uploads/pages/";
 
   // home page hero content
-  const title = "Packaging Design Agency In Mumbai: Making Products Feel Iconic";
+  const title = "Packaging Design Company In Mumbai: Making Products Feel Iconic";
   const description =
     "Mumbai never stops moving, and you must match that zeal. In a competitive business landscape, our packaging design company in Mumbai ensures that your brand always stays appealing.";
 
