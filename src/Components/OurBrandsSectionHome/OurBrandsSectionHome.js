@@ -525,7 +525,7 @@ Can Design
                   <div className={`${styles["our-brand-mobile-div-clield"]}`}>
                    
                     <Image
-                      src="https://dndesigns.co.in/uploads/pages/Fluke_Snooker_Cover_v2_case_study_cover.webp"
+                      src="https://dndesigns.co.in/uploads/pages/fluke-case-study-cover-image-new-mobile.webp"
                       className={`${styles["responsive-img"]}`}
                       alt="Nectarpure FusionMax Whey Protein tub with premium label design"
                       width={1500}
