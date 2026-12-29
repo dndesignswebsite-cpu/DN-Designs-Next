@@ -48,6 +48,30 @@ const { addEventListener, removeEventListener, requestAnimationFrame, setTimeout
     addEventListener('load',refresh);
   }
 
+  /* temporary: open the page with ?debug at the end of the URL to see why sticky fails. Delete this block later. */
+  if(location.search.includes('debug')){
+    const box=document.createElement('pre');
+    box.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:999999;max-height:45vh;overflow:auto;margin:0;padding:8px;background:rgba(0,0,0,.85);color:#0f0;font:10px/1.35 monospace;white-space:pre-wrap';
+    document.body.appendChild(box);
+    env.onDispose(()=>box.remove());
+    const t0=Date.now();
+    setInterval(()=>{
+      const out=[Math.round((Date.now()-t0)/1000)+'s | '+navigator.userAgent.replace(/^Mozilla\/5\.0 /,''),'html: '+document.documentElement.className+' | body: '+document.body.className];
+      for(const sel of ['.bx .st','.rushwrap .noise','.chst','.ribs','.crts']){
+        const el=document.querySelector('.fluke-cs '+sel);if(!el)continue;
+        out.push(sel+': '+getComputedStyle(el).position+', top '+Math.round(el.getBoundingClientRect().top)+', parent top '+Math.round(el.parentElement.getBoundingClientRect().top));
+      }
+      out.push('--- parents that can break sticky ---');
+      for(let el=document.querySelector('.fluke-cs');el;el=el.parentElement){
+        const c=getComputedStyle(el);
+        if(c.overflowX!=='visible'||c.overflowY!=='visible'||c.transform!=='none'||c.contain!=='none')
+          out.push(el.tagName+'.'+String(el.className).slice(0,40)+' overflow '+c.overflowX+'/'+c.overflowY+' transform '+(c.transform==='none'?'no':'yes')+' contain '+c.contain);
+      }
+      out.push('images waiting: '+[...document.images].filter(i=>!i.complete).length);
+      box.textContent=out.join('\n');
+    },1000);
+  }
+
   /* cue-ball cursor with a little lag */
   const cue=document.getElementById('cue');
   if(matchMedia('(hover:hover)').matches&&!reduce){
