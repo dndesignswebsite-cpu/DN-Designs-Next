@@ -67,16 +67,16 @@ const nextConfig = {
 
       // redirections for case new slugs studies 
 
-      {
-        source: "/enlite-case-study",
-        destination: "/case-studies/enlite",
+
+       {
+        source: "/blog/techniques-for-stunning-product-photography-a-how-to-guide",
+        destination: "/blog/what-is-product-photography",
         permanent: true, // true = 301, false = 302
       },
 
-
       {
-        source: "/blog/techniques-for-stunning-product-photography-a-how-to-guide ",
-        destination: "/blog/what-is-product-photography",
+        source: "/enlite-case-study",
+        destination: "/case-studies/enlite",
         permanent: true, // true = 301, false = 302
       },
 
