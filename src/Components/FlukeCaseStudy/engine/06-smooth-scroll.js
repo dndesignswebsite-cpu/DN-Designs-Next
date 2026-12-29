@@ -37,6 +37,17 @@ const { addEventListener, removeEventListener, requestAnimationFrame, setTimeout
 
   /* smooth scroll comes from the website's own Lenis, so the case study does not start another one */
 
+  /* Safari / iPhone: make the browser work out the sticky sections again, after the hero lets go and a few times while the page loads */
+  const ua=navigator.userAgent;
+  if(/AppleWebKit/.test(ua)&&!/Chrome|Chromium|Android/.test(ua)){
+    const STICKY='.fluke-cs .bx .st,.fluke-cs .rushwrap .noise,.fluke-cs .rushwrap~.calmcan,.fluke-cs .chst,.fluke-cs .ribs,.fluke-cs .crts';
+    const refresh=()=>{const els=document.querySelectorAll(STICKY);els.forEach(e=>{e.style.position='relative';});void document.body.offsetHeight;els.forEach(e=>{e.style.position='';});};
+    let wasLocked=false;
+    new MutationObserver(()=>{const locked=document.body.classList.contains('locked');if(wasLocked&&!locked)requestAnimationFrame(refresh);wasLocked=locked;}).observe(document.body,{attributes:true,attributeFilter:['class']});
+    [500,1500,3000,6000,10000].forEach(ms=>setTimeout(refresh,ms));
+    addEventListener('load',refresh);
+  }
+
   /* cue-ball cursor with a little lag */
   const cue=document.getElementById('cue');
   if(matchMedia('(hover:hover)').matches&&!reduce){
