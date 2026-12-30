@@ -3,7 +3,7 @@
    Site ka header sticky/fixed hai to .wlues .pin .stage wagairah ka top adjust karna pad sakta hai. */
 .wlues{color-scheme:light;--red:#e82625;--blue:#0f5395;--yellow:#ffcb04;--green:#95ba3d;--ink:#161616;--pad:max(4vw,20px);--ease:cubic-bezier(.16,.9,.3,1)}
 .wlues *{box-sizing:border-box;min-width:0}
-.wlues{margin:0;background:#fff;color:var(--ink);font:500 17px/1.5 var(--font-roboto),"Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+.wlues{margin:0;background:#fff;color:var(--ink);font:500 17px/1.5 var(--font-helvetica);overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
 /* How much Safari's bars can hide on a phone. Stages fill the tallest screen; what sits at their foot stays above the bars. */
 .wlues{--bars:0px}@supports(height:100lvh){.wlues{--bars:calc(100vh - 100vh);--bars:calc(100lvh - 100svh)}}
 .wlues .ruler{position:absolute;top:0;left:0;width:0;height:100vh;height:100vh;height:100svh;visibility:hidden;pointer-events:none}
