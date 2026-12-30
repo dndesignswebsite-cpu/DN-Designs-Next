@@ -186,11 +186,11 @@ async function page() {
                     </div>
 
                     <div className='col-12 col-sm-12 col-md-12 col-lg-6 mt-4'>
-                    <Link href="/case-studies/grincare"  className="parent-page-blocks-col-link">
+                    <Link href="/case-studies/fluke"  className="parent-page-blocks-col-link">
                         <div className='parent-page-blocks-col-div'>
-                            <img src="https://dndesigns.co.in/uploads/pages/parent-page-grincare.jpeg" className='img-fluid parent-page-blocks-col-img'></img>
-                            <h2 className='parent-page-blocks-col-head'>Grincare</h2>
-                            <p className='parent-page-blocks-col-para'>Creating a digital presence for an oral care brand to build recognition and trust. </p>
+                            <img src="https://dndesigns.co.in/uploads/pages/fluke-case-study-outer-image-cans-hand.webp" className='img-fluid parent-page-blocks-col-img'></img>
+                            <h2 className='parent-page-blocks-col-head'>Fluke</h2>
+                            <p className='parent-page-blocks-col-para'>Turning a sparkling productivity drink into a calm, bold brand built for focus.</p>
                         </div>
                         </Link>
                     </div>
