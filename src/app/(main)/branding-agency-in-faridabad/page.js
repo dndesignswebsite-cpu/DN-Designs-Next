@@ -204,7 +204,7 @@ const Page = async () => {
     description: "A clear direction for how your brand stands out in its market.",
     image:
       "https://dndesigns.co.in/uploads/pages/Brand-Positioning-Faridabad.jpg",
-    alt: "Brand strategy and positioning services in Chandigarh",
+    alt: "Brand positioning and strategy services for Faridabad businesses",
     theme: "dark",
   },
 
@@ -218,7 +218,7 @@ const Page = async () => {
     description: "Distinctive names that communicate what your brand represents.",
     image:
       "https://dndesigns.co.in/uploads/pages/Brand-Naming-Faridabad.jpg",
-    alt: "Brand naming and messaging services for Chandigarh businesses",
+    alt: "Brand naming and messaging services for Faridabad businesses",
     theme: "light",
   },
 
@@ -232,7 +232,7 @@ const Page = async () => {
     description: "Visual elements that give your brand a recognisable identity.",
     image:
       "https://dndesigns.co.in/uploads/pages/Brand-Identity-Design-Faridabad.jpg",
-    alt: "Brand identity design services in Chandigarh",
+    alt: "Brand identity design services for Faridabad businesses",
     theme: "dark",
   },
 
@@ -246,7 +246,7 @@ const Page = async () => {
     description: "Product packaging that attracts attention and communicates your brand's value.",
     image:
       "https://dndesigns.co.in/uploads/pages/Packaging-Design-Faridabad.jpg",
-    alt: "Packaging design services for brands in Chandigarh",
+    alt: "Packaging design services for brands in Faridabad",
     theme: "light",
   },
 
@@ -260,7 +260,7 @@ const Page = async () => {
     description: "A strategic roadmap for launching your brand or product in the market. ",
     image:
       "https://dndesigns.co.in/uploads/pages/Go-to-Market-Strategy-Faridabad.jpg",
-    alt: "Go-to-market strategy for growing businesses in Chandigarh",
+    alt: "Go-to-market strategy for businesses launching new products",
     theme: "dark",
   },
 
@@ -270,7 +270,7 @@ const Page = async () => {
     description: "Visuals that showcase your products, people and brand story.",
     image:
       "https://dndesigns.co.in/uploads/pages/Photography-Faridabad.jpg",
-    alt: "Professional product and brand photography services",
+    alt: "Product and brand photography services",
     theme: "light",
   },
 
@@ -608,7 +608,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Faridabad-An-Industrial-City-with-Growing-Consumer-Markets-Faridabad.jpg"
                   className="why-you-should-work-section-img img-fluid"
-                  alt="Branding strategies for growing businesses in Chandigarh"
+                  alt="Branding strategies for businesses in Faridabad's growing consumer market"
                 ></img>
               </div>
             </div>
@@ -677,7 +677,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Strategy-First-Design-Later-Faridabad.jpg"
                   className="why-you-should-work-section-img img-fluid"
-                  alt="Branding for bakery, dairy and nutraceutical businesses"
+                  alt="Strategy-first branding approach for businesses in Faridabad"
                 ></img>
               </div>
             </div>
@@ -731,7 +731,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Building-Brand-Recognition-Through-Packaging-Faridabad.jpg"
                   className="img-fluid"
-                  alt="Brand strategy and identity design for Chandigarh businesses"
+                  alt="Building brand recognition through strategic packaging design"
                 ></img>
               </div>
             </div>
@@ -750,7 +750,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Branding-for-Health-and-Everyday-Consumer-Products-Faridabad.jpg"
                   className="img-fluid"
-                  alt="Finding the right market position for your brand in Chandigarh"
+                  alt="Branding for healthcare and everyday consumer products"
                 ></img>
               </div>
             </div>
@@ -829,7 +829,7 @@ const Page = async () => {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/Taking-Faridabad-Brands-to-New-Markets-Faridabad.jpg"
                     className="packaging-design-india-consumers-section-col-img img-fluid"
-                    alt="Strategic branding for businesses expanding into new markets"
+                    alt="Branding strategies for businesses expanding into new markets"
                   ></img>
                 </div>
               </div>
@@ -883,7 +883,7 @@ const Page = async () => {
                   <img
                     src="https://dndesigns.co.in/uploads/pages/Branding-Agency-for-Start-ups-and-Established-Businesses-Faridabad.jpg"
                     className="packaging-design-india-consumers-section-col-img img-fluid"
-                    alt="Preparing brands for growth and entry into new markets"
+                    alt="Branding services for start-ups and established businesses"
                   ></img>
                 </div>
               </div>
@@ -903,7 +903,7 @@ const Page = async () => {
                 <img
                   src="https://dndesigns.co.in/uploads/pages/Brand-Refresh-and-Complete-Rebranding-Faridabad.jpg"
                   className="img-fluid"
-                  alt="Rebranding strategy and identity design for established businesses"
+                  alt="Brand refresh and complete rebranding for established businesses"
                 ></img>
               </div>
             </div>
