@@ -262,7 +262,7 @@ function OurBrandsSectionHome({ heading1, heading2 }) {
                     <Image
                       // src={imageUrl + "grin care case study.webp"}
 
-               src="https://dndesigns.co.in/uploads/pages/2ehwrkjd3hjrekfh5iruphone.jpg.jpeg"
+               src="https://dndesigns.co.in/uploads/pages/cover-image-one-am-case-study-mobile.webp"
                       className={`${styles["responsive-img"]}`}
                       alt="1 AM energy drink can and brand identity designed by DN Designs"
                       width={1500}
@@ -527,7 +527,7 @@ Can Design
                     <Image
                       src="https://dndesigns.co.in/uploads/pages/fluke-case-study-cover-image-new-mobile.webp"
                       className={`${styles["responsive-img"]}`}
-                      alt="Nectarpure FusionMax Whey Protein tub with premium label design"
+                      alt="Fluke a functional drink case study"
                       width={1500}
                       height={1000}
                     />
