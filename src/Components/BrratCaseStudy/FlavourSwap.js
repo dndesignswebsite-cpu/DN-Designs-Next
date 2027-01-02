@@ -1,72 +1,66 @@
 'use client';
 
+/* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef, useState } from 'react';
+import { IMG } from './assets';
 
 const FLAVOURS = [
-  { color: '#73D2F0', name: 'Classic', range: 'All Day Chaos', src: 'https://dndesigns.co.in/uploads/pages/brrat-wrap-classic-allday.jpg' },
-  { color: '#EE1F86', name: 'Watermelon', range: 'All Day Chaos', src: 'https://dndesigns.co.in/uploads/pages/brrat-wrap-watermelon-allday.jpg' },
-  { color: '#FAB70B', name: 'Tropical', range: 'All Day Chaos', src: 'https://dndesigns.co.in/uploads/pages/brrat-wrap-tropical-allday.jpg' },
-  { color: '#6F40A3', name: 'Classic', range: 'Instant Chaos', src: 'https://dndesigns.co.in/uploads/pages/brrat-wrap-classic-instant.jpg' },
-  { color: '#B5DC18', name: 'Tropical', range: 'Instant Chaos', src: 'https://dndesigns.co.in/uploads/pages/brrat-wrap-tropical-instant.jpg' },
-  { color: '#DC1C2C', name: 'Watermelon', range: 'Instant Chaos', src: 'https://dndesigns.co.in/uploads/pages/brrat-wrap-watermelon-instant.jpg' },
+  { name: 'Classic', color: '#73D2F0', src: IMG.wrapClassicAllday },
+  { name: 'Watermelon', color: '#EE1F86', src: IMG.wrapWatermelonAllday },
+  { name: 'Tropical', color: '#FAB70B', src: IMG.wrapTropicalAllday },
 ];
 
-// One flat can wrap, six moods. Auto-plays while visible, tap a chip to jump.
+// One label wrap cross-fades through the flavours; chips switch it by hand.
 export default function FlavourSwap() {
-  const [i, setI] = useState(0);
-  const wrapRef = useRef(null);
-  const timer = useRef(null);
-  const run = useRef(() => {});
+  const ref = useRef(null);
+  const [active, setActive] = useState(0);
+  const [visible, setVisible] = useState(false);
+  const [clicks, setClicks] = useState(0); // a click restarts the timer
 
   useEffect(() => {
-    const stop = () => clearInterval(timer.current);
-    run.current = () => {
-      stop();
-      timer.current = setInterval(() => setI((v) => (v + 1) % FLAVOURS.length), 2200);
-    };
-    const io = new IntersectionObserver((entries) =>
-      entries.forEach((e) => (e.isIntersecting ? run.current() : stop()))
-    );
-    if (wrapRef.current) io.observe(wrapRef.current);
-    return () => {
-      io.disconnect();
-      stop();
-    };
+    const io = new IntersectionObserver((es) => setVisible(es[es.length - 1].isIntersecting));
+    io.observe(ref.current);
+    return () => io.disconnect();
   }, []);
 
-  const pick = (k) => {
-    setI(k);
-    run.current(); // restart the 2.2 s timer after a tap
-  };
+  useEffect(() => {
+    if (!visible) return;
+    const t = setInterval(() => setActive((i) => (i + 1) % FLAVOURS.length), 2200);
+    return () => clearInterval(t);
+  }, [visible, clicks]);
 
   return (
-    <div ref={wrapRef} className="swap" style={{ '--sw': FLAVOURS[i].color }}>
+    <div ref={ref} className="swap" style={{ '--sw': FLAVOURS[active].color }}>
       <div className="swap-stage">
-        {FLAVOURS.map((f, k) => (
+        {FLAVOURS.map((f, i) => (
           <img
-            key={f.src}
+            key={f.name}
             src={f.src}
-            alt={`BRRAT energy drink can label design, flat wrap, ${f.range} · ${f.name}`}
-            className={k === i ? 'on' : ''}
+            alt={`BRRAT energy drink can label design, flat wrap, All Day Chaos · ${f.name}`}
+            className={i === active ? 'on' : ''}
           />
         ))}
       </div>
       <div className="swap-tags">
-        <span className="fx">Fixed</span> asphalt, bone skull, spine, top line, bolt angle <span className="fl">Flexes</span> one paint colour, flavour name, range box
+        <span className="fx">Fixed</span> asphalt, bone skull, spine, top line, bolt angle <span className="fl">Flexes</span> one paint
+        colour, flavour name
       </div>
       <div className="swap-chips" role="group" aria-label="Pick a flavour">
-        {FLAVOURS.map((f, k) => (
+        {FLAVOURS.map((f, i) => (
           <button
-            key={f.src}
+            key={f.name}
             type="button"
             style={{ '--c': f.color }}
-            className={k === i ? 'on' : ''}
-            aria-label={`${f.range} · ${f.name}`}
-            onClick={() => pick(k)}
+            className={i === active ? 'on' : ''}
+            aria-label={`All Day Chaos · ${f.name}`}
+            onClick={() => {
+              setActive(i);
+              setClicks((c) => c + 1);
+            }}
           >
             <i />
             {f.name}
-            <small>{f.range}</small>
+            <small>All Day Chaos</small>
           </button>
         ))}
       </div>
